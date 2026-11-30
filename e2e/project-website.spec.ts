@@ -6,12 +6,11 @@ test('festival case documents a dated presentation and separates festival, work 
   for (const lang of ['ru', 'en']) {
     await page.goto(`/${lang}/cases/tsiolkovsky-festival-2026/`);
     const story = page.locator('#case-story');
-    await expect(page.locator('.work-main > figure')).toHaveAttribute(
-      'data-media-id',
-      'archive-interference-interference-2026-poster',
+    const poster = page.locator(
+      '#case-gallery [data-media-id="archive-interference-interference-2026-poster"]',
     );
-    await expect(page.locator('.work-main > figure')).toHaveAttribute('data-fit', 'natural');
-    await expect(page.locator('#case-gallery figure')).toHaveCount(3);
+    await expect(poster).toHaveAttribute('data-fit', 'natural');
+    await expect(page.locator('#case-gallery figure')).toHaveCount(4);
     await expect(page.locator('#case-gallery video')).toHaveCount(0);
     await expect(page.locator('.reading-page-title .page-code')).toHaveCount(0);
     await expect(page.locator('.reading-parent')).toHaveAttribute('href', `/${lang}/cases/`);

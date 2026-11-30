@@ -60,13 +60,20 @@ test('recognition grouped-page expectations reuse only the unchanged full baseli
 
 test('editorial corrections repeat all failed and edited files while production changes remain forbidden', () => {
   const failed =
-    '  1) [desktop] › e2e/design-rollout.spec.ts:27:3 › sections\n  2) [mobile] › e2e/cv-documents.spec.ts:5:1 › PDF\n';
-  const changed = ['e2e/editorial-migration.spec.ts', 'scripts/recheck-release.mjs'];
+    '  1) [desktop] › e2e/design-rollout.spec.ts:27:3 › sections\n  2) [mobile] › e2e/cv-documents.spec.ts:5:1 › PDF\n  3) [mobile] › e2e/full-history-migration.spec.ts:11:1 › case count\n  4) [mobile] › e2e/narrative-media.spec.ts:4:1 › gallery\n';
+  const changed = [
+    'e2e/editorial-migration.spec.ts',
+    'e2e/full-history-migration.spec.ts',
+    'e2e/narrative-media.spec.ts',
+    'scripts/recheck-release.mjs',
+  ];
   assert.doesNotThrow(() => validateRecheck(report, run, changed, failed));
   assert.deepEqual(affectedBrowserFiles(changed, failed), [
     'e2e/cv-documents.spec.ts',
     'e2e/design-rollout.spec.ts',
     'e2e/editorial-migration.spec.ts',
+    'e2e/full-history-migration.spec.ts',
+    'e2e/narrative-media.spec.ts',
   ]);
   assert.throws(() => validateRecheck(report, run, [...changed, 'src/components/PageView.astro'], failed));
 });
