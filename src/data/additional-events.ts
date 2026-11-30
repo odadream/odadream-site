@@ -1073,7 +1073,8 @@ export const eventMedia: Media[] = [
       sha256: 'a2c3d4c79e98a80ec8a37956a56fd9c93511b2cc25766e948814d6f75028abad',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2741.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2741.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v01',
@@ -1086,7 +1087,8 @@ export const eventMedia: Media[] = [
     caption: l('V01', 'V01'),
     rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/olga-org/19732334381770.mp4 [00:00:49.530–00:01:20.110]; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/olga-org/19732334381770.mp4 [00:00:49.530–00:01:20.110]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v14',
@@ -1099,7 +1101,8 @@ export const eventMedia: Media[] = [
     caption: l('V14', 'V14'),
     rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/serafima-phone/IMG_5808.MOV [00:00:00.000–00:00:53.440]; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/serafima-phone/IMG_5808.MOV [00:00:00.000–00:00:53.440]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v12',
@@ -1112,7 +1115,8 @@ export const eventMedia: Media[] = [
     caption: l('V12', 'V12'),
     rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/serafima-phone/IMG_5802.MOV [00:00:03.260–00:00:22.630]; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/serafima-phone/IMG_5802.MOV [00:00:03.260–00:00:22.630]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v13',
@@ -1125,7 +1129,8 @@ export const eventMedia: Media[] = [
     caption: l('V13', 'V13'),
     rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/serafima-phone/IMG_5807.MOV [00:00:00.000–00:00:27.010]; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/serafima-phone/IMG_5807.MOV [00:00:00.000–00:00:27.010]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f211',
@@ -1145,7 +1150,8 @@ export const eventMedia: Media[] = [
       sha256: '7ecd469b1952e22be8b61f80635dd996e1eec6c0564b89ba5c2552f36536e2be',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2961.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2961.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f182',
@@ -1165,7 +1171,8 @@ export const eventMedia: Media[] = [
       sha256: '49e2fccad818dc866685bfae0f28eebbb5ecb8b26d085010b2e6656de10e055e',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2930.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2930.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f246',
@@ -1185,7 +1192,8 @@ export const eventMedia: Media[] = [
       sha256: 'a1a347f03651b1b7dd29cc4616341f9e91e6e9f23b49f2839338cf2c4015dde4',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_3008.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_3008.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f190',
@@ -1205,7 +1213,8 @@ export const eventMedia: Media[] = [
       sha256: '76ad0b197bcb5275ab027af74ca2abfead9189e60817223416b827dba5f48118',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2939.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2939.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f133',
@@ -1225,7 +1234,8 @@ export const eventMedia: Media[] = [
       sha256: '34067d136e8b46799916a4717e4d960c946e6301b1b284f7984b3880f593cf68',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2859.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2859.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f031',
@@ -1245,7 +1255,8 @@ export const eventMedia: Media[] = [
       sha256: 'c02df14cebd4e7fdd33ea92b5d23f9b18dfa1027b3289a0f4e86077385ec1f91',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2738.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2738.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f167',
@@ -1265,7 +1276,8 @@ export const eventMedia: Media[] = [
       sha256: '689afa4e30b6fb1f392af37f70dea489045c1a1330f7abe5eaed95a983ff739b',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2909.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2909.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f159',
@@ -1285,7 +1297,8 @@ export const eventMedia: Media[] = [
       sha256: 'a9f29bdcb3fa4c702c87ee366fd53be0d915f1a7b3a103dc6a53f62ff6f25236',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2894.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2894.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f020',
@@ -1304,7 +1317,8 @@ export const eventMedia: Media[] = [
       sha256: 'b735523d2d571633780cae47d6e53ce4a13a13f58163f146690763b2edb6c7b9',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/serafima-phone/photo_28_2026-11-30_13-38-00.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/serafima-phone/photo_28_2026-11-30_13-38-00.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f067',
@@ -1327,7 +1341,8 @@ export const eventMedia: Media[] = [
       sha256: '0b646248149130cb60b5c80f1052429f89c110e7571ebd271ba89fa04565af82',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2787.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2787.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f232',
@@ -1347,7 +1362,8 @@ export const eventMedia: Media[] = [
       sha256: 'd09fc3c8037b509b69f5f57df7def9fad9ab9c1f6e1e19f5016014fb7cc46ec6',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2987.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2987.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f221',
@@ -1367,7 +1383,8 @@ export const eventMedia: Media[] = [
       sha256: '3ef002c6f2ab4415c8e165d9e86e2446974f071deecd0ed6f8e196a34389cb49',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2974.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2974.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f222',
@@ -1387,7 +1404,8 @@ export const eventMedia: Media[] = [
       sha256: '8665f41c7721ef34a432603417f2a17de85275341f719e5bf17402c96b1899bd',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2975.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2975.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f238',
@@ -1407,7 +1425,8 @@ export const eventMedia: Media[] = [
       sha256: '62f40474bbe3d99b1a8836fec169c0f21d8cd47dc58eb1849d00dcf664419b7f',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2993.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2993.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f248',
@@ -1427,7 +1446,8 @@ export const eventMedia: Media[] = [
       sha256: 'c58576fef7570383c737f236996f29be87d4a23ee086476168598968a035fa53',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_3010.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_3010.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f208',
@@ -1447,7 +1467,8 @@ export const eventMedia: Media[] = [
       sha256: '78238b7b08920cac190b41dc8dc77603b8f2e7d59009c9b33ccace93507ad475',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2958.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2958.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f192',
@@ -1467,7 +1488,8 @@ export const eventMedia: Media[] = [
       sha256: '41f3752e77cc5b4c4cc4e631f8f92e7d21521cb970f6f9dd1cbef38b0fd77e76',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2941.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2941.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f180',
@@ -1487,7 +1509,8 @@ export const eventMedia: Media[] = [
       sha256: 'c41ada9a7c4d1f69bee67df55b9fd46f10270f99c83f14afe2c9cb0659513691',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2928.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2928.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f126',
@@ -1507,7 +1530,8 @@ export const eventMedia: Media[] = [
       sha256: '81faf4b1fa0e396a5925a82cf983811b78dde463333e6b6f74c7729608aabc04',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2852.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2852.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f100',
@@ -1527,7 +1551,8 @@ export const eventMedia: Media[] = [
       sha256: 'ed02ecce45087d073d28e0248856aaf66c229c6284eec53263e41a99642af4e3',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2825.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_2825.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f242',
@@ -1547,7 +1572,8 @@ export const eventMedia: Media[] = [
       sha256: '944fcafc7f1758312c3d30535f47156fc69375930a62d1336b926268ee2ccf7d',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_3004.jpg; owner confirmed publication rights 2026-11-30',
+    source:
+      'Dell event archive: originals/yulia-dudareva/DSC_3004.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'ashram-neuro-art-dance-poster',
