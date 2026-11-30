@@ -12,7 +12,7 @@ const definitions: Definition[] = [
     date: '2026-11-07',
     type: 'laboratory',
     detailPage: true,
-    publication: 'draft',
+    publication: 'published',
     participationStatus: 'held',
     title: l(
       'Лаборатория «Внутри/снаружи» на XXII Международном фестивале современной хореографии «Айседора»',
@@ -1065,7 +1065,7 @@ export const eventMedia: Media[] = [
     alt: l('Янг Лиу на лаборатории «Внутри/снаружи»', 'Yang Liu at the Inside/Outside laboratory'),
     caption: l('F033 · Янг Лиу', 'F033 · Yang Liu'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2741.jpg',
@@ -1073,7 +1073,7 @@ export const eventMedia: Media[] = [
       sha256: 'a2c3d4c79e98a80ec8a37956a56fd9c93511b2cc25766e948814d6f75028abad',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2741.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2741.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v01',
@@ -1084,9 +1084,9 @@ export const eventMedia: Media[] = [
     height: 540,
     alt: l('Фрагмент видео V01 из лаборатории', 'Video excerpt V01 from the laboratory'),
     caption: l('V01', 'V01'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/olga-org/19732334381770.mp4 [00:00:49.530–00:01:20.110]',
+    source: 'Dell event archive: originals/olga-org/19732334381770.mp4 [00:00:49.530–00:01:20.110]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v14',
@@ -1097,9 +1097,9 @@ export const eventMedia: Media[] = [
     height: 960,
     alt: l('Фрагмент видео V14 из лаборатории', 'Video excerpt V14 from the laboratory'),
     caption: l('V14', 'V14'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/serafima-phone/IMG_5808.MOV [00:00:00.000–00:00:53.440]',
+    source: 'Dell event archive: originals/serafima-phone/IMG_5808.MOV [00:00:00.000–00:00:53.440]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v12',
@@ -1110,9 +1110,9 @@ export const eventMedia: Media[] = [
     height: 960,
     alt: l('Фрагмент видео V12 из лаборатории', 'Video excerpt V12 from the laboratory'),
     caption: l('V12', 'V12'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/serafima-phone/IMG_5802.MOV [00:00:03.260–00:00:22.630]',
+    source: 'Dell event archive: originals/serafima-phone/IMG_5802.MOV [00:00:03.260–00:00:22.630]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-v13',
@@ -1123,9 +1123,9 @@ export const eventMedia: Media[] = [
     height: 960,
     alt: l('Фрагмент видео V13 из лаборатории', 'Video excerpt V13 from the laboratory'),
     caption: l('V13', 'V13'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
-    source: 'Dell event archive: originals/serafima-phone/IMG_5807.MOV [00:00:00.000–00:00:27.010]',
+    source: 'Dell event archive: originals/serafima-phone/IMG_5807.MOV [00:00:00.000–00:00:27.010]; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f211',
@@ -1137,7 +1137,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F211 из лаборатории «Внутри/снаружи»', 'Photo F211 from the Inside/Outside laboratory'),
     caption: l('F211', 'F211'),
     credit: l('Фото: Юлия Дударева', 'Photo: Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2961.jpg',
@@ -1145,7 +1145,7 @@ export const eventMedia: Media[] = [
       sha256: '7ecd469b1952e22be8b61f80635dd996e1eec6c0564b89ba5c2552f36536e2be',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2961.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2961.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f182',
@@ -1157,7 +1157,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F182 из лаборатории «Внутри/снаружи»', 'Photo F182 from the Inside/Outside laboratory'),
     caption: l('F182', 'F182'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2930.jpg',
@@ -1165,7 +1165,7 @@ export const eventMedia: Media[] = [
       sha256: '49e2fccad818dc866685bfae0f28eebbb5ecb8b26d085010b2e6656de10e055e',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2930.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2930.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f246',
@@ -1177,7 +1177,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F246 из лаборатории «Внутри/снаружи»', 'Photo F246 from the Inside/Outside laboratory'),
     caption: l('F246', 'F246'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_3008.jpg',
@@ -1185,7 +1185,7 @@ export const eventMedia: Media[] = [
       sha256: 'a1a347f03651b1b7dd29cc4616341f9e91e6e9f23b49f2839338cf2c4015dde4',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_3008.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_3008.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f190',
@@ -1197,7 +1197,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F190 из лаборатории «Внутри/снаружи»', 'Photo F190 from the Inside/Outside laboratory'),
     caption: l('F190', 'F190'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2939.jpg',
@@ -1205,7 +1205,7 @@ export const eventMedia: Media[] = [
       sha256: '76ad0b197bcb5275ab027af74ca2abfead9189e60817223416b827dba5f48118',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2939.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2939.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f133',
@@ -1217,7 +1217,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F133 из лаборатории «Внутри/снаружи»', 'Photo F133 from the Inside/Outside laboratory'),
     caption: l('F133', 'F133'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2859.jpg',
@@ -1225,7 +1225,7 @@ export const eventMedia: Media[] = [
       sha256: '34067d136e8b46799916a4717e4d960c946e6301b1b284f7984b3880f593cf68',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2859.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2859.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f031',
@@ -1237,7 +1237,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F031 из лаборатории «Внутри/снаружи»', 'Photo F031 from the Inside/Outside laboratory'),
     caption: l('F031', 'F031'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2738.jpg',
@@ -1245,7 +1245,7 @@ export const eventMedia: Media[] = [
       sha256: 'c02df14cebd4e7fdd33ea92b5d23f9b18dfa1027b3289a0f4e86077385ec1f91',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2738.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2738.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f167',
@@ -1257,7 +1257,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F167 из лаборатории «Внутри/снаружи»', 'Photo F167 from the Inside/Outside laboratory'),
     caption: l('F167', 'F167'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2909.jpg',
@@ -1265,7 +1265,7 @@ export const eventMedia: Media[] = [
       sha256: '689afa4e30b6fb1f392af37f70dea489045c1a1330f7abe5eaed95a983ff739b',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2909.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2909.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f159',
@@ -1277,7 +1277,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F159 из лаборатории «Внутри/снаружи»', 'Photo F159 from the Inside/Outside laboratory'),
     caption: l('F159', 'F159'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2894.jpg',
@@ -1285,7 +1285,7 @@ export const eventMedia: Media[] = [
       sha256: 'a9f29bdcb3fa4c702c87ee366fd53be0d915f1a7b3a103dc6a53f62ff6f25236',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2894.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2894.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f020',
@@ -1296,7 +1296,7 @@ export const eventMedia: Media[] = [
     height: 1280,
     alt: l('Фото F020 из лаборатории «Внутри/снаружи»', 'Photo F020 from the Inside/Outside laboratory'),
     caption: l('F020', 'F020'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/serafima-phone/photo_28_2026-11-30_13-38-00.jpg',
@@ -1304,7 +1304,7 @@ export const eventMedia: Media[] = [
       sha256: 'b735523d2d571633780cae47d6e53ce4a13a13f58163f146690763b2edb6c7b9',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/serafima-phone/photo_28_2026-11-30_13-38-00.jpg',
+    source: 'Dell event archive: originals/serafima-phone/photo_28_2026-11-30_13-38-00.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f067',
@@ -1319,7 +1319,7 @@ export const eventMedia: Media[] = [
     ),
     caption: l('F067 · Абхилаш Нингаппа', 'F067 · Abhilash Ningappa'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2787.jpg',
@@ -1327,7 +1327,7 @@ export const eventMedia: Media[] = [
       sha256: '0b646248149130cb60b5c80f1052429f89c110e7571ebd271ba89fa04565af82',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2787.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2787.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f232',
@@ -1339,7 +1339,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F232 из лаборатории «Внутри/снаружи»', 'Photo F232 from the Inside/Outside laboratory'),
     caption: l('F232', 'F232'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2987.jpg',
@@ -1347,7 +1347,7 @@ export const eventMedia: Media[] = [
       sha256: 'd09fc3c8037b509b69f5f57df7def9fad9ab9c1f6e1e19f5016014fb7cc46ec6',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2987.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2987.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f221',
@@ -1359,7 +1359,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F221 из лаборатории «Внутри/снаружи»', 'Photo F221 from the Inside/Outside laboratory'),
     caption: l('F221', 'F221'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2974.jpg',
@@ -1367,7 +1367,7 @@ export const eventMedia: Media[] = [
       sha256: '3ef002c6f2ab4415c8e165d9e86e2446974f071deecd0ed6f8e196a34389cb49',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2974.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2974.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f222',
@@ -1379,7 +1379,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F222 из лаборатории «Внутри/снаружи»', 'Photo F222 from the Inside/Outside laboratory'),
     caption: l('F222', 'F222'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2975.jpg',
@@ -1387,7 +1387,7 @@ export const eventMedia: Media[] = [
       sha256: '8665f41c7721ef34a432603417f2a17de85275341f719e5bf17402c96b1899bd',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2975.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2975.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f238',
@@ -1399,7 +1399,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F238 из лаборатории «Внутри/снаружи»', 'Photo F238 from the Inside/Outside laboratory'),
     caption: l('F238', 'F238'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2993.jpg',
@@ -1407,7 +1407,7 @@ export const eventMedia: Media[] = [
       sha256: '62f40474bbe3d99b1a8836fec169c0f21d8cd47dc58eb1849d00dcf664419b7f',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2993.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2993.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f248',
@@ -1419,7 +1419,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F248 из лаборатории «Внутри/снаружи»', 'Photo F248 from the Inside/Outside laboratory'),
     caption: l('F248', 'F248'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_3010.jpg',
@@ -1427,7 +1427,7 @@ export const eventMedia: Media[] = [
       sha256: 'c58576fef7570383c737f236996f29be87d4a23ee086476168598968a035fa53',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_3010.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_3010.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f208',
@@ -1439,7 +1439,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F208 из лаборатории «Внутри/снаружи»', 'Photo F208 from the Inside/Outside laboratory'),
     caption: l('F208', 'F208'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2958.jpg',
@@ -1447,7 +1447,7 @@ export const eventMedia: Media[] = [
       sha256: '78238b7b08920cac190b41dc8dc77603b8f2e7d59009c9b33ccace93507ad475',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2958.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2958.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f192',
@@ -1459,7 +1459,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F192 из лаборатории «Внутри/снаружи»', 'Photo F192 from the Inside/Outside laboratory'),
     caption: l('F192', 'F192'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2941.jpg',
@@ -1467,7 +1467,7 @@ export const eventMedia: Media[] = [
       sha256: '41f3752e77cc5b4c4cc4e631f8f92e7d21521cb970f6f9dd1cbef38b0fd77e76',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2941.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2941.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f180',
@@ -1479,7 +1479,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F180 из лаборатории «Внутри/снаружи»', 'Photo F180 from the Inside/Outside laboratory'),
     caption: l('F180', 'F180'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2928.jpg',
@@ -1487,7 +1487,7 @@ export const eventMedia: Media[] = [
       sha256: 'c41ada9a7c4d1f69bee67df55b9fd46f10270f99c83f14afe2c9cb0659513691',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2928.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2928.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f126',
@@ -1499,7 +1499,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F126 из лаборатории «Внутри/снаружи»', 'Photo F126 from the Inside/Outside laboratory'),
     caption: l('F126', 'F126'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2852.jpg',
@@ -1507,7 +1507,7 @@ export const eventMedia: Media[] = [
       sha256: '81faf4b1fa0e396a5925a82cf983811b78dde463333e6b6f74c7729608aabc04',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2852.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2852.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f100',
@@ -1519,7 +1519,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F100 из лаборатории «Внутри/снаружи»', 'Photo F100 from the Inside/Outside laboratory'),
     caption: l('F100', 'F100'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_2825.jpg',
@@ -1527,7 +1527,7 @@ export const eventMedia: Media[] = [
       sha256: 'ed02ecce45087d073d28e0248856aaf66c229c6284eec53263e41a99642af4e3',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_2825.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_2825.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'isadora-2026-f242',
@@ -1539,7 +1539,7 @@ export const eventMedia: Media[] = [
     alt: l('Фото F242 из лаборатории «Внутри/снаружи»', 'Photo F242 from the Inside/Outside laboratory'),
     caption: l('F242', 'F242'),
     credit: l('Юлия Дударева', 'Yulia Dudareva'),
-    rights: 'review',
+    rights: 'cleared',
     originalAccess: 'internal',
     archiveSource: {
       path: 'isadora-2026/yulia-dudareva/DSC_3004.jpg',
@@ -1547,7 +1547,7 @@ export const eventMedia: Media[] = [
       sha256: '944fcafc7f1758312c3d30535f47156fc69375930a62d1336b926268ee2ccf7d',
       sourceIds: ['isadora-2026'],
     },
-    source: 'Dell event archive: originals/yulia-dudareva/DSC_3004.jpg',
+    source: 'Dell event archive: originals/yulia-dudareva/DSC_3004.jpg; owner confirmed publication rights 2026-11-30',
   },
   {
     id: 'ashram-neuro-art-dance-poster',
