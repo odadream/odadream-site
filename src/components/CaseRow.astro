@@ -2,7 +2,7 @@
 import DevPublicationMark from './DevPublicationMark.astro';
 import type { CaseEvent, Lang } from '../data/site';
 import { caseUrl } from '../lib/routes';
-import { caseTypeLabels, participationLabels, contextLabels, formatCaseDate } from '../lib/case-presentation';
+import { caseTypeLabels, contextLabels, formatCaseDate } from '../lib/case-presentation';
 import CalloutLink from './CalloutLink.astro';
 export interface Props {
   item: Pick<
@@ -19,6 +19,7 @@ export interface Props {
     | 'type'
     | 'context'
     | 'participationStatus'
+    | 'participationRole'
     | 'event'
   >;
   lang: Lang;
@@ -50,7 +51,7 @@ const overview = presentation === 'overview';
         <p>{formatCaseDate(item, lang)}</p>
         <p>{item.place[lang]}</p>
         <p>{caseTypeLabels[item.type][lang]}</p>
-        <p>{participationLabels[item.participationStatus][lang]}</p>
+        {item.participationRole && <p>{item.participationRole[lang]}</p>}
         {item.context !== 'public' && <p>{contextLabels[item.context][lang]}</p>}
       </div>
     )}

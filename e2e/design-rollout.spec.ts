@@ -68,9 +68,7 @@ for (const theme of ['light', 'dark']) {
                     'action',
                   ],
               case: (record.anchors ?? [])
-                .filter((id) =>
-                  ['case-contribution', 'case-story', 'case-context', 'case-evidence'].includes(id),
-                )
+                .filter((id) => ['case-contribution', 'case-context', 'case-evidence'].includes(id))
                 .map((id) => (id === 'case-evidence' ? 'document' : 'editorial')),
             };
             if (!blocks.length) errors.push('missing common sections');

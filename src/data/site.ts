@@ -164,6 +164,9 @@ export interface WorkConfiguration extends ParticipationDetail {
   publication: Publication;
 }
 export interface CaseEvent extends CaseDetail {
+  participationRole?: Localized;
+  placeUrl?: string;
+  eventLinks?: { href: string; title: Localized }[];
   sourceUrl?: string;
   /** Curated subsets of this event's media, shown on the corresponding work. */
   workSelections?: { workId: string; media: string[] }[];

@@ -245,7 +245,8 @@ export const createPages = (
         description: item.summary[lang],
         anchors: [
           ...caseSectionIds(item),
-          ...((item.presentationMedia ?? item.media).length > 1 ? ['case-gallery'] : []),
+          ...((item.presentationMedia ?? item.media).length > 0 ? ['case-gallery'] : []),
+          ...(item.storyMedia?.length ? ['case-story-gallery'] : []),
         ],
       })),
   ]);

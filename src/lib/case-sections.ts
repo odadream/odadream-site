@@ -5,9 +5,11 @@ export function caseSectionIds(item: {
   presentationMedia?: readonly string[];
   organizationRoles: readonly unknown[];
   participants: readonly unknown[];
+  contextParagraphs?: readonly unknown[];
   limitations: readonly unknown[];
   evidence: readonly string[];
   sourceUrl?: string;
+  eventLinks?: readonly unknown[];
   work?: string;
   programme?: string;
   relatedWorks?: readonly string[];
@@ -15,14 +17,15 @@ export function caseSectionIds(item: {
 }) {
   return [
     'case-contribution',
-    ...(item.story.length || (item.presentationMedia ?? item.media).length > 5 ? ['case-story'] : []),
+    ...(item.story.length ? ['case-story'] : []),
     ...(item.organizationRoles.length ||
     item.participants.length ||
+    item.contextParagraphs?.length ||
     item.limitations.length ||
     item.relatedWorks?.some((id) => id !== item.work) ||
     item.relatedProgrammes?.some((id) => id !== item.programme)
       ? ['case-context']
       : []),
-    ...(item.evidence.length || item.sourceUrl ? ['case-evidence'] : []),
+    ...(item.evidence.length || item.sourceUrl || item.eventLinks?.length ? ['case-evidence'] : []),
   ];
 }

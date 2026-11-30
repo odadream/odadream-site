@@ -15,7 +15,7 @@ const { sections, lang, anchorPrefix, excludeSources = [], presentedMedia = [] }
 <div class="editorial-sections">
   {sections.map((section) => (
     <article id={`${anchorPrefix}-${section.id}`}>
-      <h3>{section.title[lang]}</h3>
+      {!section.hideHeading && <h3>{section.title[lang]}</h3>}
       {section.body[lang].split(/\n\s*\n/).map((paragraph) => (
         <p>{paragraph}</p>
       ))}

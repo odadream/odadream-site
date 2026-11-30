@@ -51,7 +51,7 @@ export const publicationPlan: PublicationPlan = {
   ],
   educationOverview: true,
   cases: [
-    ...additionalEvents.map((item) => item.id),
+    ...additionalEvents.filter((item) => item.publication === 'published').map((item) => item.id),
     'tsiolkovsky-2026',
     'tsiolkovsky-2025',
     'dano-2025',

@@ -6,9 +6,17 @@ import { educationEventRefs } from './additional-programmes';
 export interface CaseDetail {
   /** Curated page selection; archival media ownership remains intact. First item is the cover. */
   presentationMedia?: string[];
+  coverMedia?: string;
+  storyMedia?: string[];
   story: EditorialSection[];
   organizationRoles: { organizationId: string; role: OrganizationRole; description: Localized }[];
-  participants: { name: Localized; role: Localized }[];
+  contextParagraphs?: Localized[];
+  participants: {
+    name: Localized;
+    role: Localized;
+    affiliation?: { title: Localized; href: string };
+    quote?: Localized;
+  }[];
   limitations: Localized[];
   sourceRefs: SourceReference[];
 }

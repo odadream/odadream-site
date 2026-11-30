@@ -17,7 +17,7 @@ import Chronology from './Chronology.astro';
 import CaseArchive from './CaseArchive.astro';
 import CollectiveFeedback from './CollectiveFeedback.astro';
 import MediaCropTrigger from './MediaCropTrigger.astro';
-import { caseTypeLabels, participationLabels, formatCaseDate } from '../lib/case-presentation';
+import { caseTypeLabels, formatCaseDate } from '../lib/case-presentation';
 import ProgrammeCard from './ProgrammeCard.astro';
 import ParticipationPanel from './ParticipationPanel.astro';
 import RecognitionCard from './RecognitionCard.astro';
@@ -68,6 +68,14 @@ const ru = lang === 'ru';
 const work = page.kind === 'work' ? works.find((x) => x.slug === page.slug) : undefined;
 const oneCase = page.kind === 'case' ? cases.find((x) => x.slug === page.slug) : undefined;
 const caseMedia = oneCase ? (oneCase.presentationMedia ?? oneCase.media) : [];
+const caseCaptionTitles = oneCase?.storyMedia
+  ? Object.fromEntries(
+      oneCase.media.flatMap((id) => {
+        const item = mediaById(id);
+        return item ? [[id, item.caption[lang]]] : [];
+      }),
+    )
+  : undefined;
 const caseSections = oneCase ? caseSectionIds(oneCase) : [];
 const caseRelatedLinks = oneCase
   ? [
@@ -1461,19 +1469,20 @@ const timeline = selectHomepageEvents(cases);
     <div class="work-layout">
       <div class="work-main">
         <h1>{oneCase.title[lang]}</h1>
+        {oneCase.coverMedia && <MediaFigure id={oneCase.coverMedia} lang={lang} priority />}
         <p class="lead">{oneCase.summary[lang]}</p>
-        {caseMedia[0] && <MediaFigure id={caseMedia[0]} lang={lang} priority />}
-        {caseMedia.length > 1 && (
+        {caseMedia.length > 0 && (
           <MediaGallery
             id="case-gallery"
+            captionTitles={caseCaptionTitles}
             contextEventId={oneCase.id}
-            items={caseMedia.slice(1, 5).flatMap((id) => {
+            items={caseMedia.flatMap((id) => {
               const item = mediaById(id);
               return item ? [item] : [];
             })}
             lang={lang}
             compact
-            label={ru ? 'Первый взгляд' : 'First look'}
+            label={ru ? 'Фото и видео' : 'Photos and videos'}
           />
         )}
         <DetailSection
@@ -1482,10 +1491,30 @@ const timeline = selectHomepageEvents(cases);
           family={family}
           section={1}
           lang={lang}
-          label={ru ? 'Участие' : 'Participation'}
-          title={ru ? 'Роль ODA.dream' : 'ODA.dream’s role'}
+          label={ru ? 'Участие' : 'Contribution'}
+          title={ru ? 'О событии' : 'About the event'}
         >
-          <p>{oneCase.role[lang]}</p>
+          {oneCase.story.length ? (
+            <div id="case-story">
+              <EditorialSections sections={oneCase.story} lang={lang} anchorPrefix="case-story" />
+            </div>
+          ) : (
+            <p>{oneCase.role[lang]}</p>
+          )}
+          {!!oneCase.storyMedia?.length && (
+            <MediaGallery
+              id="case-story-gallery"
+              captionTitles={caseCaptionTitles}
+              contextEventId={oneCase.id}
+              items={oneCase.storyMedia.flatMap((id) => {
+                const item = mediaById(id);
+                return item ? [item] : [];
+              })}
+              lang={lang}
+              compact
+              label={ru ? 'Дополнительные фото и видео' : 'Additional photos and videos'}
+            />
+          )}
           <div class="link-row">
             {recognitions
               .filter((row) => row.event === oneCase.id)
@@ -1496,45 +1525,19 @@ const timeline = selectHomepageEvents(cases);
               ))}
           </div>
         </DetailSection>
-        {caseSections.includes('case-story') && (
-          <DetailSection
-            id="case-story"
-            kind="editorial"
-            family={family}
-            section={caseSections.indexOf('case-story') + 1}
-            lang={lang}
-            label={ru ? 'Участие' : 'Contribution'}
-            title={ru ? 'О событии' : 'About the event'}
-          >
-            <EditorialSections sections={oneCase.story} lang={lang} anchorPrefix="case-story" />
-            {caseMedia.length > 5 && (
-              <>
-                <h3>{ru ? 'Материалы события' : 'Event materials'}</h3>
-                <MediaGallery
-                  id="case-gallery-continued"
-                  contextEventId={oneCase.id}
-                  compact
-                  items={caseMedia.slice(5).flatMap((id) => {
-                    const item = mediaById(id);
-                    return item ? [item] : [];
-                  })}
-                  lang={lang}
-                  label={ru ? 'Материалы события' : 'Event materials'}
-                />
-              </>
-            )}
-          </DetailSection>
-        )}
         {caseSections.includes('case-context') && (
           <DetailSection
             id="case-context"
             kind="editorial"
             family={family}
-            section={caseSections.indexOf('case-context') + 1}
+            section={caseSections.filter((id) => id !== 'case-story').indexOf('case-context') + 1}
             lang={lang}
             label={ru ? 'Контекст' : 'Context'}
             title={ru ? 'Контекст и участники' : 'Context and participants'}
           >
+            {oneCase.contextParagraphs?.map((paragraph) => (
+              <p>{paragraph[lang]}</p>
+            ))}
             {oneCase.organizationRoles.length > 0 && (
               <ul class="facts">
                 {oneCase.organizationRoles.map((item) => (
@@ -1550,7 +1553,21 @@ const timeline = selectHomepageEvents(cases);
                 <div class="list-row">
                   <div>
                     <h3>{person.name[lang]}</h3>
-                    <p>{person.role[lang]}</p>
+                    <p>
+                      {person.role[lang]}
+                      {person.affiliation && (
+                        <>
+                          {' '}
+                          <CalloutLink href={person.affiliation.href} rel="external">
+                            {person.affiliation.title[lang]}
+                          </CalloutLink>
+                          .
+                        </>
+                      )}
+                    </p>
+                    {person.quote && (
+                      <blockquote class="quote quote--compact">{person.quote[lang]}</blockquote>
+                    )}
                   </div>
                 </div>
               ))}
@@ -1572,11 +1589,18 @@ const timeline = selectHomepageEvents(cases);
             id="case-evidence"
             kind="document"
             family={family}
-            section={caseSections.indexOf('case-evidence') + 1}
+            section={caseSections.filter((id) => id !== 'case-story').indexOf('case-evidence') + 1}
             lang={lang}
             label={ru ? 'Основание сведений' : 'Sources'}
             title={ru ? 'Материалы о событии' : 'Event documentation'}
           >
+            {oneCase.eventLinks?.map((link) => (
+              <p>
+                <CalloutLink href={link.href} rel="external">
+                  {link.title[lang]}
+                </CalloutLink>
+              </p>
+            ))}
             {oneCase.sourceUrl && (
               <p>
                 <CalloutLink href={oneCase.sourceUrl} rel="external">
@@ -1618,11 +1642,15 @@ const timeline = selectHomepageEvents(cases);
             { label: 'ID', value: oneCase.legacyId ?? oneCase.id },
             { label: ru ? 'Тип' : 'Type', value: caseTypeLabels[oneCase.type][lang] },
             { label: ru ? 'Дата' : 'Date', value: formatCaseDate(oneCase, lang) },
-            {
-              label: ru ? 'Статус участия' : 'Participation status',
-              value: participationLabels[oneCase.participationStatus][lang],
-            },
-            { label: ru ? 'Место' : 'Place', value: oneCase.place[lang] },
+            ...(oneCase.participationRole
+              ? [
+                  {
+                    label: ru ? 'Роль участия' : 'Participation role',
+                    value: oneCase.participationRole[lang],
+                  },
+                ]
+              : []),
+            { label: ru ? 'Место' : 'Place', value: oneCase.place[lang], href: oneCase.placeUrl },
             ...(oneCase.work || oneCase.programme || oneCase.method
               ? [
                   {

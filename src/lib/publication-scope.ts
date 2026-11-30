@@ -281,6 +281,11 @@ export function createPublicationScope(source: CatalogueSource, plan: Publicatio
   }));
   const safeCases = cases.map((row) => ({
     ...row,
+    coverMedia:
+      row.coverMedia && row.media.includes(row.coverMedia) && availableMedia.has(row.coverMedia)
+        ? row.coverMedia
+        : undefined,
+    storyMedia: row.storyMedia?.filter((id) => row.media.includes(id) && availableMedia.has(id)),
     presentationMedia: row.presentationMedia?.filter(
       (id) => row.media.includes(id) && availableMedia.has(id),
     ),
@@ -526,6 +531,9 @@ export function createPublicationScope(source: CatalogueSource, plan: Publicatio
             'featuredOnHome',
             'type',
             'place',
+            'placeUrl',
+            'participationRole',
+            'eventLinks',
             'role',
             'work',
             'method',
@@ -533,7 +541,10 @@ export function createPublicationScope(source: CatalogueSource, plan: Publicatio
             'story',
             'organizationRoles',
             'presentationMedia',
+            'coverMedia',
+            'storyMedia',
             'participants',
+            'contextParagraphs',
             'limitations',
             'organizations',
             'evidence',

@@ -9,6 +9,7 @@ export interface SourceReference {
 }
 export interface EditorialSection {
   id: string;
+  hideHeading?: boolean;
   title: Localized;
   body: Localized;
   links?: SourceLink[];
@@ -77,6 +78,11 @@ export interface CooperationPage {
 // Exact bytes of dated V1 and owner-provided editorial snapshots, not current availability claims.
 export const sourceSnapshots: Record<string, SourceReference> = {
   ...recognitionSourceSnapshots,
+  'event-isadora-2026.md': {
+    file: 'event-isadora-2026.md',
+    sha256: '7e0d1cb2de19de4c67f47ec8848d7b966c7a650be4ad20fddf2043fe396b8ee9',
+    snapshot: '2026-11-30',
+  },
   ...methodTechnologySources,
   'Obsidian_Tavrida_Gastro_2025.md': {
     file: 'Obsidian_Tavrida_Gastro_2025.md',
