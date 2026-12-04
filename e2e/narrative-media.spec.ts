@@ -3,10 +3,19 @@ import { execFileSync } from 'node:child_process';
 
 test('festival gallery describes individual frames while viewer keeps event context', async ({ page }) => {
   for (const [lang, descriptions] of [
-    ['ru', ['Подключение нейроинтерфейсов', 'Зрительница с микрофоном', 'Исполнители и участники на сцене']],
+    [
+      'ru',
+      [
+        'Интерференция · афиша 2026',
+        'Подключение нейроинтерфейсов',
+        'Зрительница с микрофоном',
+        'Исполнители и участники на сцене',
+      ],
+    ],
     [
       'en',
       [
+        'Interference · 2026 poster',
         'Fitting neurointerfaces',
         'Audience member with a microphone',
         'Performers and participants on stage',

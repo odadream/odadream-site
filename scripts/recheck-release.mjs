@@ -9,6 +9,8 @@ const browserFiles = [
   'e2e/reading-profile.spec.ts',
   'e2e/media-gallery.spec.ts',
   'e2e/evidence-migration.spec.ts',
+  'e2e/full-history-migration.spec.ts',
+  'e2e/narrative-media.spec.ts',
   'e2e/full-materials.spec.ts',
   'e2e/home-statistics.spec.ts',
   'e2e/site.spec.ts',

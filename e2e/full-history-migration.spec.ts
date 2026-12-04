@@ -8,7 +8,7 @@ test('full chronology separates contributions, education, research and applicati
     await expect(page.locator('#case-tavrida-gastro-2025')).toContainText(
       lang === 'ru' ? 'Мозг и вкус' : 'Brain and Taste',
     );
-    await expect(page.locator('.case-row')).toHaveCount(45);
+    await expect(page.locator('.case-row')).toHaveCount(46);
     await expect(page.locator('[data-case-id="oktava-2021"]')).toHaveAttribute(
       'data-participation-status',
       'held',

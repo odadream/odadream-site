@@ -57,6 +57,14 @@ export const eventContexts: Record<string, EventContext> = {
     kaluga,
     ikc,
   ),
+  'isadora-2026': event(
+    'isadora-2026',
+    'festival',
+    'XXII Международный фестиваль современной хореографии «Айседора»',
+    '22nd Isadora International Festival of Contemporary Choreography',
+    moscow,
+    l('Малые своды ГЭС-2', 'Small Vaults at GES-2'),
+  ),
   'tsiolkovsky-2025': event(
     'tsiolkovsky-2025',
     'festival',
