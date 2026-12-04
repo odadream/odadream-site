@@ -2220,7 +2220,6 @@ const imageRecords: Media[] = records.map((row) => ({
   rights: 'cleared',
   originalAccess: 'internal',
   alt: row.alt ?? row.caption,
-  credit: { ru: 'Архив ODA.dream', en: 'ODA.dream archive' },
   source: row.id.startsWith('abrau-2026-')
     ? 'https://t.me/abrau_durso_official/2879; owner-selected photographs 2026-10-15'
     : `ODA.dream archive ${row.archiveSource!.path}; owner permission for full material migration, 2026-10-05/07/15`,

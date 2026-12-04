@@ -177,7 +177,7 @@
   flex-wrap: nowrap;
   align-items: center;
   gap: var(--s2);
-  padding-block: var(--s2);
+  padding-block: var(--media-micro-image-gap);
   color: var(--muted);
   min-width: 0;
 }
@@ -189,19 +189,6 @@
 }
 .media-open {
   position: relative;
-}
-.media-open__mark {
-  position: absolute;
-  right: var(--s2);
-  bottom: var(--s2);
-  width: var(--s6);
-  height: var(--s6);
-  display: grid;
-  place-items: center;
-  color: var(--hero-ink);
-  background: var(--hero-control-surface);
-  border: var(--annotation-rule) solid var(--hero-rule);
-  pointer-events: none;
 }
 .technical-mark {
   display: inline-block;

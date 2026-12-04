@@ -49,10 +49,6 @@ export const methodTechnologyMedia: Media[] = [
       ru: 'Мощность четырёх ритмов во времени · иллюстрация из материалов заявки',
       en: 'Four rhythm powers over time · illustration from the application materials',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source:
       'Patent illustration selected by owner 2026-10-23; explanatory output only, no processing diagrams or formulas.',
   },
@@ -72,10 +68,6 @@ export const methodTechnologyMedia: Media[] = [
     caption: {
       ru: 'Те же ритмы в круговом представлении · иллюстрация из материалов заявки',
       en: 'The same rhythms in polar form · illustration from the application materials',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source:
       'Patent illustration selected by owner 2026-10-23; explanatory output only, no processing diagrams or formulas.',
@@ -97,10 +89,6 @@ export const methodTechnologyMedia: Media[] = [
       ru: 'MindDB · пример 1 · архивный кадр нейромандалы, 2024',
       en: 'MindDB · example 1 · archival Neuromandala frame, 2024',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source:
       'Owner-selected anonymous visual example 2026-10-23; no participant identifiers, raw EEG, report or diagnostic attribution.',
   },
@@ -121,10 +109,6 @@ export const methodTechnologyMedia: Media[] = [
       ru: 'MindDB · пример 2 · архивный кадр нейромандалы, 2024',
       en: 'MindDB · example 2 · archival Neuromandala frame, 2024',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source:
       'Owner-selected anonymous visual example 2026-10-23; no participant identifiers, raw EEG, report or diagnostic attribution.',
   },
@@ -144,10 +128,6 @@ export const methodTechnologyMedia: Media[] = [
     caption: {
       ru: 'MindDB · пример 3 · архивный кадр нейромандалы, 2024',
       en: 'MindDB · example 3 · archival Neuromandala frame, 2024',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source:
       'Owner-selected anonymous visual example 2026-10-23; no participant identifiers, raw EEG, report or diagnostic attribution.',

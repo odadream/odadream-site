@@ -19,10 +19,6 @@ export const archiveVideos: Media[] = [
       ru: 'Маяк · исследование сложной деформации; видеорендер проектной модели',
       en: 'Lighthouse · complex deformation study; video render of a design model',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source: 'V1 Lighthouse source animation; owner permission for full artwork/material migration 2026-10-07',
     archiveSource: {
       path: '/media/works/lighthouse/blended-spin.m4v',
@@ -50,10 +46,6 @@ export const archiveVideos: Media[] = [
       ru: 'Маяк · исследование вращения и скручивания; видеорендер проектной модели',
       en: 'Lighthouse · rotation and twisting study; video render of a design model',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source: 'V1 Lighthouse source animation; owner permission for full artwork/material migration 2026-10-07',
     archiveSource: {
       path: '/media/works/lighthouse/spin-twist.m4v',
@@ -79,10 +71,6 @@ export const archiveVideos: Media[] = [
     caption: {
       ru: 'Парадокс Успеха · стенд ЭкоНивы, DANO',
       en: 'Paradox of Success · EkoNiva stand, DANO',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source:
       'Owner-authorized media migration 2026-10-15; D:/YandexDisk/Public/odadream_media_kit/neurobattle/99_MEDIA_METADATA.json',
@@ -111,10 +99,6 @@ export const archiveVideos: Media[] = [
       ru: 'Парадокс Успеха · Ветер перемен',
       en: 'Paradox of Success · Wind of Change',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source:
       'Owner-authorized media migration 2026-10-15; D:/YandexDisk/Public/odadream_media_kit/neurobattle/99_MEDIA_METADATA.json',
     archiveSource: {
@@ -141,10 +125,6 @@ export const archiveVideos: Media[] = [
     caption: {
       ru: 'MindShow · проекция на Гиперкубе в Сколково',
       en: 'MindShow · projection on the Hypercube in Skolkovo',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source:
       'Owner-authorized media migration 2026-10-15; D:/YandexDisk/Public/odadream_media_kit/mindshow/99_MEDIA_METADATA.json',
@@ -173,10 +153,6 @@ export const archiveVideos: Media[] = [
       ru: 'Нейровизуальная программа · Дикая Мята',
       en: 'Neurovisual programme · Wild Mint',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source:
       'Owner-authorized media migration 2026-10-15; D:/YandexDisk/Public/odadream_media_kit/mindshow/99_MEDIA_METADATA.json',
     archiveSource: {
@@ -203,10 +179,6 @@ export const archiveVideos: Media[] = [
     caption: {
       ru: 'Лекция с нейровизуальной демонстрацией · Мастерская Мультимедиа ТСХР',
       en: 'Lecture with a neurovisual demonstration · TSKhR Multimedia Workshop',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source:
       'Owner-authorized media migration 2026-10-15; D:/YandexDisk/Public/odadream_media_kit/lectures/99_MEDIA_METADATA.json',
@@ -235,10 +207,6 @@ export const archiveVideos: Media[] = [
       ru: 'Мастер-класс о нейротехнологиях · Инновационный культурный центр, Калуга',
       en: 'Neurotechnology workshop · Innovative Cultural Centre, Kaluga',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source:
       'Owner-authorized media migration 2026-10-15; D:/YandexDisk/Public/odadream_media_kit/lectures/99_MEDIA_METADATA.json',
     archiveSource: {
@@ -266,10 +234,6 @@ export const archiveVideos: Media[] = [
     caption: {
       ru: 'Нейросинхронизация · визуальный результат лаборатории, фрагмент 03:00–03:30',
       en: 'Neurosynchronization · laboratory visual output, excerpt 03:00–03:30',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source:
       'Owner-authorized media migration 2026-10-15; Golem Neurosync / Sync Circle media shortlist, 2026-09-09',
@@ -302,10 +266,6 @@ export const archiveVideos: Media[] = [
       ru: 'Ментальный кристалл · Элиста',
       en: 'Mental Crystal · Elista',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source: 'Owner-selected archive material, 2026-10-15',
     archiveSource: {
       path: 'D:/YandexDisk/_ODA2/События/25-10-29 Красные ворота/ODA.Dream - работы/Ментальный кристалл.mp4',
@@ -332,10 +292,6 @@ export const archiveVideos: Media[] = [
     caption: {
       ru: 'Сценическая Нейромандала с ИИ · фрагмент второй минуты',
       en: 'Stage Neuromandala with AI · second-minute excerpt',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source: 'https://dzen.ru/video/watch/68ab14db0c5cde33fece8b5f',
     archiveSource: {
@@ -367,10 +323,6 @@ export const archiveVideos: Media[] = [
       ru: 'MindShow · Портал 2030–2050, фрагмент проекции',
       en: 'MindShow · Portal 2030–2050, projection excerpt',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source: 'Owner-selected archive material, 2026-10-15',
     archiveSource: {
       path: 'D:/YandexDisk/_ODA2/События/24-09-06 Гиперкуб Сколково/Видео с мероприятия/1014.mp4',
@@ -401,10 +353,6 @@ export const archiveVideos: Media[] = [
       ru: 'Нейромандала · Метафоры, диффузия',
       en: 'Neuromandala · Metaphors, diffusion',
     },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
-    },
     source: 'Owner-selected archive material, 2026-10-15',
     archiveSource: {
       path: 'D:/YandexDisk/_ODA2/События/25-10-30 НУР NOW 2026/Нейромандала - Метафоры 2.mp4',
@@ -430,10 +378,6 @@ export const archiveVideos: Media[] = [
     caption: {
       ru: 'Интерференция реальностей · трейлер',
       en: 'Interference of Realities · trailer',
-    },
-    credit: {
-      ru: 'Архив ODA.dream',
-      en: 'ODA.dream archive',
     },
     source: 'Owner-selected archive material, 2026-10-15',
     archiveSource: {

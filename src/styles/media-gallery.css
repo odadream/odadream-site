@@ -6,15 +6,18 @@
   --dev-framing-position: 50% 50%;
   --gallery-item-count: var(--gallery-columns-wide);
 }
-.media-figure > .media-microcaption {
-  display: grid;
-  gap: var(--media-micro-line-gap);
+:is(.media-figure, .studio-portrait, .collective-feedback) > figcaption,
+.recognition-wall figure > figcaption {
   margin: var(--media-micro-image-gap) 0 0;
   padding: 0;
   font-size: var(--media-micro-type);
   line-height: var(--media-micro-leading);
   color: var(--media-micro-ink);
   overflow-wrap: anywhere;
+}
+.media-figure > .media-microcaption {
+  display: grid;
+  gap: var(--media-micro-line-gap);
 }
 .media-microcaption__identity {
   display: flex;

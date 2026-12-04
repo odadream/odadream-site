@@ -1,5 +1,5 @@
 schema_version: 1
-updated: 2026-11-06
+updated: 2026-11-10
 maintainer: ODA.dream site team
 status_values: [planned, in_progress, blocked, done]
 priority_values: [P0, P1, P2]
@@ -920,6 +920,7 @@ items:
       - Плитка/крупная последовательность описаны и показаны на стенде; фото разных пропорций, схемы, афиши и документы проверены.
       - Для обрезки задана важная область; документ показывается целиком, подпись/alt/авторство сохраняются.
       - Увеличение, клавиатура и переключение действуют на всю подборку; видео использует VideoPreview.
+      - Встроенное видео использует штатный полноэкранный режим. У видеопревью сохранено открытие просмотра.
       - Нет overflow/потери смысла на 390/601/797/1440/1920 px в RU/EN и обеих темах; оригиналы не предзагружаются.
     depends_on:
       - VIDEO-PREVIEW-01
@@ -2292,6 +2293,27 @@ items:
       - ANALYTICS-MIGRATION-01
       - DESIGN-COLOPHON-GEOMETRY-02
     source: 'Авторская обратная связь 2026-10-12: главная RU, desktop; docs/SITE-PRINCIPLES.md'
+
+  - id: OPS-SITEMAP-DRIVE-01
+    title: Зеркалировать опубликованную sitemap в Google Drive
+    area: release
+    priority: P2
+    status: done
+    scope: local_tooling
+    request_kind: owner_request
+    outcome: Собранная карта сайта доступна в Drive «ODA · Website» и обновляется без дублей; каноном остаётся сборка.
+    acceptance:
+      - scripts/publish-sitemap-drive.mjs копирует dist/sitemap.xml, dist/sitemap-0.xml и dist/robots.txt
+        в одну папку Drive, обновляя существующие файлы по неизменным file ID.
+      - Перед загрузкой проверяется sitemapindex и непустой набор loc; файл с совпадающим md5 пропускается,
+        --force и --dry-run предусмотрены.
+      - npm run build не делает сетевых записей; зеркало запускается отдельно или через npm run build:drive.
+        Учётные данные в репозитории не хранятся.
+      - Обратное чтение отсутствует — изменения в Drive не влияют на публикуемый сайт.
+    verification: '10.11.2026: создана папка 16K_-QZxvN2iXbNFMYElwbbHKMyhj-eJc; загружены 3 файла
+      (184 URL); повторный запуск — 0 записей, 3 без изменений; --force обновил те же file ID. Содержимое
+      сверено с dist и с ответом https://odadream.art/sitemap.xml.'
+    source: 'Запрос владельца 2026-11-10: sitemap на Google Drive с синхронизацией от локальной сборки.'
 
 migration_progress:
   scope_version: v2-full-content-2026-10-07.1

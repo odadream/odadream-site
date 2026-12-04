@@ -2,7 +2,6 @@
 import DevPublicationMark from './DevPublicationMark.astro';
 import MediaRegister from './MediaRegister.astro';
 import MediaCropTrigger from './MediaCropTrigger.astro';
-import TechnicalMark from './TechnicalMark.astro';
 import VideoPreview from './VideoPreview.astro';
 import { mediaFit, mediaPositionStyle, type MediaItem, type MediaFit } from '../lib/media-presentation';
 import { mediaById } from '../data/catalogue';
@@ -17,7 +16,6 @@ interface Props {
   priority?: boolean;
   register?: 'expanded' | 'disclosure';
   compact?: boolean;
-  showOpenMark?: boolean;
   cropControl?: boolean;
   viewerCaption?: string;
   /** An explicit context destination, never an implicit link back to the open page. */
@@ -33,7 +31,6 @@ const {
   previewVideo = false,
   register = 'expanded',
   compact = false,
-  showOpenMark = true,
   cropControl = true,
   viewerCaption,
   detailsHref,
@@ -84,11 +81,6 @@ const presentation = item ? mediaFit(item, fit) : 'natural';
               fetchpriority={priority ? 'high' : 'auto'}
             />
           </picture>
-          {showOpenMark && (
-            <span class="media-open__mark">
-              <TechnicalMark kind="expand" />
-            </span>
-          )}
         </button>
       ) : previewVideo && item.poster ? (
         <button
@@ -114,11 +106,6 @@ const presentation = item ? mediaFit(item, fit) : 'natural';
             height={item.height}
             focusable={false}
           />
-          {showOpenMark && (
-            <span class="media-open__mark">
-              <TechnicalMark kind="expand" />
-            </span>
-          )}
         </button>
       ) : (
         <>
@@ -130,22 +117,6 @@ const presentation = item ? mediaFit(item, fit) : 'natural';
             preload="none"
             data-media-id={item.id}
           />
-          <button
-            type="button"
-            class="button"
-            data-lightbox
-            data-kind="video"
-            data-gallery-item={gallery ? '' : undefined}
-            data-src={item.src}
-            data-poster={item.poster}
-            data-alt={item.alt[lang]}
-            data-caption={viewerCaption ?? item.caption[lang]}
-            data-credit={item.credit?.[lang]}
-            data-details-href={detailsHref}
-          >
-            <TechnicalMark kind="expand" />
-            {lang === 'ru' ? 'Открыть видео' : 'Open video'}
-          </button>
         </>
       )}
       {cropControl && <MediaCropTrigger item={item} lang={lang} view="gallery" />}

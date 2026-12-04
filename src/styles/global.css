@@ -1523,9 +1523,8 @@ figcaption {
 .media-gallery .media-figure {
   min-width: 0;
 }
-.media-figure figcaption {
+.media-figure > figcaption {
   flex-wrap: wrap;
-  margin-top: var(--s2);
 }
 .media-credit {
   color: var(--muted);
@@ -1798,7 +1797,6 @@ figcaption {
 .collective-feedback figcaption {
   display: block;
   max-width: var(--copy-measure);
-  margin-top: var(--gap-copy);
 }
 .collective-feedback > p {
   margin-top: var(--gap-copy);
@@ -1873,10 +1871,6 @@ details[open] > summary > [data-disclosure-mark] {
   width: 100%;
   height: auto;
 }
-.studio-portrait figcaption {
-  padding: var(--s2);
-}
-
 .media-figure[data-preview='compact'] .media-open {
   background: var(--plane-middle);
 }
@@ -2049,11 +2043,6 @@ summary:hover {
   height: 100%;
   object-fit: contain;
   object-position: center bottom;
-}
-.recognition-wall figcaption {
-  margin-block-start: var(--gap-label);
-  color: var(--muted);
-  font: 400 var(--type-annotation)/var(--leading-note) var(--mono);
 }
 .recognition-wall__missing {
   min-height: var(--recognition-wall-preview-height);
