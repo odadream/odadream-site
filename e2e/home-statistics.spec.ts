@@ -39,13 +39,14 @@ for (const lang of ['ru', 'en']) {
       lang === 'ru' ? 'Фестиваль Циолковского' : 'Tsiolkovsky Festival',
     );
     const wall = page.locator('#home-recognition-wall');
-    await expect(wall.locator('figure')).toHaveCount(17);
-    await expect(wall.locator('[data-lightbox]')).toHaveCount(17);
+    await expect(wall.locator('figure')).toHaveCount(18);
+    await expect(wall.locator('[data-lightbox]')).toHaveCount(18);
     const creditIds = await wall
       .locator('figure')
       .evaluateAll((figures) => figures.map((figure) => figure.getAttribute('data-recognition-id')));
     expect(new Set(creditIds).size).toBe(creditIds.length);
-    await expect(wall.locator('figure img')).toHaveCount(17);
+    expect(creditIds).toContain('psycoach-expo-letter-2026');
+    await expect(wall.locator('figure img')).toHaveCount(18);
     await expect
       .poll(() =>
         wall.locator('figure:visible').evaluateAll((figures) => {
