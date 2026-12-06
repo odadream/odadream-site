@@ -17,6 +17,7 @@ jobs:
     # Public browser identifiers for the isolated, validated V2 providers.
     # V1 VITE_* repository variables remain available for an archived rollback.
     env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       PUBLIC_ANALYTICS_ENABLED: 'true'
       PUBLIC_ANALYTICS_DEBUG: 'false'
       PUBLIC_GA_MEASUREMENT_ID: 'G-5LXP60T8R0'
@@ -59,8 +60,47 @@ jobs:
             .local-server/checks/*/*.log
           retention-days: 14
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - id: pages-artifact
+        uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: dist/
+      - name: Confirm Pages artifact is available
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ steps.pages-artifact.outputs.artifact_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! "$PAGES_ARTIFACT_ID" =~ ^[0-9]+$ ]]; then
+            echo "::error::The upload did not return a valid Pages artifact ID."
+            exit 1
+          fi
+
+          # Publication can start before Actions has indexed the uploaded archive.
+          # Require the exact archive to be visible three times before deploying.
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$PAGES_ARTIFACT_NAME"
+          consecutive=0
+          for (( attempt=1; attempt<=24; attempt++ )); do
+            if gh api "$endpoint" | jq -e --arg wanted "$PAGES_ARTIFACT_NAME" \
+                --argjson id "$PAGES_ARTIFACT_ID" \
+                '[.artifacts[] | select(.name == $wanted and .expired == false)] |
+                 length == 1 and .[0].id == $id' >/dev/null; then
+              consecutive=$((consecutive + 1))
+              if (( consecutive == 3 )); then
+                echo "Pages artifact $PAGES_ARTIFACT_ID is visible."
+                exit 0
+              fi
+            else
+              consecutive=0
+            fi
+            sleep 5
+          done
+
+          echo "::error::Pages artifact $PAGES_ARTIFACT_ID is not consistently visible; deployment was not started."
+          exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
