@@ -88,6 +88,11 @@ export const sourceSnapshots: Record<string, SourceReference> = {
     sha256: '7998b42e6c366ad4b9a04c7cfdd3094666ecf407be4ebca1aaacaccf2b5c33e1',
     snapshot: '2026-12-06',
   },
+  'event-psycoach-expo-2026.md': {
+    file: 'event-psycoach-expo-2026.md',
+    sha256: '417ac170d31e5845a6892d22732a9a945f1817fdd9c951a4b7c786da4582e63f',
+    snapshot: '2026-12-06',
+  },
   'event-isadora-2026.md': {
     file: 'event-isadora-2026.md',
     sha256: '7e0d1cb2de19de4c67f47ec8848d7b966c7a650be4ad20fddf2043fe396b8ee9',

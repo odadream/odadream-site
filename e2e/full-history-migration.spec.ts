@@ -1,5 +1,27 @@
 import { test, expect } from '@playwright/test';
 
+test('PSYCOACH participation is in the register and MindShow history and ends with the letter', async ({
+  page,
+}) => {
+  for (const lang of ['ru', 'en']) {
+    const eventPath = `/${lang}/cases/psycoach-expo-2026/`;
+    await page.goto(eventPath);
+    const gallery = page.locator('#case-story-gallery');
+    const letter = gallery.locator('figure[data-representation="document"]');
+    await expect(letter).toHaveCount(1);
+    await expect(gallery.locator('figure[data-media-id]').last()).toHaveAttribute(
+      'data-media-id',
+      'psycoach-expo-2026-letter',
+    );
+    await expect(letter.locator('img')).toBeVisible();
+    await page.goto(`/${lang}/works/mindshow/`);
+    await expect(page.locator('#work-context [data-case-id="psycoach-expo-2026"] h3 a')).toHaveAttribute(
+      'href',
+      eventPath,
+    );
+  }
+});
+
 test('full chronology separates contributions, education, research and applications with readable dates', async ({
   page,
 }) => {
@@ -8,8 +30,8 @@ test('full chronology separates contributions, education, research and applicati
     await expect(page.locator('#case-tavrida-gastro-2025')).toContainText(
       lang === 'ru' ? 'Мозг и вкус' : 'Brain and Taste',
     );
-    await expect(page.locator('.case-row')).toHaveCount(48);
-    for (const slug of ['zaryadye-truth-2026', 'festtech-2026', 'mipt-2025']) {
+    await expect(page.locator('.case-row')).toHaveCount(49);
+    for (const slug of ['zaryadye-truth-2026', 'festtech-2026', 'mipt-2025', 'psycoach-expo-2026']) {
       await expect(page.locator(`[data-case-id="${slug}"] h3 a`)).toHaveAttribute(
         'href',
         `/${lang}/cases/${slug}/`,

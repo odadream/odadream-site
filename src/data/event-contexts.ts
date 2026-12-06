@@ -52,6 +52,14 @@ export const eventContexts: Record<string, EventContext> = {
     moscow,
     l('Музей «АТОМ», ВДНХ', 'ATOM Museum, VDNH'),
   ),
+  'psycoach-expo-2026': event(
+    'psycoach-expo-2026',
+    'exhibition',
+    'PSYCOACH EXPO 2026',
+    'PSYCOACH EXPO 2026',
+    moscow,
+    l('EVENT-ХОЛЛ «ИнфоПространство»', 'InfoSpace Event Hall'),
+  ),
   'rukami-2020': event(
     'rukami-2020',
     'festival',

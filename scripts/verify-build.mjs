@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 import { loadSiteModule } from './site-data.mjs';
 import { validatePageCodes } from './page-code-check.mjs';
 import { validateSeo } from './seo-check.mjs';
+import { verifyEventReviews } from './event-review.mjs';
 
 const root = resolve(process.env.ODA_BUILD_DIR || 'dist');
 const fail = (message) => {
@@ -71,6 +72,7 @@ for (const path of pagePaths) {
     );
   }
 }
+await verifyEventReviews({ htmlByPath });
 const { catalogue } = await loadSiteModule('src/data/catalogue.ts');
 if (
   await stat(resolve(root, 'link-test/index.html')).then(

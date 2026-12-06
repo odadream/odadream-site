@@ -54,8 +54,8 @@ test('English addressed budget page stays out of public assets and original down
 });
 
 test('recognition archive distinguishes studio scans and explicitly qualified records without public documents without rights bypass', () => {
-  assert.equal(scope.recognitions.length, 20);
-  assert.equal(scope.recognitions.filter((row) => row.previewSrc).length, 17);
+  assert.equal(scope.recognitions.length, 21);
+  assert.equal(scope.recognitions.filter((row) => row.previewSrc).length, 18);
   const truth = scope.recognitions.find((row) => row.id === 'zaryadye-truth-certificate-2026');
   assert.equal(truth.kind, 'certificate');
   assert.equal(truth.documentState, 'missing');

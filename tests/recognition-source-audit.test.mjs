@@ -26,11 +26,11 @@ test('ODA-prefixed files stay in ODA credits, personal-prefix achievements stay 
         .sourceRefs.every((ref) => ref.file.startsWith('OwnerRecognition/ODA -')),
     );
   }
-  assert.equal(scope.recognitions.length, 20);
-  assert.equal(scope.recognitions.filter((row) => row.previewSrc).length, 17);
+  assert.equal(scope.recognitions.length, 21);
+  assert.equal(scope.recognitions.filter((row) => row.previewSrc).length, 18);
   assert.equal(
     scope.recognitions.reduce((count, row) => count + (row.documents?.length ?? (row.previewSrc ? 1 : 0)), 0),
-    26,
+    27,
   );
   for (const id of [
     ...addresseeIds,

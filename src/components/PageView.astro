@@ -1510,7 +1510,7 @@ const timeline = selectHomepageEvents(cases);
           ) : (
             <p>{oneCase.role[lang]}</p>
           )}
-          {!!oneCase.storyMedia?.length && (
+          {!!oneCase.storyMedia?.length && oneCase.id !== 'psycoach-expo-2026' && (
             <MediaGallery
               id="case-story-gallery"
               captionTitles={caseCaptionTitles}
@@ -1527,6 +1527,7 @@ const timeline = selectHomepageEvents(cases);
           <div class="link-row">
             {recognitions
               .filter((row) => row.event === oneCase.id)
+              .filter((row) => !oneCase.storyMedia?.some((id) => mediaById(id)?.src === row.previewSrc))
               .map((row) => (
                 <CalloutLink href={`/${lang}/recognition/#recognition-${row.id}`}>
                   {row.title[lang]}
@@ -1637,6 +1638,20 @@ const timeline = selectHomepageEvents(cases);
                 : [];
             })}
           </DetailSection>
+        )}
+        {!!oneCase.storyMedia?.length && oneCase.id === 'psycoach-expo-2026' && (
+          <MediaGallery
+            id="case-story-gallery"
+            captionTitles={caseCaptionTitles}
+            contextEventId={oneCase.id}
+            items={oneCase.storyMedia.flatMap((id) => {
+              const item = mediaById(id);
+              return item ? [item] : [];
+            })}
+            lang={lang}
+            compact
+            label={ru ? 'Репетиции и выступление' : 'Rehearsals and performance'}
+          />
         )}
         <div class="spaced-actions">
           <CalloutLink href={`/${lang}/contact/`}>

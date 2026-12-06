@@ -2,6 +2,31 @@ import type { Recognition } from './site';
 import { sourceSnapshots } from './editorial';
 const records = [
   {
+    id: 'psycoach-expo-letter-2026',
+    event: 'psycoach-expo-2026',
+    kind: 'acknowledgement-letter',
+    year: 2026,
+    title: { ru: 'Благодарность · PSYCOACH EXPO', en: 'Letter of appreciation · PSYCOACH EXPO' },
+    issuer: { ru: 'PSYCOACH EXPO', en: 'PSYCOACH EXPO' },
+    recipient: { ru: 'ODA.dream', en: 'ODA.dream' },
+    claim: {
+      ru: 'Организаторы выставки поблагодарили ODA.dream за научно-художественный перформанс «Нейромандала».',
+      en: 'The exhibition organisers thanked ODA.dream for presenting Neuromandala, a performance combining art and science.',
+    },
+    previewSrc: '/images/recognition/psycoach-expo-2026.webp',
+    documentSource: '/images/recognition/psycoach-expo-2026.webp',
+    width: 1960,
+    height: 2636,
+    documentSha256: '31b55143fde73681e65a70a033a53a6d12b6be325b641ad1913c7f1e36e7557f',
+    documentState: 'available',
+    documentRights: 'cleared',
+    relatedWorks: ['mindshow'],
+    contextPath: 'cases/psycoach-expo-2026/',
+    source:
+      'Owner-supplied photograph of the PSYCOACH EXPO speaker acknowledgement; owner requested website display.',
+    sourceFiles: ['event-psycoach-expo-2026.md'],
+  },
+  {
     id: 'battle-billion-letter-2024',
     kind: 'acknowledgement-letter',
     year: 2024,

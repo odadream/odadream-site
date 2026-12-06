@@ -18,7 +18,7 @@ test('case narratives and source claims use event roles and readable provenance 
       await expect(page.locator('#case-evidence')).not.toContainText('src/content/');
     }
     await page.goto(`/${lang}/cases/`);
-    await expect(page.locator('main .case-row')).toHaveCount(48);
+    await expect(page.locator('main .case-row')).toHaveCount(49);
     await expect(page.locator('#case-portal-2025 .case-row__metadata')).toContainText('2025');
     await expect(page.locator('#case-portal-2025 .case-row__metadata')).not.toContainText('01-01');
     await expect(page.locator('#case-wildmint-2025 h3 a')).toHaveAttribute(
@@ -28,7 +28,7 @@ test('case narratives and source claims use event roles and readable provenance 
     await page.goto(`/${lang}/cases/#case-portal-2025`);
     await expect(page).toHaveURL(new RegExp(`/${lang}/cases/#case-portal-2025$`));
     await page.goto(`/${lang}/recognition/`);
-    await expect(page.locator('.recognition-card')).toHaveCount(20);
+    await expect(page.locator('.recognition-card')).toHaveCount(21);
     await expect(page.locator('#recognition-portal-2030-2025 .recognition-card__image')).toBeVisible();
     await expect(page.locator('#recognition-culttech-school-grant-2026')).toHaveClass(
       /recognition-card--text/,

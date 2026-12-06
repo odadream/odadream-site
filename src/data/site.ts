@@ -1434,8 +1434,8 @@ const caseRecords: Omit<
     slug: 'tsiolkovsky-festival-2026',
     title: { en: 'Interference at Tsiolkovsky Festival', ru: '«Интерференция» на фестивале Циолковского' },
     summary: {
-      en: 'Opening performance and premiere of Interference of Realities.',
-      ru: 'Открывающий спектакль и премьера «Интерференции реальностей».',
+      en: "Interference of Realities premiered on 16 May 2026 as the festival's opening performance.",
+      ru: 'Премьера «Интерференции реальностей» открыла фестиваль 16 мая 2026 года.',
     },
     date: '2026-05-16',
     type: 'performance',

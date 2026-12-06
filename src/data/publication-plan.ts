@@ -73,6 +73,7 @@ export const publicationPlan: PublicationPlan = {
     'cyens-reserve-2026',
     'digital-art-ai-2026',
     'mipt-letter-2025',
+    'psycoach-expo-letter-2026',
     'portal-2030-2025',
     'tavrida-letter-2025',
     'hse-letter-2025',

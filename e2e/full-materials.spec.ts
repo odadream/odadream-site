@@ -28,8 +28,8 @@ test('recognition corpus preserves missing-scan qualification and readable share
 }) => {
   for (const lang of ['ru', 'en']) {
     await page.goto(`/${lang}/recognition/`);
-    await expect(page.locator('.recognition-card')).toHaveCount(20);
-    await expect(page.locator('.recognition-card img')).toHaveCount(26);
+    await expect(page.locator('.recognition-card')).toHaveCount(21);
+    await expect(page.locator('.recognition-card img')).toHaveCount(27);
     await expect(page.locator('#recognition-zaryadye-truth-certificate-2026 img')).toHaveCount(0);
     await expect(page.locator('#recognition-culttech-school-grant-2026 img')).toHaveCount(0);
     await expect(page.locator('#recognition-culttech-school-grant-2026')).toHaveClass(

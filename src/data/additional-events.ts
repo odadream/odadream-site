@@ -2,7 +2,43 @@ import type { CaseEvent, Localized, Organization, Media } from './site';
 import { sourceSnapshots } from './editorial';
 import { schoolEvents, educationEventRefs } from './additional-programmes';
 
+import psycoachPublicGallery from './psycoach-gallery';
+
 const l = (ru: string, en: string): Localized => ({ ru, en });
+const psycoachDraftFiles = import.meta.env?.DEV
+  ? import.meta.glob<string>('../assets/events/psycoach-expo-2026/*.{webp,mp4}', {
+      eager: true,
+      import: 'default',
+      query: '?url',
+    })
+  : {};
+interface PsycoachGallery {
+  cover: string;
+  main: string[];
+  end: string[];
+  records: {
+    key: string;
+    kind: string;
+    caption: Localized;
+    width: number;
+    height: number;
+    rights: string;
+    source: string;
+    credit?: Localized;
+  }[];
+}
+const psycoachLocalGalleries = import.meta.env?.DEV
+  ? import.meta.glob<PsycoachGallery>('./psycoach-gallery.local.json', { eager: true, import: 'default' })
+  : {};
+const psycoachPrivateSrc = (file: string) =>
+  psycoachDraftFiles[`../assets/events/psycoach-expo-2026/${file}`];
+const psycoachGallery = psycoachLocalGalleries['./psycoach-gallery.local.json'] ?? psycoachPublicGallery;
+const psycoachMediaId = (key: string) => `psycoach-expo-2026-${key}`;
+const psycoachLetterId = psycoachMediaId('letter');
+const psycoachRecords = psycoachGallery.records.filter(
+  (record) => record.rights === 'cleared' || !!psycoachPrivateSrc(`${record.key}.webp`),
+);
+const psycoachAvailableIds = new Set(psycoachRecords.map(({ key }) => psycoachMediaId(key)));
 type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' | 'role'> &
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
@@ -81,6 +117,85 @@ const definitions: Definition[] = [
       },
     ],
     files: ['studio-credits-2026-12-06.md'],
+  },
+  {
+    id: 'psycoach-expo-2026',
+    legacyId: undefined,
+    date: '2026-11-20',
+    publication: 'published',
+    type: 'performance',
+    detailPage: true,
+    work: 'mindshow',
+    title: l('«Нейромандала» на PSYCOACH EXPO', 'Neuromandala at PSYCOACH EXPO'),
+    summary: l(
+      '20 ноября 2026 года Ольга и Далер Арабовы (ODA.dream) представили научно-художественный перформанс «Нейромандала» в вечерней программе PSYCOACH EXPO, выставки психологии и коучинга, в московском EVENT-ХОЛЛЕ «ИнфоПространство». Показ продолжил серию «Нейромандала: MindShow». На сцене сигналы ЭЭГ добровольцев из зала в реальном времени превращались в изображение и звук.',
+      'On 20 November 2026, Olga and Daler Arabov (ODA.dream) presented Neuromandala, a performance combining art and science, in the evening programme of PSYCOACH EXPO, a psychology and coaching exhibition at Moscow’s InfoSpace Event Hall. The performance continued the Neuromandala: MindShow series. Onstage, EEG signals from audience volunteers were transformed into images and sound in real time.',
+    ),
+    place: l('Москва, EVENT-ХОЛЛ «ИнфоПространство»', 'Moscow, InfoSpace Event Hall'),
+    placeUrl: 'https://psycoach-expo.ru/place',
+    participationRole: l('Авторы и исполнители', 'Artists and performers'),
+    role: l(
+      'Ольга и Далер Арабовы представили аудиовизуальный перформанс в программе выставки.',
+      'Olga and Daler Arabov presented an audiovisual performance as part of the exhibition programme.',
+    ),
+    story: [
+      {
+        id: 'signal-onstage',
+        title: l('Как возникает «Нейромандала»', 'How a Neuromandala takes shape'),
+        body: l(
+          'Участники надевали датчик ЭЭГ и наблюдали, как меняется композиция, которую система строила по их сигналу. Изображение и звук давали им обратную связь и становились частью происходящего на сцене.',
+          'Participants wore an EEG sensor and watched the system build a changing composition from their signal. The images and sound gave them feedback and became part of what unfolded onstage.',
+        ),
+      },
+      {
+        id: 'attention',
+        title: l('Кто наблюдает', 'Who is watching'),
+        body: l(
+          'В центре работы — движение внимания между телом, ощущениями, пространством и другими людьми. Человек смотрит на возникающий образ, а зал наблюдает и за человеком, и за образом. Как меняется личное переживание в присутствии других? Перформанс оставляет зрителю пространство для собственной интерпретации.',
+          'The work follows attention as it moves between the body, sensations, the surrounding space and other people. The participant watches the emerging image while the audience watches both the person and the image. How does a private experience change in the presence of others? The performance leaves room for each viewer’s interpretation.',
+        ),
+      },
+      {
+        id: 'studio-preparation',
+        title: l('Студийная запись', 'Studio recording'),
+        body: l(
+          '14 октября, до выставки, в студии записали короткую версию «Нейромандалы», интервью и приглашение на показ. В студийных кадрах видны пробы изображения на экранах, расположение камер и рабочее место команды.',
+          'On 14 October, ahead of the exhibition, a short version of Neuromandala was recorded in the studio along with an interview and an invitation to the performance. The studio footage shows screen tests, camera positions and the team’s workstation.',
+        ),
+      },
+      {
+        id: 'after-the-show',
+        title: l('После показа', 'After the performance'),
+        body: l(
+          '25 ноября журнал «Фокус внимания» опубликовал репортаж о выставке. Лариса Потёмкина посвятила «Нейромандале» отдельный раздел и описала, как отличались образы, возникавшие у разных участников.',
+          'On 25 November, Fokus Vnimaniya published a report on the exhibition. Larisa Potyomkina devoted a section to Neuromandala and described how the images differed from one participant to another.',
+        ),
+      },
+    ],
+    contextParagraphs: [
+      l(
+        'PSYCOACH EXPO проходила с 19 по 21 ноября 2026 года. Площадка выставки находится по адресу: Москва, 1-й Зачатьевский переулок, 4.',
+        'PSYCOACH EXPO ran from 19 to 21 November 2026. The venue is at 4 First Zachatievsky Lane, Moscow.',
+      ),
+    ],
+    eventLinks: [
+      {
+        href: 'https://psycoach-expo.ru/program',
+        title: l('Программа PSYCOACH EXPO', 'PSYCOACH EXPO programme'),
+      },
+      {
+        href: 'https://fokus-vnimaniya.com/v-moskve-proshla-vystavka-psihologii-i-kouchinga-psycoach-expo/',
+        title: l('Репортаж журнала «Фокус внимания»', 'Coverage by Fokus Vnimaniya'),
+      },
+    ],
+    coverMedia: psycoachMediaId(psycoachGallery.cover),
+    presentationMedia: psycoachGallery.main.map(psycoachMediaId).filter((id) => psycoachAvailableIds.has(id)),
+    storyMedia: [
+      ...psycoachGallery.end.map(psycoachMediaId).filter((id) => psycoachAvailableIds.has(id)),
+      psycoachLetterId,
+    ],
+    media: [...psycoachAvailableIds, psycoachLetterId],
+    files: ['event-psycoach-expo-2026.md'],
   },
   {
     id: 'isadora-2026',
@@ -1143,7 +1258,50 @@ export const eventOrganizations: Organization[] = [
     definitions.find((row) => row.organizations?.includes(id))?.files[0] ?? 'Related event source record',
 }));
 
+const psycoachMedia: Media[] = psycoachRecords.map(
+  ({ key, kind, caption, width, height, rights, source, credit }) => {
+    const video = kind === 'video';
+    const cleared = rights === 'cleared';
+    const poster = cleared
+      ? `/images/events/psycoach-expo-2026/${key}.webp`
+      : psycoachPrivateSrc(`${key}.webp`);
+    return {
+      id: psycoachMediaId(key),
+      kind: video ? 'video' : 'image',
+      representation: video ? undefined : 'photograph',
+      src: video ? psycoachPrivateSrc(`${key}.mp4`) : poster,
+      poster: video ? poster : undefined,
+      width,
+      height,
+      alt: caption,
+      caption,
+      credit,
+      rights: cleared ? 'cleared' : 'review',
+      originalAccess: 'internal',
+      source,
+    };
+  },
+);
+
 export const eventMedia: Media[] = [
+  ...psycoachMedia,
+  {
+    id: psycoachLetterId,
+    kind: 'image',
+    representation: 'document',
+    src: '/images/recognition/psycoach-expo-2026.webp',
+    width: 1960,
+    height: 2636,
+    alt: l(
+      'Благодарность ODA.dream за участие в PSYCOACH EXPO 2026',
+      'Letter of appreciation for ODA.dream’s participation in PSYCOACH EXPO 2026',
+    ),
+    caption: l('Благодарность за участие', 'Letter of appreciation'),
+    credit: l('PSYCOACH EXPO', 'PSYCOACH EXPO'),
+    rights: 'cleared',
+    originalAccess: 'internal',
+    source: 'event-psycoach-expo-2026.md',
+  },
   {
     id: 'isadora-2026-f033',
     kind: 'image',
