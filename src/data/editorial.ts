@@ -78,6 +78,11 @@ export interface CooperationPage {
 // Exact bytes of dated V1 and owner-provided editorial snapshots, not current availability claims.
 export const sourceSnapshots: Record<string, SourceReference> = {
   ...recognitionSourceSnapshots,
+  'studio-credits-2026-12-06.md': {
+    file: 'studio-credits-2026-12-06.md',
+    sha256: '7998b42e6c366ad4b9a04c7cfdd3094666ecf407be4ebca1aaacaccf2b5c33e1',
+    snapshot: '2026-12-06',
+  },
   'event-isadora-2026.md': {
     file: 'event-isadora-2026.md',
     sha256: '7e0d1cb2de19de4c67f47ec8848d7b966c7a650be4ad20fddf2043fe396b8ee9',

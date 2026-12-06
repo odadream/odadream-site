@@ -7,6 +7,55 @@ type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' 
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
   {
+    id: 'zaryadye-truth-2026',
+    date: '2026',
+    detailPage: true,
+    title: l('Нейромандала. Внутренняя честность · «Правда»', 'Neuromandala: Inner Honesty · Truth'),
+    summary: l(
+      'Работа Ольги и Далера Арабовых в мультимедийной части выставки «Традиционные ценности. Правда».',
+      'A work by Olga and Daler Arabov in the multimedia section of Traditional Values: Truth.',
+    ),
+    place: l('Москва · Подземный музей парка «Зарядье»', 'Moscow · Zaryadye Park Underground Museum'),
+    role: l(
+      'Авторы работы — Ольга и Далер Арабовы (ODA.dream). Кураторы мультимедийной части — Стелла Лабужская и Ирина Арнаут.',
+      'The artists are Olga and Daler Arabov (ODA.dream). The multimedia section was curated by Stella Labuzhskaya and Irina Arnaut.',
+    ),
+    eventLinks: [
+      {
+        href: 'https://msk.kassir.ru/vystavki/vyistavka-traditsionnyie-tsennosti-pravda',
+        title: l('Афиша выставки', 'Exhibition listing'),
+      },
+    ],
+    files: ['studio-credits-2026-12-06.md'],
+  },
+  {
+    id: 'festtech-2026',
+    date: '2026-09-05',
+    detailPage: true,
+    work: 'neuromandala',
+    title: l('Нейромандала · «Терраформинг» / FestTech', 'Neuromandala · Terraforming / FestTech'),
+    summary: l(
+      'Отдельный показ «Нейромандалы» в арт-секции «Научные миры» фестиваля FestTech после выставки «Терраформинг» в МФТИ.',
+      'A separate presentation of Neuromandala in the Scientific Worlds art section of FestTech, after the Terraforming exhibition at MIPT.',
+    ),
+    place: l('Москва · Музей «АТОМ», ВДНХ', 'Moscow · ATOM Museum, VDNH'),
+    role: l(
+      'Авторы «Нейромандалы» — Ольга и Далер Арабовы. Кураторы арт-секции — Екатерина Чаркина и Екатерина Фоминых-Капица.',
+      'Neuromandala by Olga and Daler Arabov. The art section was curated by Ekaterina Charkina and Ekaterina Fominykh-Kapitsa.',
+    ),
+    eventLinks: [
+      {
+        href: 'https://www.nkj.ru/prtnews/60566/',
+        title: l('Итоги FestTech и арт-секции', 'FestTech and art section report'),
+      },
+      {
+        href: 'https://atommedia.online/press-releases/rosatom-vystupil-generalnym-partnerom-festivalya-festtech/',
+        title: l('Дата и площадка фестиваля', 'Festival date and venue'),
+      },
+    ],
+    files: ['studio-credits-2026-12-06.md'],
+  },
+  {
     id: 'isadora-2026',
     legacyId: undefined,
     date: '2026-11-07',
@@ -236,6 +285,8 @@ const definitions: Definition[] = [
     id: 'frequencies-2025',
     featuredOnHome: true,
     date: '2025-10-16',
+    dateEnd: '2025-11-30',
+    dateMeaning: 'event-window',
     work: 'neuromandala',
     title: l('Нейромандала · Частоты 6.0', 'Neuromandala · Frequencies 6.0'),
     summary: l(
@@ -244,10 +295,13 @@ const definitions: Definition[] = [
     ),
     place: l('Москва · Галерея на Песчаной', 'Moscow · Gallery on Peschanaya'),
     role: l(
-      'Художественная система, запись и участие посетителей. Сергей Страхов указан автором видеоотчёта.',
-      'Artistic system, recording and visitor participation. Sergey Strakhov is credited with the video report.',
+      'Художественная система, запись и участие посетителей. Куратор выставки — Елена Ковылина; видеоотчёт — Сергей Страхов.',
+      'Artistic system, recording and visitor participation. Exhibition curated by Elena Kovylina; video report by Sergey Strakhov.',
     ),
     source: 'https://t.me/odadream/708',
+    eventLinks: [
+      { href: 'https://psch.vzmoscow.ru/chastoty6_0', title: l('Страница выставки', 'Exhibition page') },
+    ],
     files: ['hub-chastoti.md', 'Golem_Frequencies_2025.md', 'Golem_Public_Event_Reports.json'],
     limitations: [],
   },
@@ -655,6 +709,8 @@ const definitions: Definition[] = [
     id: 'mipt-2025',
     legacyId: 'event-mipt-terraforming-2025',
     date: '2025-12-09',
+    dateEnd: '2026-03-31',
+    dateMeaning: 'event-window',
     work: 'neuromandala',
     relatedWorks: ['mindshow'],
     relatedProgrammes: ['neuromandala-workshop'],
@@ -665,8 +721,8 @@ const definitions: Definition[] = [
     ),
     place: l('МФТИ · выставка «Терраформинг»', 'MIPT · Terraforming exhibition'),
     role: l(
-      'Нейроинтерфейсы, генеративная визуализация и аудиовизуальный перформанс; Екатерина Капица указана куратором приглашения.',
-      'Neurointerfaces, generative visuals and audiovisual performance; Ekaterina Kapitsa is identified as the inviting curator.',
+      'Нейроинтерфейсы, генеративная визуализация и аудиовизуальный перформанс. Руководитель выставки — Екатерина Фоминых-Капица.',
+      'Neurointerfaces, generative visuals and audiovisual performance. Exhibition lead: Ekaterina Fominykh-Kapitsa.',
     ),
     organizations: ['mipt'],
     media: ['neuromandala-terra'],
@@ -699,7 +755,7 @@ const definitions: Definition[] = [
   {
     id: 'metro-2024',
     legacyId: 'event-pleinair-metro-2024',
-    date: '2024',
+    date: '2025-03-19',
     work: 'neuromandala',
     title: l('Цифровой пленэр · метро «Фонвизинская»', 'Digital plein-air · Fonvizinskaya metro'),
     summary: l(
@@ -711,7 +767,13 @@ const definitions: Definition[] = [
       'Участие в цифровом пленэре; архив связывает событие с сюжетом НТВ.',
       'Participation in a digital plein-air; the archive links the event to an NTV report.',
     ),
-    files: ['event-pleinair-metro-2024.md', 'proof-press-ntv-metro.md'],
+    eventLinks: [
+      {
+        href: 'https://vzmoscow.ru/tpost/2hi0jg6tl1-iskusstvo-v-metro',
+        title: l('Хронология проекта «Искусство в метро»', 'Art in the Metro programme chronology'),
+      },
+    ],
+    files: ['event-pleinair-metro-2024.md', 'proof-press-ntv-metro.md', 'studio-credits-2026-12-06.md'],
   },
   {
     id: 'portal-2024',

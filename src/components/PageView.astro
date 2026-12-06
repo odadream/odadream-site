@@ -1300,6 +1300,15 @@ const timeline = selectHomepageEvents(cases);
           ? 'Для каждого проекта команда расширяется за счёт художников, исполнителей и технических специалистов. Роли соавторов отмечаются на страницах конкретных работ.'
           : 'Each project brings in artists, performers and technical specialists. Co-authorship is credited in the context of each work.'}
       </p>
+      {referenceDocuments
+        .filter((row) => row.kind === 'duo-cv' && row.language === lang)
+        .map((row) => (
+          <div id={`document-${row.id}`}>
+            <CalloutLink href={row.href} target="_blank" rel="noopener">
+              {row.downloadLabel?.[lang] ?? row.title[lang]}
+            </CalloutLink>
+          </div>
+        ))}
       <div class="studio-people-layout">
         <figure class="studio-portrait">
           <Image

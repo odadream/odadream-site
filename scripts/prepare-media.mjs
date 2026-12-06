@@ -20,6 +20,7 @@ function addRequest(request, ownerId) {
   });
 }
 for (const row of [...data.workDocuments, ...data.referenceDocuments]) {
+  if (row.kind === 'duo-cv') continue; // The editorial CVs are download-only.
   addRequest(
     {
       href: row.href,

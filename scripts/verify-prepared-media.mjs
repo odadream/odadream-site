@@ -35,6 +35,12 @@ export async function verifyPreparedMedia(data) {
   const documents = [...data.workDocuments, ...data.referenceDocuments];
   for (const document of documents) {
     if (document.rights !== 'cleared') continue;
+    // Duo CVs are linked downloads, not gallery previews; original PDF validation is separate.
+    if (document.kind === 'duo-cv') {
+      if (document.pageImages?.length)
+        errors.push(`document ${document.id}: download-only CV has gallery pages`);
+      continue;
+    }
     const proof = preparedMedia[document.href];
     if (
       !proof ||

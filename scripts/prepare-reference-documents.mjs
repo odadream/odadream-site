@@ -10,7 +10,7 @@ if (!process.argv.includes('--as-of') || !/^\d{4}-\d{2}-\d{2}$/.test(asOf))
 await mkdir('.local-server', { recursive: true });
 const data = await loadSiteModule();
 const documents = data.referenceDocuments
-  .filter((row) => row.kind !== 'legal')
+  .filter((row) => row.kind === 'cv' || row.kind === 'technical-overview')
   .map((row) => ({ ...row, asOf }));
 await writeFile(
   '.local-server/overview-input.json',
