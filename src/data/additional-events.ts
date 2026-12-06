@@ -20,13 +20,39 @@ const definitions: Definition[] = [
       'Авторы работы — Ольга и Далер Арабовы (ODA.dream). Кураторы мультимедийной части — Стелла Лабужская и Ирина Арнаут.',
       'The artists are Olga and Daler Arabov (ODA.dream). The multimedia section was curated by Stella Labuzhskaya and Irina Arnaut.',
     ),
+    story: [
+      {
+        id: 'inner-honesty',
+        title: l('Как появилась работа', 'How the work came together'),
+        body: l(
+          '«Нейромандала. Внутренняя честность» продолжает серию «Терраформинг», показанную в МФТИ и на FestTech в музее «АТОМ». Для работы в Зарядье мы вернулись к записям перформанса. В монтаже мы сопоставили избранные реплики участников с показаниями, которые в эти моменты выводились на экран.',
+          'Neuromandala: Inner Honesty continues the Terraforming series presented at MIPT and at the ATOM Museum during FestTech. For the work at Zaryadye, we returned to the performance recordings. We made a compilation that brings together selected remarks and comments from participants and the readings displayed on screen at the time.',
+        ),
+      },
+      {
+        id: 'radical-honesty',
+        title: l('Почему «Внутренняя честность»', 'Why “Inner Honesty”?'),
+        body: l(
+          'С 2019 года мы наблюдаем, как люди, создавая персональную Нейромандалу с помощью биологической обратной связи, замечают в себе что-то новое. Сначала мы использовали этот процесс в коучинге, а затем перенесли его в искусство. На перформансе создание Нейромандалы происходит публично: то, что человек не всегда успевает осмыслить или назвать, становится частью работы.\n\nМы называем это радикальной честностью, иногда — нейронудизмом. Для нас это не проверка на правду, а момент, когда человек открывает часть своего внутреннего мира. Когда несколько людей делают это на глазах друг у друга, нам кажется, что между ними возникает связь: в разговоре всплывает то, что для них по-настоящему важно.',
+          'Since 2019, we have watched people discover something about themselves while making a personal Neuromandala through biofeedback. We first explored this process in coaching, then brought it into our art practice. In performance, making a Neuromandala happens in public: what a person may not yet have had time to understand or put into words becomes part of the work.\n\nWe call this radical honesty, or sometimes neuro-nudism. For us, it is not a test of truth but a moment in which someone reveals part of their inner world. When several people do this in front of one another, we sense a connection between them: what really matters to them comes to the surface in conversation.',
+        ),
+      },
+      {
+        id: 'credits',
+        title: l('Авторы и кураторы', 'Artists and curators'),
+        body: l(
+          'Авторы работы — Ольга и Далер Арабовы (ODA.dream). Кураторы мультимедийной части выставки — Стелла Лабужская и Ирина Арнаут.',
+          'The artists are Olga and Daler Arabov (ODA.dream). The multimedia section was curated by Stella Labuzhskaya and Irina Arnaut.',
+        ),
+      },
+    ],
     eventLinks: [
       {
         href: 'https://msk.kassir.ru/vystavki/vyistavka-traditsionnyie-tsennosti-pravda',
         title: l('Афиша выставки', 'Exhibition listing'),
       },
     ],
-    files: ['studio-credits-2026-12-06.md'],
+    files: ['studio-credits-2026-12-06.md', 'inner-honesty-editorial-2026-12-06.md'],
   },
   {
     id: 'festtech-2026',
