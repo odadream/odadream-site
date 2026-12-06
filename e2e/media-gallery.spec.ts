@@ -69,19 +69,21 @@ test('gallery navigation stays within its selection, preserves attribution and r
   await expect(page.locator('.lightbox-caption')).toContainText('Ольга');
   await page.keyboard.press('Escape');
   await expect(buttons.first()).toBeFocused();
-  await page.goto('/ru/works/project-schrodinger/');
-  const workButtons = page.locator('#work-gallery [data-lightbox]');
-  const workCount = await workButtons.count();
-  const credited = page.locator('#work-gallery [data-lightbox][data-credit]').first();
+  await page.goto('/ru/cases/psycoach-expo-2026/');
+  const caseButtons = page.locator('#case-gallery [data-lightbox]');
+  const caseCount = await caseButtons.count();
+  const credited = page.locator(
+    '#case-gallery [data-media-id="psycoach-expo-2026-press-308"] [data-lightbox]',
+  );
   const credit = await credited.getAttribute('data-credit');
   const src = await credited.getAttribute('data-src');
   const position =
-    (await workButtons.evaluateAll((nodes) => nodes.map((node) => node.getAttribute('data-src')))).indexOf(
+    (await caseButtons.evaluateAll((nodes) => nodes.map((node) => node.getAttribute('data-src')))).indexOf(
       src,
     ) + 1;
   expect(credit).toBeTruthy();
   await credited.click();
-  await expect(page.locator('.lightbox-position')).toHaveText(`${position} / ${workCount}`);
+  await expect(page.locator('.lightbox-position')).toHaveText(`${position} / ${caseCount}`);
   await expect(page.locator('[data-viewer-next]')).toBeVisible();
   await expect(page.locator('.lightbox-caption')).toContainText(credit!);
   await page.locator('[data-viewer-zoom]').click();
@@ -102,7 +104,7 @@ test('gallery navigation stays within its selection, preserves attribution and r
 });
 
 test('zoom waits for a new image to finish loading before applying its native size', async ({ page }) => {
-  await page.goto('/ru/works/project-schrodinger/');
+  await page.goto('/ru/cases/psycoach-expo-2026/');
   let release!: () => void;
   const held = new Promise<void>((resolve) => {
     release = resolve;
@@ -111,7 +113,7 @@ test('zoom waits for a new image to finish loading before applying its native si
     await held;
     await route.continue();
   });
-  const button = page.locator('#work-gallery [data-lightbox][data-credit]').first();
+  const button = page.locator('#case-gallery [data-media-id="psycoach-expo-2026-press-308"] [data-lightbox]');
   await button.evaluate((element) => {
     (element as HTMLElement).dataset.src += '?viewer-load-test';
   });
