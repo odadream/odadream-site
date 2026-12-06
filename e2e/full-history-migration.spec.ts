@@ -1,12 +1,36 @@
 import { test, expect } from '@playwright/test';
 
+test('Isadora uses the short title in the register and the full festival name on the case page', async ({
+  page,
+}) => {
+  for (const lang of ['ru', 'en']) {
+    await page.goto(`/${lang}/cases/`);
+    const title = page.locator('#case-isadora-2026 h3 a');
+    await expect(title).toContainText(
+      lang === 'ru' ? 'Лаборатория «Внутри/снаружи» на «Айседоре»' : 'Inside/Outside Laboratory at Isadora',
+    );
+    await title.click();
+    await expect(page.locator('#case-context')).toContainText(
+      lang === 'ru'
+        ? 'XXII Международный фестиваль современной хореографии «Айседора»'
+        : '22nd Isadora International Festival of Contemporary Choreography',
+    );
+  }
+});
+
 test('PSYCOACH participation is in the register and MindShow history and ends with the letter', async ({
   page,
 }) => {
   for (const lang of ['ru', 'en']) {
     const eventPath = `/${lang}/cases/psycoach-expo-2026/`;
     await page.goto(eventPath);
+    const firstGallery = page.locator('#case-gallery');
     const gallery = page.locator('#case-story-gallery');
+    await expect(firstGallery.locator('figure[data-media-id]')).toHaveCount(12);
+    await expect(gallery.locator('figure[data-media-id]')).toHaveCount(13);
+    await expect(
+      page.locator('#case-gallery [data-kind="video"], #case-story-gallery [data-kind="video"]'),
+    ).toHaveCount(7);
     const letter = gallery.locator('figure[data-representation="document"]');
     await expect(letter).toHaveCount(1);
     await expect(gallery.locator('figure[data-media-id]').last()).toHaveAttribute(
@@ -27,6 +51,9 @@ test('full chronology separates contributions, education, research and applicati
 }) => {
   for (const lang of ['ru', 'en']) {
     await page.goto(`/${lang}/cases/`);
+    await expect(page.locator('#case-psycoach-expo-2026 .case-row__body > p')).toContainText(
+      lang === 'ru' ? 'Перформанс из серии MindShow.' : 'A performance from the MindShow series.',
+    );
     await expect(page.locator('#case-tavrida-gastro-2025')).toContainText(
       lang === 'ru' ? 'Мозг и вкус' : 'Brain and Taste',
     );

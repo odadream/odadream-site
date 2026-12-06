@@ -2,43 +2,11 @@ import type { CaseEvent, Localized, Organization, Media } from './site';
 import { sourceSnapshots } from './editorial';
 import { schoolEvents, educationEventRefs } from './additional-programmes';
 
-import psycoachPublicGallery from './psycoach-gallery';
+import psycoachGallery from './psycoach-gallery';
 
 const l = (ru: string, en: string): Localized => ({ ru, en });
-const psycoachDraftFiles = import.meta.env?.DEV
-  ? import.meta.glob<string>('../assets/events/psycoach-expo-2026/*.{webp,mp4}', {
-      eager: true,
-      import: 'default',
-      query: '?url',
-    })
-  : {};
-interface PsycoachGallery {
-  cover: string;
-  main: string[];
-  end: string[];
-  records: {
-    key: string;
-    kind: string;
-    caption: Localized;
-    width: number;
-    height: number;
-    rights: string;
-    source: string;
-    credit?: Localized;
-  }[];
-}
-const psycoachLocalGalleries = import.meta.env?.DEV
-  ? import.meta.glob<PsycoachGallery>('./psycoach-gallery.local.json', { eager: true, import: 'default' })
-  : {};
-const psycoachPrivateSrc = (file: string) =>
-  psycoachDraftFiles[`../assets/events/psycoach-expo-2026/${file}`];
-const psycoachGallery = psycoachLocalGalleries['./psycoach-gallery.local.json'] ?? psycoachPublicGallery;
 const psycoachMediaId = (key: string) => `psycoach-expo-2026-${key}`;
 const psycoachLetterId = psycoachMediaId('letter');
-const psycoachRecords = psycoachGallery.records.filter(
-  (record) => record.rights === 'cleared' || !!psycoachPrivateSrc(`${record.key}.webp`),
-);
-const psycoachAvailableIds = new Set(psycoachRecords.map(({ key }) => psycoachMediaId(key)));
 type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' | 'role'> &
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
@@ -128,8 +96,8 @@ const definitions: Definition[] = [
     work: 'mindshow',
     title: l('«Нейромандала» на PSYCOACH EXPO', 'Neuromandala at PSYCOACH EXPO'),
     summary: l(
-      '20 ноября 2026 года Ольга и Далер Арабовы (ODA.dream) представили научно-художественный перформанс «Нейромандала» в вечерней программе PSYCOACH EXPO, выставки психологии и коучинга, в московском EVENT-ХОЛЛЕ «ИнфоПространство». Показ продолжил серию «Нейромандала: MindShow». На сцене сигналы ЭЭГ добровольцев из зала в реальном времени превращались в изображение и звук.',
-      'On 20 November 2026, Olga and Daler Arabov (ODA.dream) presented Neuromandala, a performance combining art and science, in the evening programme of PSYCOACH EXPO, a psychology and coaching exhibition at Moscow’s InfoSpace Event Hall. The performance continued the Neuromandala: MindShow series. Onstage, EEG signals from audience volunteers were transformed into images and sound in real time.',
+      'Перформанс из серии MindShow. Сигналы ЭЭГ добровольцев из зала превращались в изображение и звук в реальном времени.',
+      'A performance from the MindShow series. EEG signals from audience volunteers became images and sound in real time.',
     ),
     place: l('Москва, EVENT-ХОЛЛ «ИнфоПространство»', 'Moscow, InfoSpace Event Hall'),
     placeUrl: 'https://psycoach-expo.ru/place',
@@ -189,12 +157,9 @@ const definitions: Definition[] = [
       },
     ],
     coverMedia: psycoachMediaId(psycoachGallery.cover),
-    presentationMedia: psycoachGallery.main.map(psycoachMediaId).filter((id) => psycoachAvailableIds.has(id)),
-    storyMedia: [
-      ...psycoachGallery.end.map(psycoachMediaId).filter((id) => psycoachAvailableIds.has(id)),
-      psycoachLetterId,
-    ],
-    media: [...psycoachAvailableIds, psycoachLetterId],
+    presentationMedia: psycoachGallery.main.map(psycoachMediaId),
+    storyMedia: [...psycoachGallery.end.map(psycoachMediaId), psycoachLetterId],
+    media: [...psycoachGallery.records.map(({ key }) => psycoachMediaId(key)), psycoachLetterId],
     files: ['event-psycoach-expo-2026.md'],
   },
   {
@@ -205,10 +170,7 @@ const definitions: Definition[] = [
     detailPage: true,
     publication: 'published',
     participationStatus: 'held',
-    title: l(
-      'Лаборатория «Внутри/снаружи» на XXII Международном фестивале современной хореографии «Айседора»',
-      'Inside/Outside Laboratory at the 22nd Isadora International Festival of Contemporary Choreography',
-    ),
+    title: l('Лаборатория «Внутри/снаружи» на «Айседоре»', 'Inside/Outside Laboratory at Isadora'),
     summary: l(
       'Лаборатория о внимании в танце и перформансе: как меняется движение, когда внимание направлено на тело, пространство, партнёра или зрителя.',
       'A laboratory on attention in dance and performance, exploring how movement changes when attention turns to the body, the space, a partner or the audience.',
@@ -307,8 +269,8 @@ const definitions: Definition[] = [
         'Isadora is an international festival of contemporary choreography organised by the Centre for Contemporary Choreography since 2001. It began in Krasnoyarsk. Its programme includes performances, a choreography competition, masterclasses and laboratories. The festival introduces audiences to different approaches to contemporary dance and gives dancers and choreographers from different countries a place to work and exchange ideas.',
       ),
       l(
-        'XXII фестиваль проходил в Москве с 4 по 7 ноября 2026 года. В конкурсной программе участвовали танцовщики из Москвы, Минска и других городов, от Санкт-Петербурга до Владивостока, а среди членов жюри были хореографы из Индии, Китая и Беларуси. ODA.dream провели лабораторию в Малых сводах ГЭС-2 как приглашённые эксперты.',
-        'The 22nd festival took place in Moscow from 4 to 7 November 2026. The competition brought together dancers from Moscow, Minsk and other cities, from Saint Petersburg to Vladivostok, and the jury included choreographers from India, China and Belarus. ODA.dream led the laboratory at the Small Vaults of GES-2 as invited experts.',
+        'XXII Международный фестиваль современной хореографии «Айседора» проходил в Москве с 4 по 7 ноября 2026 года. В конкурсной программе участвовали танцовщики из Москвы, Минска и других городов, от Санкт-Петербурга до Владивостока, а среди членов жюри были хореографы из Индии, Китая и Беларуси. ODA.dream провели лабораторию в Малых сводах ГЭС-2 как приглашённые эксперты.',
+        'The 22nd Isadora International Festival of Contemporary Choreography took place in Moscow from 4 to 7 November 2026. The competition brought together dancers from Moscow, Minsk and other cities, from Saint Petersburg to Vladivostok, and the jury included choreographers from India, China and Belarus. ODA.dream led the laboratory at the Small Vaults of GES-2 as invited experts.',
       ),
     ],
     coverMedia: 'isadora-2026-f211',
@@ -1258,25 +1220,22 @@ export const eventOrganizations: Organization[] = [
     definitions.find((row) => row.organizations?.includes(id))?.files[0] ?? 'Related event source record',
 }));
 
-const psycoachMedia: Media[] = psycoachRecords.map(
-  ({ key, kind, caption, width, height, rights, source, credit }) => {
+const psycoachMedia: Media[] = psycoachGallery.records.map(
+  ({ key, kind, caption, width, height, source, credit }) => {
     const video = kind === 'video';
-    const cleared = rights === 'cleared';
-    const poster = cleared
-      ? `/images/events/psycoach-expo-2026/${key}.webp`
-      : psycoachPrivateSrc(`${key}.webp`);
+    const base = `/images/events/psycoach-expo-2026/${key}`;
     return {
       id: psycoachMediaId(key),
       kind: video ? 'video' : 'image',
       representation: video ? undefined : 'photograph',
-      src: video ? psycoachPrivateSrc(`${key}.mp4`) : poster,
-      poster: video ? poster : undefined,
+      src: video ? `/videos/events/psycoach-expo-2026/${key}.mp4` : `${base}.webp`,
+      poster: video ? `${base}.webp` : undefined,
       width,
       height,
       alt: caption,
       caption,
       credit,
-      rights: cleared ? 'cleared' : 'review',
+      rights: 'cleared',
       originalAccess: 'internal',
       source,
     };
