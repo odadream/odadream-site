@@ -1,10 +1,36 @@
 import type { Recognition, RecognitionDocument } from './site';
+import { sourceSnapshots } from './editorial';
 import { recognitionSourceSnapshots } from './recognition-source-snapshots';
 
 // Owner decision 2026-10-23: source prefix determines the catalogue. Records
 // beginning `ODA -` remain ODA recognitions even when the letter names one
 // person; `Далер -` and `Оля -` files remain in the individual CVs.
 export const auditedRecognitions: Recognition[] = [
+  {
+    id: 'zaryadye-truth-certificate-2026',
+    kind: 'certificate',
+    year: 2026,
+    title: {
+      ru: 'Диплом участника · «Традиционные ценности. Правда»',
+      en: 'Participation diploma · Traditional Values: Truth',
+    },
+    issuer: { ru: 'Подземный музей парка «Зарядье»', en: 'Zaryadye Park Underground Museum' },
+    claim: {
+      ru: 'Диплом подтверждает участие Ольги и Далера Арабовых с работой «Нейромандала. Внутренняя честность».',
+      en: 'The diploma confirms Olga and Daler Arabov’s participation with Neuromandala: Inner Honesty.',
+    },
+    recipient: { ru: 'Ольга и Далер Арабовы · ODA.dream', en: 'Olga and Daler Arabov · ODA.dream' },
+    event: 'zaryadye-truth-2026',
+    relatedWorks: [],
+    contextPath: 'cases/zaryadye-truth-2026/',
+    limitations: { ru: 'Скан хранится в архиве студии.', en: 'The scan is held in the studio archive.' },
+    source: 'Studio archive: participation diploma checked 2026-12-06.',
+    sourceRefs: [sourceSnapshots['studio-credits-2026-12-06.md']],
+    documentState: 'missing',
+    documentRights: 'review',
+    documentSource: '',
+    publication: 'published',
+  },
   {
     id: 'rukami-neurosync-2020',
     kind: 'acknowledgement-letter',
@@ -692,6 +718,7 @@ export const recognitionGroups: Record<string, { memberIds: string[] } & Partial
   },
   'frequencies-daler-certificate-2026': {
     memberIds: ['frequencies-olga-certificate-2026'],
+    year: 2025,
     limitations: undefined,
     claim: {
       ru: 'Справки от 6 февраля 2026 года подтверждают участие Далера и Ольги Арабовых в выставке «Комиссия по трёхтысячному году» 16 октября — 30 ноября 2025 года.',

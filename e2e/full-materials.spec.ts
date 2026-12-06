@@ -28,8 +28,9 @@ test('recognition corpus preserves missing-scan qualification and readable share
 }) => {
   for (const lang of ['ru', 'en']) {
     await page.goto(`/${lang}/recognition/`);
-    await expect(page.locator('.recognition-card')).toHaveCount(19);
+    await expect(page.locator('.recognition-card')).toHaveCount(20);
     await expect(page.locator('.recognition-card img')).toHaveCount(26);
+    await expect(page.locator('#recognition-zaryadye-truth-certificate-2026 img')).toHaveCount(0);
     await expect(page.locator('#recognition-culttech-school-grant-2026 img')).toHaveCount(0);
     await expect(page.locator('#recognition-culttech-school-grant-2026')).toHaveClass(
       /recognition-card--text/,
@@ -77,4 +78,17 @@ test('Lighthouse render gallery opens the full player while previews stay muted'
   await expect(page.locator('#lightbox video')).toHaveAttribute('controls', '');
   await expect(preview).not.toHaveClass(/is-playing/);
   await page.keyboard.press('Escape');
+});
+
+test('studio exposes the checked duo CV in each language as a PDF (no preview gallery)', async ({ page }) => {
+  for (const lang of ['ru', 'en']) {
+    await page.goto(`/${lang}/studio/`);
+    const section = page.locator(`#document-oda-dream-duo-cv-${lang}`);
+    const documentPath = `/documents/oda-dream-duo-cv-${lang}.pdf`;
+    await expect(section.locator('a')).toHaveAttribute('href', documentPath);
+    await expect(section.locator('img')).toHaveCount(0);
+    const response = await page.request.get(documentPath);
+    expect(response.ok()).toBe(true);
+    expect((await response.body()).subarray(0, 5).toString()).toBe('%PDF-');
+  }
 });

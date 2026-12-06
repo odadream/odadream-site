@@ -8,7 +8,16 @@ test('full chronology separates contributions, education, research and applicati
     await expect(page.locator('#case-tavrida-gastro-2025')).toContainText(
       lang === 'ru' ? 'Мозг и вкус' : 'Brain and Taste',
     );
-    await expect(page.locator('.case-row')).toHaveCount(46);
+    await expect(page.locator('.case-row')).toHaveCount(48);
+    for (const slug of ['zaryadye-truth-2026', 'festtech-2026', 'mipt-2025']) {
+      await expect(page.locator(`[data-case-id="${slug}"] h3 a`)).toHaveAttribute(
+        'href',
+        `/${lang}/cases/${slug}/`,
+      );
+    }
+    await expect(page.locator('[data-case-id="metro-2024"] .case-row__metadata')).toContainText(
+      lang === 'ru' ? '19 марта 2025' : '19 March 2025',
+    );
     await expect(page.locator('[data-case-id="oktava-2021"]')).toHaveAttribute(
       'data-participation-status',
       'held',

@@ -1,0 +1,53 @@
+{
+  "v2SourceSnapshots": {
+    "studio-credits-2026-12-06.md": {
+      "file": "studio-credits-2026-12-06.md",
+      "sha256": "7998b42e6c366ad4b9a04c7cfdd3094666ecf407be4ebca1aaacaccf2b5c33e1",
+      "snapshot": "2026-12-06"
+    },
+    "inner-honesty-editorial-2026-12-06.md": {
+      "file": "inner-honesty-editorial-2026-12-06.md",
+      "sha256": "31575ea2ea94150ace552f48f791b7bb51265a0cfa9e7f05f6dd5a08c2de0d8c",
+      "snapshot": "2026-12-06"
+    }
+  },
+  "externalSourceSnapshots": {
+    "studio-credits-2026-12-06.md": {
+      "sha256": "7998b42e6c366ad4b9a04c7cfdd3094666ecf407be4ebca1aaacaccf2b5c33e1",
+      "snapshot": "2026-12-06",
+      "kind": "external-editorial",
+      "sourcePath": "src/content/studio-credits-2026-12-06.md",
+      "scope": "Studio exhibition chronology and bilingual editorial CV.",
+      "sourceFile": "studio-credits-2026-12-06.md",
+      "v2Migration": {
+        "asOf": "2026-12-06",
+        "targets": [
+          "CaseEvent:metro-2024",
+          "CaseEvent:zaryadye-truth-2026",
+          "CaseEvent:festtech-2026",
+          "Studio:studio"
+        ],
+        "sourceSha256": "7998b42e6c366ad4b9a04c7cfdd3094666ecf407be4ebca1aaacaccf2b5c33e1",
+        "state": "selected-content-migrated",
+        "scope": "Public credits; participation scan kept private."
+      }
+    },
+    "inner-honesty-editorial-2026-12-06.md": {
+      "sha256": "31575ea2ea94150ace552f48f791b7bb51265a0cfa9e7f05f6dd5a08c2de0d8c",
+      "snapshot": "2026-12-06",
+      "kind": "external-editorial",
+      "sourcePath": "src/content/inner-honesty-editorial-2026-12-06.md",
+      "scope": "Studio account of the making of Neuromandala: Inner Honesty.",
+      "sourceFile": "inner-honesty-editorial-2026-12-06.md",
+      "v2Migration": {
+        "asOf": "2026-12-06",
+        "targets": [
+          "CaseEvent:zaryadye-truth-2026"
+        ],
+        "sourceSha256": "31575ea2ea94150ace552f48f791b7bb51265a0cfa9e7f05f6dd5a08c2de0d8c",
+        "state": "selected-content-migrated",
+        "scope": "Public editorial facts only; participant recordings are not part of the publication."
+      }
+    }
+  }
+}

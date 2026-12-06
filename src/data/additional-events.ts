@@ -7,6 +7,82 @@ type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' 
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
   {
+    id: 'zaryadye-truth-2026',
+    date: '2026',
+    detailPage: true,
+    work: 'neuromandala',
+    title: l('Нейромандала. Внутренняя честность · «Правда»', 'Neuromandala: Inner Honesty · Truth'),
+    summary: l(
+      'Показ из линии «Нейромандала: MindGrid» в мультимедийной части выставки «Традиционные ценности. Правда».',
+      'A presentation from the Neuromandala: MindGrid series in the multimedia section of Traditional Values: Truth.',
+    ),
+    place: l('Москва · Подземный музей парка «Зарядье»', 'Moscow · Zaryadye Park Underground Museum'),
+    role: l(
+      'Авторы работы — Ольга и Далер Арабовы (ODA.dream). Кураторы мультимедийной части — Стелла Лабужская и Ирина Арнаут.',
+      'The artists are Olga and Daler Arabov (ODA.dream). The multimedia section was curated by Stella Labuzhskaya and Irina Arnaut.',
+    ),
+    story: [
+      {
+        id: 'inner-honesty',
+        title: l('Как появилась работа', 'How the work came together'),
+        body: l(
+          '«Внутренняя честность» продолжает линию «Нейромандала: MindGrid» после двух показов в рамках «Терраформинга»: в МФТИ и на FestTech в музее «АТОМ». Для работы в Зарядье мы вернулись к записям перформанса. В монтаже мы сопоставили избранные реплики участников с показаниями, которые в эти моменты выводились на экран.',
+          'Inner Honesty continues the Neuromandala: MindGrid series after two presentations of Terraforming: at MIPT and at the ATOM Museum during FestTech. For the work at Zaryadye, we returned to the performance recordings. We made a compilation that brings together selected remarks and comments from participants and the readings displayed on screen at the time.',
+        ),
+      },
+      {
+        id: 'radical-honesty',
+        title: l('Почему «Внутренняя честность»', 'Why “Inner Honesty”?'),
+        body: l(
+          'С 2019 года мы наблюдаем, как люди, создавая персональную Нейромандалу с помощью биологической обратной связи, замечают в себе что-то новое. Сначала мы использовали этот процесс в коучинге, а затем перенесли его в искусство. На перформансе создание Нейромандалы происходит публично: то, что человек не всегда успевает осмыслить или назвать, становится частью работы.\n\nМы называем это радикальной честностью, иногда — нейронудизмом. Для нас это не проверка на правду, а момент, когда человек открывает часть своего внутреннего мира. Когда несколько людей делают это на глазах друг у друга, нам кажется, что между ними возникает связь: в разговоре всплывает то, что для них по-настоящему важно.',
+          'Since 2019, we have watched people discover something about themselves while making a personal Neuromandala through biofeedback. We first explored this process in coaching, then brought it into our art practice. In performance, making a Neuromandala happens in public: what a person may not yet have had time to understand or put into words becomes part of the work.\n\nWe call this radical honesty, or sometimes neuro-nudism. For us, it is not a test of truth but a moment in which someone reveals part of their inner world. When several people do this in front of one another, we sense a connection between them: what really matters to them comes to the surface in conversation.',
+        ),
+      },
+      {
+        id: 'credits',
+        title: l('Авторы и кураторы', 'Artists and curators'),
+        body: l(
+          'Авторы работы — Ольга и Далер Арабовы (ODA.dream). Кураторы мультимедийной части выставки — Стелла Лабужская и Ирина Арнаут.',
+          'The artists are Olga and Daler Arabov (ODA.dream). The multimedia section was curated by Stella Labuzhskaya and Irina Arnaut.',
+        ),
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://msk.kassir.ru/vystavki/vyistavka-traditsionnyie-tsennosti-pravda',
+        title: l('Афиша выставки', 'Exhibition listing'),
+      },
+    ],
+    files: ['studio-credits-2026-12-06.md', 'inner-honesty-editorial-2026-12-06.md'],
+  },
+  {
+    id: 'festtech-2026',
+    date: '2026-09-05',
+    detailPage: true,
+    work: 'neuromandala',
+    title: l('Нейромандала · «Терраформинг» / FestTech', 'Neuromandala · Terraforming / FestTech'),
+    summary: l(
+      'Отдельный показ «Нейромандалы» в арт-секции «Научные миры» фестиваля FestTech после выставки «Терраформинг» в МФТИ.',
+      'A separate presentation of Neuromandala in the Scientific Worlds art section of FestTech, after the Terraforming exhibition at MIPT.',
+    ),
+    place: l('Москва · Музей «АТОМ», ВДНХ', 'Moscow · ATOM Museum, VDNH'),
+    role: l(
+      'Авторы «Нейромандалы» — Ольга и Далер Арабовы. Кураторы арт-секции — Екатерина Чаркина и Екатерина Фоминых-Капица.',
+      'Neuromandala by Olga and Daler Arabov. The art section was curated by Ekaterina Charkina and Ekaterina Fominykh-Kapitsa.',
+    ),
+    eventLinks: [
+      {
+        href: 'https://www.nkj.ru/prtnews/60566/',
+        title: l('Итоги FestTech и арт-секции', 'FestTech and art section report'),
+      },
+      {
+        href: 'https://atommedia.online/press-releases/rosatom-vystupil-generalnym-partnerom-festivalya-festtech/',
+        title: l('Дата и площадка фестиваля', 'Festival date and venue'),
+      },
+    ],
+    files: ['studio-credits-2026-12-06.md'],
+  },
+  {
     id: 'isadora-2026',
     legacyId: undefined,
     date: '2026-11-07',
@@ -236,6 +312,8 @@ const definitions: Definition[] = [
     id: 'frequencies-2025',
     featuredOnHome: true,
     date: '2025-10-16',
+    dateEnd: '2025-11-30',
+    dateMeaning: 'event-window',
     work: 'neuromandala',
     title: l('Нейромандала · Частоты 6.0', 'Neuromandala · Frequencies 6.0'),
     summary: l(
@@ -244,10 +322,13 @@ const definitions: Definition[] = [
     ),
     place: l('Москва · Галерея на Песчаной', 'Moscow · Gallery on Peschanaya'),
     role: l(
-      'Художественная система, запись и участие посетителей. Сергей Страхов указан автором видеоотчёта.',
-      'Artistic system, recording and visitor participation. Sergey Strakhov is credited with the video report.',
+      'Художественная система, запись и участие посетителей. Куратор выставки — Елена Ковылина; видеоотчёт — Сергей Страхов.',
+      'Artistic system, recording and visitor participation. Exhibition curated by Elena Kovylina; video report by Sergey Strakhov.',
     ),
     source: 'https://t.me/odadream/708',
+    eventLinks: [
+      { href: 'https://psch.vzmoscow.ru/chastoty6_0', title: l('Страница выставки', 'Exhibition page') },
+    ],
     files: ['hub-chastoti.md', 'Golem_Frequencies_2025.md', 'Golem_Public_Event_Reports.json'],
     limitations: [],
   },
@@ -655,6 +736,8 @@ const definitions: Definition[] = [
     id: 'mipt-2025',
     legacyId: 'event-mipt-terraforming-2025',
     date: '2025-12-09',
+    dateEnd: '2026-03-31',
+    dateMeaning: 'event-window',
     work: 'neuromandala',
     relatedWorks: ['mindshow'],
     relatedProgrammes: ['neuromandala-workshop'],
@@ -665,8 +748,8 @@ const definitions: Definition[] = [
     ),
     place: l('МФТИ · выставка «Терраформинг»', 'MIPT · Terraforming exhibition'),
     role: l(
-      'Нейроинтерфейсы, генеративная визуализация и аудиовизуальный перформанс; Екатерина Капица указана куратором приглашения.',
-      'Neurointerfaces, generative visuals and audiovisual performance; Ekaterina Kapitsa is identified as the inviting curator.',
+      'Нейроинтерфейсы, генеративная визуализация и аудиовизуальный перформанс. Руководитель выставки — Екатерина Фоминых-Капица.',
+      'Neurointerfaces, generative visuals and audiovisual performance. Exhibition lead: Ekaterina Fominykh-Kapitsa.',
     ),
     organizations: ['mipt'],
     media: ['neuromandala-terra'],
@@ -699,7 +782,7 @@ const definitions: Definition[] = [
   {
     id: 'metro-2024',
     legacyId: 'event-pleinair-metro-2024',
-    date: '2024',
+    date: '2025-03-19',
     work: 'neuromandala',
     title: l('Цифровой пленэр · метро «Фонвизинская»', 'Digital plein-air · Fonvizinskaya metro'),
     summary: l(
@@ -711,7 +794,13 @@ const definitions: Definition[] = [
       'Участие в цифровом пленэре; архив связывает событие с сюжетом НТВ.',
       'Participation in a digital plein-air; the archive links the event to an NTV report.',
     ),
-    files: ['event-pleinair-metro-2024.md', 'proof-press-ntv-metro.md'],
+    eventLinks: [
+      {
+        href: 'https://vzmoscow.ru/tpost/2hi0jg6tl1-iskusstvo-v-metro',
+        title: l('Хронология проекта «Искусство в метро»', 'Art in the Metro programme chronology'),
+      },
+    ],
+    files: ['event-pleinair-metro-2024.md', 'proof-press-ntv-metro.md', 'studio-credits-2026-12-06.md'],
   },
   {
     id: 'portal-2024',
