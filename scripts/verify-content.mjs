@@ -70,10 +70,18 @@ function checkLocales(value, label) {
   } else for (const [key, child] of Object.entries(value)) checkLocales(child, `${label}.${key}`);
 }
 const migrationInventory = JSON.parse(await readFile('docs/migration/INVENTORY-2026-10-05.json', 'utf8'));
+const laterEditorial = JSON.parse(await readFile('docs/migration/EDITORIAL-SNAPSHOTS-2026-12.json', 'utf8'));
 const ownerArchive = JSON.parse(await readFile('docs/RECOGNITION-SOURCE-INVENTORY.json', 'utf8'));
-const snapshots = { ...(migrationInventory.v2SourceSnapshots ?? {}), ...ownerArchive.sourceSnapshots };
+const snapshots = {
+  ...(migrationInventory.v2SourceSnapshots ?? {}),
+  ...laterEditorial.v2SourceSnapshots,
+  ...ownerArchive.sourceSnapshots,
+};
 // Explicitly registered owner-provided editorial snapshots, independent of the 238 V1 IDs.
-for (const [file, snapshot] of Object.entries(migrationInventory.externalSourceSnapshots ?? {}))
+for (const [file, snapshot] of Object.entries({
+  ...migrationInventory.externalSourceSnapshots,
+  ...laterEditorial.externalSourceSnapshots,
+}))
   if (
     snapshot.kind === 'external-editorial' &&
     snapshot.sourcePath &&
@@ -509,7 +517,7 @@ for (const item of data.referenceDocuments) {
     continue;
   }
   if (
-    !['technical-overview', 'cv', 'legal'].includes(item.kind) ||
+    !['technical-overview', 'cv', 'duo-cv', 'legal'].includes(item.kind) ||
     item.pages !== (item.kind === 'technical-overview' ? 2 : 1) ||
     !['en', 'ru'].includes(item.language) ||
     !/^\d{4}-\d{2}-\d{2}$/.test(item.asOf) ||
@@ -528,12 +536,20 @@ for (const item of data.referenceDocuments) {
     )
       errors.push(`reference document ${item.id}: CV dependencies disagree with the person`);
   }
-  const input = item.kind === 'cv' ? cvInput(data, item) : technicalOverviewInput(data, item.asOf);
   if (
-    item.kind !== 'legal' &&
-    createHash('sha256').update(JSON.stringify(input)).digest('hex') !== item.contentFingerprint
+    item.kind === 'duo-cv' &&
+    (item.owner.kind !== 'studio' ||
+      item.personId ||
+      item.requiredPeople.length !== 2 ||
+      !['olga', 'daler'].every((id) => item.requiredPeople.includes(id)) ||
+      item.contentFingerprint !== item.sha256)
   )
-    errors.push(`reference document ${item.id}: PDF is stale against current HTML facts`);
+    errors.push(`reference document ${item.id}: invalid editorial duo CV`);
+  if (item.kind === 'cv' || item.kind === 'technical-overview') {
+    const input = item.kind === 'cv' ? cvInput(data, item) : technicalOverviewInput(data, item.asOf);
+    if (createHash('sha256').update(JSON.stringify(input)).digest('hex') !== item.contentFingerprint)
+      errors.push(`reference document ${item.id}: PDF is stale against current HTML facts`);
+  }
   const bytes = await readFile(resolve('public', item.href.slice(1))).catch(() => undefined);
   if (
     !bytes ||

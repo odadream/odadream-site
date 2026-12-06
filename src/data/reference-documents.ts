@@ -11,7 +11,7 @@ export type DocumentMetadata = Pick<
 > & { href?: string; downloadLabel?: Localized };
 export interface ReferenceDocument extends DocumentMetadata {
   href: string;
-  kind: 'technical-overview' | 'cv' | 'legal';
+  kind: 'technical-overview' | 'cv' | 'duo-cv' | 'legal';
   personId?: string;
   owner: { kind: 'cooperation' | 'studio'; id: string };
   requiredConfigurations: string[];
@@ -30,6 +30,58 @@ export interface ReferenceDocument extends DocumentMetadata {
 // Prepared from the same typed editorial facts as the HTML. Publication follows
 // the owner and all dependencies; authorship of this overview does not publish them.
 const documentRecords: ReferenceDocument[] = [
+  {
+    id: 'oda-dream-duo-cv-ru',
+    kind: 'duo-cv',
+    owner: { kind: 'studio', id: 'studio' },
+    title: { ru: 'CV художественного дуэта ODA.dream', en: 'ODA.dream artist duo CV' },
+    description: {
+      ru: 'Выставки, награды, резиденции и профессиональный опыт Ольги и Далера Арабовых.',
+      en: 'Exhibitions, awards, residencies and professional credits of Olga and Daler Arabov.',
+    },
+    href: '/documents/oda-dream-duo-cv-ru.pdf',
+    downloadLabel: { ru: 'Скачать CV дуэта · PDF', en: 'Download the duo CV · PDF' },
+    year: 2026,
+    language: 'ru',
+    pages: 1,
+    bytes: 74643,
+    asOf: '2026-12-06',
+    rights: 'cleared',
+    originalAccess: 'public',
+    requiredPeople: ['olga', 'daler'],
+    requiredConfigurations: [],
+    requiredCases: ['zaryadye-truth-2026', 'festtech-2026', 'mipt-2025', 'frequencies-2025', 'metro-2024'],
+    sha256: 'be7bb41ad3c73177819cb2a9ed78826d6c30ead36a3983567cef0f860b2e04f1',
+    contentFingerprint: 'be7bb41ad3c73177819cb2a9ed78826d6c30ead36a3983567cef0f860b2e04f1',
+    sourceRefs: refs('studio-credits-2026-12-06.md'),
+    source: 'Studio editorial export reviewed 2026-12-06; not generated from the personal CVs.',
+  },
+  {
+    id: 'oda-dream-duo-cv-en',
+    kind: 'duo-cv',
+    owner: { kind: 'studio', id: 'studio' },
+    title: { ru: 'CV художественного дуэта ODA.dream', en: 'ODA.dream artist duo CV' },
+    description: {
+      ru: 'Выставки, награды, резиденции и профессиональный опыт Ольги и Далера Арабовых.',
+      en: 'Exhibitions, awards, residencies and professional credits of Olga and Daler Arabov.',
+    },
+    href: '/documents/oda-dream-duo-cv-en.pdf',
+    downloadLabel: { ru: 'Скачать CV дуэта · PDF', en: 'Download the duo CV · PDF' },
+    year: 2026,
+    language: 'en',
+    pages: 1,
+    bytes: 66977,
+    asOf: '2026-12-06',
+    rights: 'cleared',
+    originalAccess: 'public',
+    requiredPeople: ['olga', 'daler'],
+    requiredConfigurations: [],
+    requiredCases: ['zaryadye-truth-2026', 'festtech-2026', 'mipt-2025', 'frequencies-2025', 'metro-2024'],
+    sha256: 'f4a55920d10de0a498195bfbd7ce02cfb9a3fefd8d237d4d28d786bba22cb4c1',
+    contentFingerprint: 'f4a55920d10de0a498195bfbd7ce02cfb9a3fefd8d237d4d28d786bba22cb4c1',
+    sourceRefs: refs('studio-credits-2026-12-06.md'),
+    source: 'Studio editorial export reviewed 2026-12-06; not generated from the personal CVs.',
+  },
   {
     id: 'trademark-1237624',
     kind: 'legal',

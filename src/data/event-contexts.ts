@@ -36,6 +36,22 @@ const ashram = l('Студия Ashram', 'Ashram Studio');
 // Names and locations are drawn from the sourceRefs of each CaseEvent.
 // Missing venue/city stays absent; contribution type is a separate field.
 export const eventContexts: Record<string, EventContext> = {
+  'zaryadye-truth-2026': event(
+    'zaryadye-truth-2026',
+    'exhibition',
+    'Традиционные ценности. Правда',
+    'Traditional Values: Truth',
+    moscow,
+    l('Подземный музей парка «Зарядье»', 'Zaryadye Park Underground Museum'),
+  ),
+  'festtech-2026': event(
+    'festtech-2026',
+    'festival',
+    'FestTech · арт-секция «Научные миры»',
+    'FestTech · Scientific Worlds art section',
+    moscow,
+    l('Музей «АТОМ», ВДНХ', 'ATOM Museum, VDNH'),
+  ),
   'rukami-2020': event(
     'rukami-2020',
     'festival',

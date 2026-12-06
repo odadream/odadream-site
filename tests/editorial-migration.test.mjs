@@ -9,7 +9,13 @@ const { createPages } = await loadSiteModule('src/lib/routes.ts');
 const { resolveLegacyRoutes } = await loadSiteModule('src/lib/legacy-routes.ts');
 const inventory = JSON.parse(await readFile('docs/migration/INVENTORY-2026-10-05.json', 'utf8'));
 const ownerInventory = JSON.parse(await readFile('docs/RECOGNITION-SOURCE-INVENTORY.json', 'utf8'));
-const allSnapshots = { ...inventory.v2SourceSnapshots, ...ownerInventory.sourceSnapshots };
+const laterEditorial = JSON.parse(await readFile('docs/migration/EDITORIAL-SNAPSHOTS-2026-12.json', 'utf8'));
+const allSnapshots = {
+  ...inventory.v2SourceSnapshots,
+  ...laterEditorial.v2SourceSnapshots,
+  ...ownerInventory.sourceSnapshots,
+};
+const externalSnapshots = { ...inventory.externalSourceSnapshots, ...laterEditorial.externalSourceSnapshots };
 test('dedicated project handoff survives the public projection and publishes only real chapter anchors', () => {
   const source = { ...data, works: structuredClone(data.works) };
   const scope = createPublicationScope(source, { ...plan, works: ['interference'] });
@@ -62,11 +68,9 @@ test('selected editorial sources retain exact dated provenance and coverage in t
       assert.match(snapshot.sha256, /^[a-f0-9]{64}$/);
       continue;
     }
-    const row =
-      inventory.entries.find((entry) => entry.sourceFile === file) ??
-      inventory.externalSourceSnapshots?.[file];
+    const row = inventory.entries.find((entry) => entry.sourceFile === file) ?? externalSnapshots[file];
     assert.ok(row, `Unregistered editorial source ${file}`);
-    if (inventory.externalSourceSnapshots?.[file]) assert.equal(row.kind, 'external-editorial');
+    if (externalSnapshots[file]) assert.equal(row.kind, 'external-editorial');
     assert.equal(row.v2Migration.sourceSha256, snapshot.sha256);
     assert.ok(row.v2Migration.targets.length);
   }
