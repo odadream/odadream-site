@@ -10,10 +10,11 @@ const definitions: Definition[] = [
     id: 'zaryadye-truth-2026',
     date: '2026',
     detailPage: true,
+    work: 'neuromandala',
     title: l('Нейромандала. Внутренняя честность · «Правда»', 'Neuromandala: Inner Honesty · Truth'),
     summary: l(
-      'Работа Ольги и Далера Арабовых в мультимедийной части выставки «Традиционные ценности. Правда».',
-      'A work by Olga and Daler Arabov in the multimedia section of Traditional Values: Truth.',
+      'Показ из линии «Нейромандала: MindGrid» в мультимедийной части выставки «Традиционные ценности. Правда».',
+      'A presentation from the Neuromandala: MindGrid series in the multimedia section of Traditional Values: Truth.',
     ),
     place: l('Москва · Подземный музей парка «Зарядье»', 'Moscow · Zaryadye Park Underground Museum'),
     role: l(
@@ -25,8 +26,8 @@ const definitions: Definition[] = [
         id: 'inner-honesty',
         title: l('Как появилась работа', 'How the work came together'),
         body: l(
-          '«Нейромандала. Внутренняя честность» продолжает серию «Терраформинг», показанную в МФТИ и на FestTech в музее «АТОМ». Для работы в Зарядье мы вернулись к записям перформанса. В монтаже мы сопоставили избранные реплики участников с показаниями, которые в эти моменты выводились на экран.',
-          'Neuromandala: Inner Honesty continues the Terraforming series presented at MIPT and at the ATOM Museum during FestTech. For the work at Zaryadye, we returned to the performance recordings. We made a compilation that brings together selected remarks and comments from participants and the readings displayed on screen at the time.',
+          '«Внутренняя честность» продолжает линию «Нейромандала: MindGrid» после двух показов в рамках «Терраформинга»: в МФТИ и на FestTech в музее «АТОМ». Для работы в Зарядье мы вернулись к записям перформанса. В монтаже мы сопоставили избранные реплики участников с показаниями, которые в эти моменты выводились на экран.',
+          'Inner Honesty continues the Neuromandala: MindGrid series after two presentations of Terraforming: at MIPT and at the ATOM Museum during FestTech. For the work at Zaryadye, we returned to the performance recordings. We made a compilation that brings together selected remarks and comments from participants and the readings displayed on screen at the time.',
         ),
       },
       {

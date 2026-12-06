@@ -80,7 +80,7 @@ export const sourceSnapshots: Record<string, SourceReference> = {
   ...recognitionSourceSnapshots,
   'inner-honesty-editorial-2026-12-06.md': {
     file: 'inner-honesty-editorial-2026-12-06.md',
-    sha256: '081083d9dd4eaae2d5b4a850d17553cfc1bef090a2d0dc85b8b3a990e73ecb16',
+    sha256: '31575ea2ea94150ace552f48f791b7bb51265a0cfa9e7f05f6dd5a08c2de0d8c',
     snapshot: '2026-12-06',
   },
   'studio-credits-2026-12-06.md': {
