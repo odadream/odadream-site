@@ -122,24 +122,10 @@ export const workDetails: Record<string, WorkDetail> = {
     story: [
       section(
         'stage',
-        'Почему виртуальная сцена расходится с танцем',
-        'Why the virtual stage diverges from the dance',
-        'Отправной точкой был цифровой двойник. Что, если он не копирует происходящее, а интерпретирует его и предсказывает следующий момент? ИИ рассматривали как способ воплотить эту идею, но на премьере его не использовали. Виртуальная сцена всё равно расходилась с танцем из-за неточностей трекинга. Вместо того чтобы скрывать расхождение, мы сделали его частью спектакля: зритель видит обе версии событий одновременно и сам ищет между ними сходства и различия.',
-        'The starting point was a digital twin. What if it did not simply copy what happened, but interpreted it and anticipated what might happen next? We considered using AI to explore that idea, but did not use it at the premiere. Tracking inaccuracies still made the virtual stage diverge from the dance. Rather than hide the mismatch, we made it part of the performance: the audience sees both versions at once and looks for what they share and where they differ.',
-      ),
-      section(
-        'audience',
-        'Как зрители сочиняли сцену',
-        'How the audience made a scene',
-        'На премьере зрители сочиняли историю по очереди: один давал начало, двое подхватывали, четвёртый придумывал финал. Как в игре, где участники по частям рисуют одну фигуру, история складывалась на месте. Зрители задавали не только сюжет, но и цвет, музыку, роли и число действующих лиц. Сцену создавали вместе, а не выбирали из готовых вариантов.',
-        'At the premiere, four spectators built a story in turns: one started it, two carried it forward and the fourth supplied an ending. Like a drawing game where each person adds one part of a figure, the story took shape on the spot. The audience chose not only the plot but also the colour, the music, the roles and how many characters would appear. They made the scene together rather than picking from a menu.',
-      ),
-      section(
-        'camera-loop',
-        'Коридор реальности',
-        'A corridor of realities',
-        'На задний экран выводили не только виртуальную сцену, но и живое видео. Когда в кадр камеры попадал сам экран, изображение повторялось внутри себя. К танцу и его виртуальной версии добавлялся коридор вложенных отражений: камера показывала сцену, на которой уже было её собственное изображение.',
-        'The rear screen showed not only the virtual stage but also a live camera feed. When the camera caught the screen itself, the image repeated inside itself. Alongside the dance and its virtual counterpart, a corridor of nested images appeared: the camera showed a stage already carrying its own image.',
+        'Две сценические реальности',
+        'Two stage realities',
+        'Пять сцен собираются вживую из партитуры исполнителей и решений зрителей: движения, выбора и рассказанных историй. Рядом развивается виртуальная сцена со своими законами. Она не служит точным цифровым двойником; источник каждого совпадения между изображением и действием остаётся открытым вопросом.',
+        'Five scenes are assembled live from the performers’ score and audience decisions: movement, choices and stories. A virtual stage develops alongside them according to its own rules. It is not an exact digital twin; the source of each apparent correspondence between image and action remains an open question.',
       ),
       section(
         'language',
