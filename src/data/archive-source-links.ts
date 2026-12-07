@@ -309,6 +309,32 @@ export const archiveSourceLinks: OwnedSourceLink[] = [
   },
   {
     ownerKind: 'work',
+    ownerId: 'neuromandala',
+    link: {
+      id: 'red-gates-volume-seven-neuromandala',
+      title: {
+        ru: '«Нейромандала» и «Ментальный кристалл»: отбор ТСХР в 7-й том «Красных ворот / Против течения» (2026)',
+        en: 'Neuromandala and Mental Crystal: selected by the Artists’ Union of Russia for Red Gates / Against the Current, volume 7 (2026)',
+      },
+      href: 'https://tcxp.ru/spisok-avtorov-i-rabot-otobrannyh-ekspertnym-sovetom-dlya-uchastiya-v-7-om-tome-art-enciklopedii',
+      kind: 'article',
+    },
+  },
+  {
+    ownerKind: 'work',
+    ownerId: 'dashran',
+    link: {
+      id: 'red-gates-volume-seven-darshan',
+      title: {
+        ru: '«Момент Даршана»: отбор ТСХР в 7-й том «Красных ворот / Против течения» (2026)',
+        en: 'Darshan Moment: selected by the Artists’ Union of Russia for Red Gates / Against the Current, volume 7 (2026)',
+      },
+      href: 'https://tcxp.ru/spisok-avtorov-i-rabot-otobrannyh-ekspertnym-sovetom-dlya-uchastiya-v-7-om-tome-art-enciklopedii',
+      kind: 'article',
+    },
+  },
+  {
+    ownerKind: 'work',
     ownerId: 'dashran',
     link: {
       id: 'dash-video',
