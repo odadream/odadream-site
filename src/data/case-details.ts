@@ -47,8 +47,8 @@ export const caseDetails: Record<string, CaseDetail> = {
           'festival',
           'XIV «Циолковский фест» · «Горизонты»',
           '14th Tsiolkovsky Fest · Horizons',
-          'Фестиваль современного искусства проходил в Калуге 16–23 мая 2026 года. Тема «Горизонты» объединяла современный танец, новые медиа, музыку и театр; программа исследовала пересечение науки, искусства и воображения.',
-          'The contemporary art festival took place in Kaluga on 16–23 May 2026. Its Horizons theme brought together contemporary dance, new media, music and theatre, exploring connections between science, art and imagination.',
+          'Фестиваль современного искусства проходил в Калуге 16–23 мая 2026 года. Тема «Горизонты» объединяла современный танец, новые медиа, музыку и театр; программа исследовала пересечение науки, искусства и воображения. Премьера «Интерференции реальностей» состоялась 16 мая 2026 года в день открытия фестиваля. В официальной программе показ обозначен как нейроспектакль-импровизация: 19:00, зал-трансформер Инновационного культурного центра. ODA.dream участвовала в совместной постановке с Инновационным театром балета.',
+          'The contemporary art festival took place in Kaluga on 16–23 May 2026. Its Horizons theme brought together contemporary dance, new media, music and theatre, exploring connections between science, art and imagination. Interference of Realities premiered on 16 May 2026, the festival’s opening day. The official programme lists a neuroperformance-improvisation at 19:00 in the Innovation Cultural Centre’s transformer hall. ODA.dream contributed to the co-production with Innovation Ballet Theatre.',
         ),
         links: [
           {
@@ -60,47 +60,26 @@ export const caseDetails: Record<string, CaseDetail> = {
         ],
       },
       section(
-        'presentation',
-        'Открытие XIV фестиваля',
-        'Opening the 14th festival',
-        'Премьера «Интерференции реальностей» состоялась 16 мая 2026 года в день открытия фестиваля. В официальной программе показ обозначен как нейроспектакль-импровизация: 19:00, зал-трансформер Инновационного культурного центра. ODA.dream участвовала в совместной постановке с Инновационным театром балета.',
-        'Interference of Realities premiered on 16 May 2026, the festival’s opening day. The official programme lists a neuroperformance-improvisation at 19:00 in the Innovation Cultural Centre’s transformer hall. ODA.dream contributed to the co-production with Innovation Ballet Theatre.',
-      ),
-      section(
-        'stage',
-        'Почему виртуальная сцена расходится с танцем',
-        'Why the virtual stage diverges from the dance',
-        'Отправной точкой был цифровой двойник. Что, если он не копирует происходящее, а интерпретирует его и предсказывает следующий момент? ИИ рассматривали как способ воплотить эту идею, но на премьере его не использовали. Виртуальная сцена всё равно расходилась с танцем из-за неточностей трекинга. Вместо того чтобы скрывать расхождение, мы сделали его частью спектакля: зритель видит обе версии событий одновременно и сам ищет между ними сходства и различия.',
-        'The starting point was a digital twin. What if it did not simply copy what happened, but interpreted it and anticipated what might happen next? We considered using AI to explore that idea, but did not use it at the premiere. Tracking inaccuracies still made the virtual stage diverge from the dance. Rather than hide the mismatch, we made it part of the performance: the audience sees both versions at once and looks for what they share and where they differ.',
-      ),
-      section(
         'audience',
         'Как зрители сочиняли сцену',
         'How the audience made a scene',
         'На премьере зрители сочиняли историю по очереди: один давал начало, двое подхватывали, четвёртый придумывал финал. Как в игре, где участники по частям рисуют одну фигуру, история складывалась на месте. Зрители задавали не только сюжет, но и цвет, музыку, роли и число действующих лиц. Сцену создавали вместе, а не выбирали из готовых вариантов.',
         'At the premiere, four spectators built a story in turns: one started it, two carried it forward and the fourth supplied an ending. Like a drawing game where each person adds one part of a figure, the story took shape on the spot. The audience chose not only the plot but also the colour, the music, the roles and how many characters would appear. They made the scene together rather than picking from a menu.',
       ),
-      section(
-        'camera-loop',
-        'Коридор реальности',
-        'A corridor of realities',
-        'На задний экран выводили не только виртуальную сцену, но и живое видео. Когда в кадр камеры попадал сам экран, изображение повторялось внутри себя. К танцу и его виртуальной версии добавлялся коридор вложенных отражений: камера показывала сцену, на которой уже было её собственное изображение.',
-        'The rear screen showed not only the virtual stage but also a live camera feed. When the camera caught the screen itself, the image repeated inside itself. Alongside the dance and its virtual counterpart, a corridor of nested images appeared: the camera showed a stage already carrying its own image.',
-      ),
       {
         ...section(
-          'trajectory',
-          'Материалы спектакля',
-          'Performance materials',
-          'Полная запись, художественная концепция и состав команды представлены на сайте спектакля.',
-          'The performance website presents the full recording, artistic concept and production team.',
+          'camera-loop',
+          'Коридор реальности',
+          'A corridor of realities',
+          'Отправной точкой был цифровой двойник. Что, если он не копирует происходящее, а интерпретирует его и предсказывает следующий момент? ИИ рассматривали как способ воплотить эту идею, но на премьере его не использовали. Виртуальная сцена всё равно расходилась с танцем из-за неточностей трекинга. Вместо того чтобы скрывать расхождение, мы сделали его частью спектакля: зритель видит обе версии событий одновременно и сам ищет между ними сходства и различия. На задний экран выводили не только виртуальную сцену, но и живое видео. Когда в кадр камеры попадал сам экран, изображение повторялось внутри себя. К танцу и его виртуальной версии добавлялся коридор вложенных отражений: камера показывала сцену, на которой уже было её собственное изображение.',
+          'The starting point was a digital twin. What if it did not simply copy what happened, but interpreted it and anticipated what might happen next? We considered using AI to explore that idea, but did not use it at the premiere. Tracking inaccuracies still made the virtual stage diverge from the dance. Rather than hide the mismatch, we made it part of the performance: the audience sees both versions at once and looks for what they share and where they differ. The rear screen showed not only the virtual stage but also a live camera feed. When the camera caught the screen itself, the image repeated inside itself. Alongside the dance and its virtual counterpart, a corridor of nested images appeared: the camera showed a stage already carrying its own image.',
         ),
         links: [
           {
             id: 'interference-project-site',
             title: l(
-              'Сайт спектакля · interference.odadream.art',
-              'Performance website · interference.odadream.art',
+              'Запись, концепция и команда · interference.odadream.art',
+              'Recording, concept and team · interference.odadream.art',
             ),
             href: 'https://interference.odadream.art/',
             kind: 'article',
