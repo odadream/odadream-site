@@ -745,7 +745,7 @@ const definitions: Definition[] = [
     ],
     eventLinks: [
       {
-        href: 'https://icc40.ru/storage/upload/Documents/27/files/provintsii-sbornik-statey2024.pdf#page=14',
+        href: 'https://icc40.ru/storage/upload/Documents/27/files/provintsii-sbornik-statey2024.pdf#page=15',
         title: l('Статья в сборнике ИКЦ, с. 14–24', 'Article in the ICC proceedings, pp. 14–24'),
       },
     ],
