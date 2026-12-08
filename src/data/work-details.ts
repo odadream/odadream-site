@@ -209,17 +209,24 @@ export const workDetails: Record<string, WorkDetail> = {
     story: [
       section(
         'paradox',
-        'Состязание без силового усилия',
-        'Competition without physical force',
-        'Два игрока управляют одним виртуальным объектом. В зависимости от режима игровой контур реагирует на относительные изменения альфа- или бета-активности. Попытка выиграть может требовать спокойствия или сосредоточенности вместо привычного напряжения — отсюда «Парадокс Успеха». Результат раунда относится к правилам игры, а не к оценке интеллекта или личности.',
-        'Two players control one virtual object. Depending on the mode, the game responds to relative changes in alpha or beta activity. Winning may call for calm or focus rather than conventional effort: hence the Paradox of Success. A round’s result belongs to the game’s rules, not to an assessment of intelligence or personality.',
+        'Когда желание выиграть мешает',
+        'When wanting to win gets in the way',
+        'Два игрока управляют одним виртуальным объектом. В ранней версии было два раунда: один реагировал на усиление бета-активности, другой — альфа-активности. В раунде на расслабление Далер Арабов заметил парадокс: игроки хмурились и напрягались, пытаясь выиграть. Иногда объект двигался в нужную сторону лишь тогда, когда человек переставал так стараться. Победа определяется правилами игры и ничего не говорит об интеллекте или характере участника.',
+        'Two players control a shared virtual object. An early version had two rounds: one responded to greater beta activity, the other to greater alpha activity. In the relaxation round, Daler Arabov noticed a paradox: players frowned and tensed up trying to win. Sometimes the object moved their way only when they stopped trying so hard. The game’s rules determine the winner; the result says nothing about a player’s intelligence or character.',
+      ),
+      section(
+        'origins',
+        'От нейросинхронизации к поединку',
+        'From collective neurofeedback to a duel',
+        'По воспоминаниям Далера Арабова, одна из отправных точек — перформанс Neuro Sync команды Future Foundation, который он узнал через куратора Ивана Ниненко. Ранний игровой формат показали в программе ТНТ «Ты как я». Позже на живых показах студию заинтересовало, что происходит, когда само желание победить становится частью работы.',
+        'Daler Arabov recalls that one starting point was Future Foundation’s Neuro Sync performance, which he learned about through curator Ivan Ninenko. An early game format appeared on the TNT show Ty kak ya. Later, during live presentations, the studio became interested in what happens when the desire to win becomes part of the work itself.',
       ),
       section(
         'audience',
-        'Игроки и наблюдатели',
-        'Players and observers',
-        'Механика осваивается во время короткого раунда. Зрители видят движение общего объекта, обсуждают стратегии и могут вступать в следующий поединок. Отдельные дуэли или турнирная последовательность меняют организацию участия; настройка гарнитур, инструктаж и смена игроков остаются частью проведения.',
-        'The mechanics are learned during a short round. Spectators watch the shared object move, discuss strategies and may join the next duel. Individual matches or a tournament sequence change the organisation of participation; headset fitting, briefing and player changes remain part of delivery.',
+        'Очередь тоже участвует',
+        'The queue takes part too',
+        'Пока двое играют, люди в очереди наблюдают за ними, обсуждают, что сработало, и пробуют увиденное, когда садятся к экрану сами. Авторы обращают внимание на то, как зрители учатся друг у друга ещё до своего раунда. В этой версии произведение складывается и из поединка, и из того, что происходит вокруг него.',
+        'While two people play, those waiting watch, discuss what worked and try it for themselves when they sit down. The artists pay attention to how spectators learn from one another before their own round. The work takes shape both in the duel and in what happens around it.',
       ),
     ],
     credits: [
