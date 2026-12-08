@@ -737,6 +737,18 @@ const definitions: Definition[] = [
       'Лекция и два перформанса. Организаторы — Ксения Голыжбина и Елена Панасенко.',
       'A lecture and two performances. Ksenia Golyzhibina and Elena Panasenko organised the conference.',
     ),
+    contextParagraphs: [
+      l(
+        'Конференция «КОД: провинции. Цифровые и медиатехнологии в современной хореографии» прошла 7–9 июня 2024 года в ИКЦ Калуги. В сборнике конференции опубликована статья Далера Арабова «Концептуальная модель мультисенсорного театра-лаборатории» (с. 14–24). В ней он предлагает использовать биосигналы исполнителей и зрителей как материал для сценического действия.',
+        'The CODE: Province conference on digital and media technologies in contemporary choreography took place at Kaluga’s Innovation Cultural Centre on 7–9 June 2024. The proceedings include Daler Arabov’s article “Multisensory Theater-Laboratory Conceptual Model” (pp. 14–24). It proposes using performers’ and spectators’ biosignals as material for stage action.',
+      ),
+    ],
+    eventLinks: [
+      {
+        href: 'https://icc40.ru/storage/upload/Documents/27/files/provintsii-sbornik-statey2024.pdf#page=14',
+        title: l('Статья в сборнике ИКЦ, с. 14–24', 'Article in the ICC proceedings, pp. 14–24'),
+      },
+    ],
     files: ['event-kod-provincii.md', 'event-tsiolkovsky.md'],
     sourceRefs: [
       sourceSnapshots['event-kod-provincii.md'],
