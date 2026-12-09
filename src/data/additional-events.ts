@@ -1016,6 +1016,25 @@ const definitions: Definition[] = [
       { name: l('Ольга Арабова', 'Olga Arabov'), role: l('Автор и ведущая', 'Author and facilitator') },
       { name: l('Далер Арабов', 'Daler Arabov'), role: l('Автор и ведущий', 'Author and facilitator') },
     ],
+    story: [
+      {
+        id: 'gastrophysics',
+        title: l(
+          'Зачем говорить о восприятии в школе поваров',
+          'Why talk about perception at a culinary school?',
+        ),
+        body: l(
+          '«Гастро.Юг» собрала поваров, кондитеров и специалистов пищевой отрасли. На занятиях по гастрофизике участники экспериментировали со вкусом и текстурой. Лекция и мастер-классы ODA.dream предложили другой ракурс: внимание было не только на блюде, но и на том, как человек его воспринимает.',
+          'Gastro.Yug brought together chefs, pastry chefs and food-industry specialists. Its gastrophysics sessions explored taste and texture. The ODA.dream lecture and workshops approached the subject from another angle: the focus was not just on the dish, but on how people experienced it.',
+        ),
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://tavrida.art/races/letshkolakurchatova/artshkolagastroyug',
+        title: l('Программа и эксперты арт-школы «Гастро.Юг»', 'Gastro.Yug art school programme and experts'),
+      },
+    ],
     media: ['archive-talk-workshop-lectures-tavrida'],
     files: ['Obsidian_Tavrida_Gastro_2025.md'],
     source: 'Obsidian_Tavrida_Gastro_2025.md; owner confirmation 2026-10-13',
