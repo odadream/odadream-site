@@ -12,7 +12,9 @@ type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' 
 const definitions: Definition[] = [
   {
     id: 'zaryadye-truth-2026',
-    date: '2026',
+    date: '2026-10-23',
+    dateEnd: '2026-12-13',
+    dateMeaning: 'event-window',
     detailPage: true,
     work: 'neuromandala',
     title: l('Нейромандала. Внутренняя честность · «Правда»', 'Neuromandala: Inner Honesty · Truth'),
@@ -52,6 +54,14 @@ const definitions: Definition[] = [
       },
     ],
     eventLinks: [
+      {
+        href: 'https://t.me/zaryadye_official/15930',
+        title: l('Открытие выставки в Зарядье', 'Exhibition opening at Zaryadye'),
+      },
+      {
+        href: 'https://artuzel.com/content/sobytiya-oktyabrya-v-moskve-i-sankt-peterburge-2',
+        title: l('Даты выставки', 'Exhibition dates'),
+      },
       {
         href: 'https://msk.kassir.ru/vystavki/vyistavka-traditsionnyie-tsennosti-pravda',
         title: l('Афиша выставки', 'Exhibition listing'),
@@ -354,7 +364,8 @@ const definitions: Definition[] = [
   },
   {
     id: 'national-business-awards-2025',
-    date: '2025',
+    date: '2025-10-24',
+    dateMeaning: 'event-window',
     title: {
       ru: 'Технологии и инновации · Национальная бизнес-премия',
       en: 'Technology and Innovation · National Business Awards',
@@ -370,6 +381,12 @@ const definitions: Definition[] = [
     },
     files: ['OwnerRecognition/ODA - 2025 ТПП.pdf'],
     detailPage: true,
+    eventLinks: [
+      {
+        href: 'https://tpp-creative.ru/meropriyatiya/mezhdunarodnyj-mezhotraslevoj-sammit-russian-digital-creative-2025-tehnologii.-tvorchestvo.-rossiya.html',
+        title: l('Программа саммита и церемонии', 'Summit and ceremony programme'),
+      },
+    ],
   },
   {
     id: 'oktava-2021',
@@ -720,7 +737,9 @@ const definitions: Definition[] = [
   {
     id: 'kod-provincii-2024',
     legacyId: 'event-kod-provincii',
-    date: '2024',
+    date: '2024-06-07',
+    dateEnd: '2024-06-09',
+    dateMeaning: 'event-window',
     work: 'theatre-my-name',
     relatedWorks: ['neurosync'],
     relatedProgrammes: ['feedback-empathy-brain', 'dance-feedback'],
@@ -853,7 +872,8 @@ const definitions: Definition[] = [
   {
     id: 'bashkiria-2025',
     legacyId: 'event-pleinair-bashkiria-2025',
-    date: '2025',
+    date: '2025-09',
+    dateMeaning: 'event-window',
     work: 'neuromandala',
     title: l('Цифровой пленэр · Шульган-Таш', 'Digital plein-air · Shulgan-Tash'),
     summary: l(
@@ -867,6 +887,16 @@ const definitions: Definition[] = [
     ),
     files: ['event-pleinair-bashkiria-2025.md', 'proof-let-bashkiria.md', 'proof-press-tskhr-bashkiria.md'],
     limitations: [],
+    eventLinks: [
+      {
+        href: 'https://digitalpleinair.ru/test2',
+        title: l('Архив авторов пленэра', 'Plein-air organisers’ archive'),
+      },
+      {
+        href: 'https://www.bashinform.ru/news/culture/2025-09-15/shulgan-tash-ob-edinil-tsifrovyh-hudozhnikov-v-bashkirii-4388187',
+        title: l('Открытие первого пленэра', 'Opening of the first plein-air'),
+      },
+    ],
   },
   {
     id: 'metro-2024',
@@ -994,7 +1024,8 @@ const definitions: Definition[] = [
     id: 'tpp-2025',
     featuredOnHome: true,
     legacyId: 'event-tpp-mindshow-2025',
-    date: '2025',
+    date: '2025-10-24',
+    dateMeaning: 'event-window',
     work: 'mindshow',
     participationStatus: 'held',
     title: l('MindShow · Russian Digital Creative', 'MindShow · Russian Digital Creative'),
@@ -1010,6 +1041,12 @@ const definitions: Definition[] = [
     organizations: ['cci'],
     media: ['event-tpp-mindshow'],
     files: ['event-tpp-mindshow-2025.md'],
+    eventLinks: [
+      {
+        href: 'https://tpp-creative.ru/meropriyatiya/mezhdunarodnyj-mezhotraslevoj-sammit-russian-digital-creative-2025-tehnologii.-tvorchestvo.-rossiya.html',
+        title: l('Программа саммита ТПП РФ', 'Chamber of Commerce summit programme'),
+      },
+    ],
   },
   {
     id: 'techweek-2024',
@@ -1058,9 +1095,8 @@ const definitions: Definition[] = [
   {
     id: 'unique-russia-2026',
     legacyId: 'unique-russia',
-    date: '2026-01-23',
-    dateEnd: '2026-02-08',
-    dateMeaning: 'event-window',
+    date: '2026-01-30',
+    dateMeaning: 'participation',
     method: 'neuromandala',
     type: 'discussion',
     title: l('Уникальная Россия · дискуссия о цифровом искусстве', 'Unique Russia · digital art discussion'),
@@ -1076,9 +1112,15 @@ const definitions: Definition[] = [
     files: ['unique-russia.md', 'Golem_Event_Unique_Russia_2026.md'],
     limitations: [
       l(
-        'Указан период выставки-форума: 23 января — 8 февраля 2026 года.',
-        'The dates cover the exhibition-forum: 23 January–8 February 2026.',
+        'Дискуссия прошла 30 января. Выставка-форум работала с 23 января по 8 февраля 2026 года.',
+        'The panel took place on 30 January. The exhibition-forum ran from 23 January to 8 February 2026.',
       ),
+    ],
+    eventLinks: [
+      {
+        href: 'https://xn--80aawchhkektmap5kybf.xn--p1acf/Programma/',
+        title: l('Программа выставки-форума', 'Exhibition-forum programme'),
+      },
     ],
   },
   {

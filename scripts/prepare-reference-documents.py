@@ -162,7 +162,8 @@ for packet in json.loads(Path('.local-server/cv-input.json').read_text(encoding=
         pdf.linkURL(f'https://odadream.art/{lang}/works/{work["slug"]}/',(margin,y+7,W-margin,top),relative=0)
     y=title('События практики студии' if ru else 'Selected studio engagements',y)
     for case in data['cases']:
-        y=para(case['date']+' · '+case['title'][lang]+' · '+case['place'][lang],y)
+        period=case['date']+(' — '+case['dateEnd'] if case.get('dateEnd') else '')
+        y=para(period+' · '+case['title'][lang]+' · '+case['place'][lang],y)
         top=y;y=para(('Роль студии: ' if ru else 'Studio role: ')+case['role'][lang],y,note)
         suffix=f'cases/{case["slug"]}/' if case['detailPage'] else f'cases/#case-{case["slug"]}'
         pdf.linkURL(f'https://odadream.art/{lang}/{suffix}',(margin,y+7,W-margin,top),relative=0)

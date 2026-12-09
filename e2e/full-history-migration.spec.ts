@@ -58,6 +58,31 @@ test('full chronology separates contributions, education, research and applicati
       lang === 'ru' ? 'Мозг и вкус' : 'Brain and Taste',
     );
     await expect(page.locator('.case-row')).toHaveCount(49);
+    const order = await page
+      .locator('#case-events [data-case-id]')
+      .evaluateAll((rows) => rows.map((row) => row.getAttribute('data-case-id')));
+    for (const [newer, older] of [
+      ['isadora-2026', 'zaryadye-truth-2026'],
+      ['zaryadye-truth-2026', 'festtech-2026'],
+      ['festtech-2026', 'cipr-2026'],
+      ['cipr-2026', 'tsiolkovsky-2026'],
+      ['byob-2026', 'unique-russia-2026'],
+      ['frequencies-2025', 'bashkiria-2025'],
+      ['wildmint-2025', 'tsiolkovsky-2025'],
+      ['gong-fest-2024', 'kod-provincii-2024'],
+    ]) {
+      expect(order).toContain(newer);
+      expect(order).toContain(older);
+      expect(order.indexOf(newer)).toBeLessThan(order.indexOf(older));
+    }
+    await expect(page.locator('#case-zaryadye-truth-2026 .case-row__metadata')).toContainText(
+      lang === 'ru' ? /23 октября 2026.*13 декабря 2026/ : /23 October 2026.*13 December 2026/,
+    );
+    await expect(page.locator('#case-unique-russia-2026 .case-row__metadata')).toContainText(
+      lang === 'ru' ? '30 января 2026' : '30 January 2026',
+    );
+    await expect(page.locator('#case-cipr-2026')).toHaveAttribute('data-participation-status', 'invited');
+
     for (const slug of ['zaryadye-truth-2026', 'festtech-2026', 'mipt-2025', 'psycoach-expo-2026']) {
       await expect(page.locator(`[data-case-id="${slug}"] h3 a`)).toHaveAttribute(
         'href',

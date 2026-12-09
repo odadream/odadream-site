@@ -214,7 +214,7 @@ export const caseDetails: Record<string, CaseDetail> = {
 export const historicalEvents: CaseEvent[] = [
   {
     id: 'portal-2025',
-    dateMeaning: 'participation',
+    dateMeaning: 'event-window',
     participationStatus: 'held',
     context: 'public',
     legacyId: 'event-portal-2025',
@@ -224,8 +224,9 @@ export const historicalEvents: CaseEvent[] = [
       'Участие MindShow в конкурсе медиаарта «Виджеинг» Портала 2030–2050.',
       'MindShow in the VJ media-art competition at Portal 2030–2050.',
     ),
-    date: '2025',
-    datePrecision: 'year',
+    date: '2025-09-05',
+    dateEnd: '2025-09-14',
+    datePrecision: 'day',
     detailPage: false,
     featuredOnHome: false,
     type: 'presentation',
@@ -249,10 +250,20 @@ export const historicalEvents: CaseEvent[] = [
     sourceRefs: refs('event-portal-2025.md', 'proof-award-portal-visioning.md', 'hub-letters.md'),
     source: 'src/content/event-portal-2025.md; proof-award-portal-visioning.md',
     publication: 'published',
+    eventLinks: [
+      {
+        href: 'https://t.me/s/tau_place?before=418',
+        title: l('Даты световой программы конкурса', 'Light programme dates'),
+      },
+      {
+        href: 'https://incrussia.ru/pnews/spetsialisty-po-tsifrovomu-iskusstvu-o-portale-2030-2050-takoe-meropriyatie-sotsialnyj-lift-dlya-molodyh-komand/',
+        title: l('Итоги конкурса по виджеингу', 'VJ competition results'),
+      },
+    ],
   },
   {
     id: 'wildmint-2025',
-    dateMeaning: 'participation',
+    dateMeaning: 'event-window',
     participationStatus: 'held',
     context: 'public',
     legacyId: 'event-myata-2025',
@@ -262,8 +273,9 @@ export const historicalEvents: CaseEvent[] = [
       'Лекция и перформанс Нейромандалы на фестивале «Дикая Мята».',
       'A Neuromandala lecture and performance at the Wild Mint festival.',
     ),
-    date: '2025',
-    datePrecision: 'year',
+    date: '2025-06-13',
+    dateEnd: '2025-06-15',
+    datePrecision: 'day',
     detailPage: false,
     featuredOnHome: false,
     type: 'presentation',
@@ -296,10 +308,13 @@ export const historicalEvents: CaseEvent[] = [
     ],
     source: 'src/content/event-myata-2025.md; proof-let-wildmint.md',
     publication: 'published',
+    eventLinks: [
+      { href: 'https://t.me/s/mintmusicfest/5230', title: l('Программа фестиваля', 'Festival programme') },
+    ],
   },
   {
     id: 'cipr-2026',
-    dateMeaning: 'participation',
+    dateMeaning: 'event-window',
     participationStatus: 'invited',
     context: 'public',
     legacyId: 'event-cipr-mindshow-2026',
@@ -309,8 +324,8 @@ export const historicalEvents: CaseEvent[] = [
       'Приглашённое участие в программе TechFriendly в контексте форума ЦИПР.',
       'An invited contribution to TechFriendly in the context of the CIPR forum.',
     ),
-    date: '2026',
-    datePrecision: 'year',
+    date: '2026-05-22',
+    datePrecision: 'day',
     detailPage: false,
     featuredOnHome: false,
     type: 'presentation',
@@ -341,12 +356,18 @@ export const historicalEvents: CaseEvent[] = [
     ],
     limitations: [
       l(
-        'Приглашение к совместному выступлению с Ashram.',
-        'An invitation for a joint appearance with Ashram.',
+        'В программе 22 мая Далер Арабов указан в сессии Human OS с Натальей Османн. Отдельный показ MindShow не подтверждён.',
+        'The 22 May programme lists Daler Arabov in the Human OS session with Nataly Osmann. A separate MindShow presentation is not confirmed.',
       ),
     ],
     sourceRefs: refs('event-cipr-mindshow-2026.md', 'proof-tst-cipr-techfriendly.md', 'org-ashram.md'),
     source: 'src/content/event-cipr-mindshow-2026.md; proof-tst-cipr-techfriendly.md',
     publication: 'published',
+    eventLinks: [
+      {
+        href: 'https://techfriendly.cipr.ru/schedule/',
+        title: l('Программа «Тех-Френдли Викенда»', 'TechFriendly Weekend programme'),
+      },
+    ],
   },
 ];
