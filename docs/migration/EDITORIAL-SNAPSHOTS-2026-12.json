@@ -9,6 +9,11 @@
       "file": "inner-honesty-editorial-2026-12-06.md",
       "sha256": "31575ea2ea94150ace552f48f791b7bb51265a0cfa9e7f05f6dd5a08c2de0d8c",
       "snapshot": "2026-12-06"
+    },
+    "neurotheatre-editorial-2026-12-10.md": {
+      "file": "neurotheatre-editorial-2026-12-10.md",
+      "sha256": "07425f0b8e75b2af3987071f60fae040107a31fc98452a78f34bce5fae456306",
+      "snapshot": "2026-12-10"
     }
   },
   "externalSourceSnapshots": {
@@ -41,12 +46,25 @@
       "sourceFile": "inner-honesty-editorial-2026-12-06.md",
       "v2Migration": {
         "asOf": "2026-12-06",
-        "targets": [
-          "CaseEvent:zaryadye-truth-2026"
-        ],
+        "targets": ["CaseEvent:zaryadye-truth-2026"],
         "sourceSha256": "31575ea2ea94150ace552f48f791b7bb51265a0cfa9e7f05f6dd5a08c2de0d8c",
         "state": "selected-content-migrated",
         "scope": "Public editorial facts only; participant recordings are not part of the publication."
+      }
+    },
+    "neurotheatre-editorial-2026-12-10.md": {
+      "sha256": "07425f0b8e75b2af3987071f60fae040107a31fc98452a78f34bce5fae456306",
+      "snapshot": "2026-12-10",
+      "kind": "external-editorial",
+      "sourcePath": "src/content/neurotheatre-editorial-2026-12-10.md",
+      "scope": "On-site residency dates and approved artist account.",
+      "sourceFile": "neurotheatre-editorial-2026-12-10.md",
+      "v2Migration": {
+        "asOf": "2026-12-10",
+        "targets": ["CaseEvent:neurotheatre-2026"],
+        "sourceSha256": "07425f0b8e75b2af3987071f60fae040107a31fc98452a78f34bce5fae456306",
+        "state": "selected-content-migrated",
+        "scope": "Public editorial facts only; no photographs or team materials."
       }
     }
   }

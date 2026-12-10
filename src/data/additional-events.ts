@@ -11,6 +11,122 @@ type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' 
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
   {
+    id: 'neurotheatre-2026',
+    date: '2026-11-16',
+    dateEnd: '2026-11-25',
+    dateMeaning: 'event-window',
+    type: 'laboratory',
+    participationRole: l('Участник резиденции', 'Residency participant'),
+    detailPage: true,
+    featuredOnHome: false,
+    title: {
+      ru: 'Нейротеатр: что нельзя повторить',
+      en: 'Neurotheatre: What Cannot Be Repeated',
+    },
+    summary: {
+      ru: 'Далер Арабов об очном этапе резиденции «Нейротеатр: репетиция будущего» и о том, что меняется, когда ЭЭГ становится частью спектакля.',
+      en: 'Daler Arabov reflects on the on-site stage of Neurotheatre: Rehearsal of the Future and what changes when EEG becomes part of a performance.',
+    },
+    place: {
+      ru: 'Москва · Новое Пространство Театра Наций',
+      en: 'Moscow · Theatre of Nations’ New Space',
+    },
+    role: {
+      ru: 'Далер Арабов (ODA.dream) — участник очной резиденции.',
+      en: 'Daler Arabov (ODA.dream) took part in the on-site residency.',
+    },
+    story: [
+      {
+        id: 'what-we-brought',
+        title: {
+          ru: 'С чем мы пришли',
+          en: 'What we brought to the residency',
+        },
+        body: {
+          ru: 'На резиденцию «Нейротеатр: репетиция будущего» мы пришли с вопросом: что режиссёр или драматург сможет сделать с данными мозга, чего не смог бы без них? Мы показали «Нейромандалу», которая превращает параметры ЭЭГ в изображение, и гиперсканирование — одновременную запись ЭЭГ у нескольких участников. В «Проекте Шрёдингер» мы уже пробовали включать такие сигналы в сценическое действие. На резиденции нас интересовало, что изменится, если соединить эту практику с ИИ.\n\nДалер присоединился к двум командам: одна разрабатывала квест в реальном пространстве, другая исследовала роль ИИ как актёра. Отдельно мы представили «Нейропоэзию» — эксперимент, в котором речь и ЭЭГ участника становятся материалом для генеративного изображения.',
+          en: 'We came to Neurotheatre: Rehearsal of the Future with a question: what can directors and playwrights do with brain activity that they could not do otherwise? We introduced Neuromandala, which turns features of EEG recordings into images, and hyperscanning, the simultaneous recording of EEG from several participants. In Project Schrödinger, we had already brought those signals into the action on stage. At the residency, we wanted to see what would change if we combined that practice with AI.\n\nDaler joined two teams. One was developing a quest in a physical space; the other explored AI as a performer. We also presented Neuropoetry, an experiment that uses a participant’s speech and EEG as material for generative imagery.',
+        },
+        links: [
+          {
+            id: 'neurotheatre-method',
+            title: {
+              ru: 'Метод Нейромандалы',
+              en: 'Neuromandala method',
+            },
+            href: 'https://odadream.art/ru/technology/',
+            kind: 'article',
+          },
+          {
+            id: 'neurotheatre-schrodinger',
+            title: {
+              ru: 'Кейс «Проект Шрёдингер»',
+              en: 'Project Schrödinger case',
+            },
+            href: 'https://odadream.art/ru/cases/tsiolkovsky-laboratory-2025/',
+            kind: 'article',
+          },
+        ],
+      },
+      {
+        id: 'what-we-learned',
+        title: {
+          ru: 'Что мы поняли',
+          en: 'What we learned',
+        },
+        body: {
+          ru: 'Когда данные мозга становятся частью сценического действия, в спектакле появляется то, что нельзя заранее отрепетировать. Состояние человека меняется от показа к показу. Даже если сценарий остаётся прежним, действие может сложиться иначе.\n\nЭто ставит вопрос и о форме, и об экономике постановки: что должно повторяться, чтобы спектакль можно было играть серией, а где стоит оставить место непредвиденному?',
+          en: 'When brain activity becomes part of the action, something enters the performance that cannot be rehearsed in advance. A person’s state changes from one performance to the next. The script can stay the same and the action can still unfold differently.\n\nFor us, that raises a question about both form and production economics: what needs to remain repeatable for a show to run, and where should we leave room for the unexpected?',
+        },
+      },
+      {
+        id: 'what-to-test-next',
+        title: {
+          ru: 'Что хотим проверить дальше',
+          en: 'What we want to test next',
+        },
+        body: {
+          ru: 'Наша гипотеза: пластический танец может легче принять такую неопределённость, потому что в нём уже есть место импровизации. В «Интерференции реальностей» с Инновационным театром балета мы уже пробовали создавать спектакль вместе со зрителями. Дальше интересно сравнить этот опыт с театром импровизации и форум-театром, где зрители могут вмешиваться в сцену и пробовать другие варианты её развития. До этих форм мы пока не дошли.',
+          en: 'We suspect that movement-based theatre may have more room for this uncertainty because improvisation is already part of its practice. In Interference of Realities, our collaboration with the Innovation Ballet Theatre, we tried building a performance together with the audience. We would like to compare that experience with improv and Forum Theatre, where audience members can enter a scene and try different ways of changing its course. We have yet to work in those formats.',
+        },
+        links: [
+          {
+            id: 'neurotheatre-interference',
+            title: {
+              ru: 'Интерференция реальностей',
+              en: 'Interference of Realities',
+            },
+            href: 'https://odadream.art/ru/works/interference-of-realities/',
+            kind: 'article',
+          },
+        ],
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://www.neuraltheatre.com/',
+        title: {
+          ru: 'Официальная программа «Нейротеатра»',
+          en: 'Neurotheatre: official programme (Russian)',
+        },
+      },
+      {
+        href: 'https://icc40.ru/collectives/innovatsionnyy-teatr-baleta',
+        title: {
+          ru: 'Инновационный театр балета · ИКЦ Калуги',
+          en: 'Innovation Ballet Theatre · Kaluga Innovation Cultural Centre (Russian)',
+        },
+      },
+      {
+        href: 'https://www.theatredelopprime.com/en/le-th%C3%A9%C3%A2tre-forum',
+        title: {
+          ru: 'Форум-театр Аугусто Боаля (на английском)',
+          en: 'Augusto Boal’s Forum Theatre',
+        },
+      },
+    ],
+    files: ['neurotheatre-editorial-2026-12-10.md'],
+  },
+  {
     id: 'zaryadye-truth-2026',
     date: '2026-10-23',
     dateEnd: '2026-12-13',
