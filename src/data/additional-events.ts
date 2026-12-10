@@ -15,8 +15,8 @@ const definitions: Definition[] = [
     date: '2026-11-16',
     dateEnd: '2026-11-25',
     dateMeaning: 'event-window',
-    context: 'laboratory',
     type: 'laboratory',
+    participationRole: l('Участник резиденции', 'Residency participant'),
     detailPage: true,
     featuredOnHome: false,
     title: {
