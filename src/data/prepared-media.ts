@@ -1743,15 +1743,15 @@ export const preparedMedia: Record<string, PreparedAsset> = {
     ],
   },
   '/video/hero/frequencies-poster.webp': {
-    sourceSha256: 'adf4ac2c12a580c47a78a0693c2de3db6385140494e6c8eb3e94d118f5f9768d',
-    sourceBytes: 56382,
+    sourceSha256: '3be61c322d60c4e9bc350df30b129eb7205d3b633b46a5b63c347fa1bdf3fdaa',
+    sourceBytes: 99738,
     images: [
       {
-        src: '/images/prepared/49ed7603b0369f47d8dc91bf/image.webp',
+        src: '/images/prepared/b007c1aa8842483d818568b5/image.webp',
         width: 1280,
         height: 720,
-        bytes: 54320,
-        sha256: '3e366331b4df7feac810a6a53b605340f18c511e44440aa1a57ce216ba9def23',
+        bytes: 78090,
+        sha256: '27ee022f1eaffbe264847485432c7ce290ecb8b21ca8514c1937fbede62db21e',
       },
     ],
   },
