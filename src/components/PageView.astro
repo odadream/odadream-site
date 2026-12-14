@@ -771,7 +771,11 @@ const timeline = selectHomepageEvents(cases);
           lang={lang}
           label={ru ? 'Контекст' : 'Context'}
           title={
-            workHistory.length
+            work.id === 'mom-baby'
+              ? ru
+                ? 'Как появилась работа'
+                : 'How the work began'
+              : workHistory.length
               ? ru
                 ? 'История показов'
                 : 'Presentation history'
@@ -908,7 +912,10 @@ const timeline = selectHomepageEvents(cases);
                 ]
               : []),
             {
-              label: ru ? 'События и показы' : 'Events and presentations',
+              label:
+                work.id === 'mom-baby'
+                  ? ru ? 'Связанные события' : 'Related events'
+                  : ru ? 'События и показы' : 'Events and presentations',
               value: workHistory.length,
               href: '#work-context',
             },
