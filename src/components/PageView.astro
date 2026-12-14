@@ -776,12 +776,12 @@ const timeline = selectHomepageEvents(cases);
                 ? 'Как появилась работа'
                 : 'How the work began'
               : workHistory.length
-              ? ru
-                ? 'История показов'
-                : 'Presentation history'
-              : ru
-                ? 'О работе'
-                : 'About the work'
+                ? ru
+                  ? 'История показов'
+                  : 'Presentation history'
+                : ru
+                  ? 'О работе'
+                  : 'About the work'
           }
         >
           {work.projectSite && <p>{work.projectSite.studioRole[lang]}</p>}
@@ -914,8 +914,12 @@ const timeline = selectHomepageEvents(cases);
             {
               label:
                 work.id === 'mom-baby'
-                  ? ru ? 'Связанные события' : 'Related events'
-                  : ru ? 'События и показы' : 'Events and presentations',
+                  ? ru
+                    ? 'Связанные события'
+                    : 'Related events'
+                  : ru
+                    ? 'События и показы'
+                    : 'Events and presentations',
               value: workHistory.length,
               href: '#work-context',
             },
