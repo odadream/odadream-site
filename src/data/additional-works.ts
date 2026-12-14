@@ -235,9 +235,9 @@ const definitions: Definition[] = [
       'At first, the mother wears both parts together. Later, she can take out the inner piece and give it to her child to wear on its own.',
     ),
     media: [
+      'archive-mom-baby-photo-with-statuette',
       'archive-mom-baby-photo-on-leaves',
       'archive-mom-baby-photo-parts-two-pendants',
-      'archive-mom-baby-photo-with-statuette',
       'archive-mom-baby',
     ],
     relatedWorks: ['rings'],
