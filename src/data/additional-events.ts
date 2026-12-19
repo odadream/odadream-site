@@ -11,6 +11,51 @@ type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' 
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
   {
+    id: 'komarovo-2026',
+    date: '2026-09-29',
+    dateEnd: '2026-10-06',
+    dateMeaning: 'event-window',
+    type: 'laboratory',
+    participationRole: l('Участница резиденции', 'Residency participant'),
+    detailPage: true,
+    featuredOnHome: false,
+    title: l('Комарово: на каком языке говорить о театре', 'Komarovo: Finding a Language for Theatre'),
+    summary: l(
+      'Ольга Арабова об очном этапе резиденции «Театр. Искусство. Наука» и о том, как разговоры в Комарово привели к замыслу спектакля об экономике театра.',
+      'Olga Arabova reflects on the on-site stage of Theatre. Art. Science. and how conversations in Komarovo led to an idea for a performance about the economics of theatre.',
+    ),
+    place: l('Комарово, Санкт-Петербург', 'Komarovo, Saint Petersburg'),
+    role: l(
+      'Ольга Арабова представляла ODA.dream на очном этапе резиденции.',
+      'Olga Arabova represented ODA.dream at the on-site residency.',
+    ),
+    story: [
+      {
+        id: 'finding-a-common-language',
+        title: l('Переводить с русского на русский', 'Finding a Common Language'),
+        body: l(
+          'Ольга приехала в Комарово с вопросами: где начинается театр и что делает искусство научным? Те же вопросы возникали в разговорах экспертов. Когда художник и учёный говорят каждый на языке своей дисциплины, за знакомыми словами могут стоять разные способы видеть и проверять происходящее. Ольга называет это «переводить с русского на русский»: не просто объяснять термины, а учиться слышать, как думает другой человек. Эти разговоры помогли ей по-новому увидеть театральную работу дуэта.',
+          'Olga went to Komarovo with two questions: where does theatre begin, and what makes art scientific? The same questions kept coming up among the experts. When artists and scientists speak from their own disciplines, familiar words can conceal very different ways of seeing and testing what is happening. For Olga, finding a common language meant more than explaining terms: it meant learning to hear how someone else thinks. Those conversations gave her a new perspective on the duo’s theatre work.',
+        ),
+      },
+      {
+        id: 'theatre-and-its-economy',
+        title: l('Что позволяет театру оставаться свободным?', 'What Keeps Theatre Free?'),
+        body: l(
+          'С каким зрителем театр хочет говорить? Может ли он позволить себе не подстраиваться под спрос? И в какой момент забота о доходах начинает определять, что вообще можно поставить? Ольга привезла эти вопросы из Комарово. После её возвращения они с Далером начали развивать замысел спектакля о финансовой устойчивости театра. Его рабочее название: «Вишнёвый кейс».',
+          'Who does a theatre want to speak to? Can it afford not to follow demand? And when does the need to earn money start deciding what can be staged at all? Olga brought these questions back from Komarovo. After her return, she and Daler began developing a performance concept about the financial sustainability of theatre, provisionally titled The Cherry Case.',
+        ),
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://leader-id.ru/events/611928',
+        title: l('Программа резиденции на Leader-ID', 'Residency programme on Leader-ID (Russian)'),
+      },
+    ],
+    files: ['komarovo-editorial-2026-12-20.md'],
+  },
+  {
     id: 'neurotheatre-2026',
     date: '2026-11-16',
     dateEnd: '2026-11-25',

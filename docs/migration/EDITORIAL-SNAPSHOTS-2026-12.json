@@ -14,6 +14,11 @@
       "file": "neurotheatre-editorial-2026-12-10.md",
       "sha256": "07425f0b8e75b2af3987071f60fae040107a31fc98452a78f34bce5fae456306",
       "snapshot": "2026-12-10"
+    },
+    "komarovo-editorial-2026-12-20.md": {
+      "file": "komarovo-editorial-2026-12-20.md",
+      "sha256": "0736e8f7ad09e048155db2bc62c97ed915d887bc67d59a75b25edaf5bb0f66e5",
+      "snapshot": "2026-12-20"
     }
   },
   "externalSourceSnapshots": {
@@ -65,6 +70,21 @@
         "sourceSha256": "07425f0b8e75b2af3987071f60fae040107a31fc98452a78f34bce5fae456306",
         "state": "selected-content-migrated",
         "scope": "Public editorial facts only; no photographs or team materials."
+      }
+    },
+    "komarovo-editorial-2026-12-20.md": {
+      "sha256": "0736e8f7ad09e048155db2bc62c97ed915d887bc67d59a75b25edaf5bb0f66e5",
+      "snapshot": "2026-12-20",
+      "kind": "external-editorial",
+      "sourcePath": "src/content/komarovo-editorial-2026-12-20.md",
+      "scope": "On-site residency dates and artist account.",
+      "sourceFile": "komarovo-editorial-2026-12-20.md",
+      "v2Migration": {
+        "asOf": "2026-12-20",
+        "targets": ["CaseEvent:komarovo-2026"],
+        "sourceSha256": "0736e8f7ad09e048155db2bc62c97ed915d887bc67d59a75b25edaf5bb0f66e5",
+        "state": "selected-content-migrated",
+        "scope": "Public editorial facts only; no photographs or raw interview."
       }
     }
   }
