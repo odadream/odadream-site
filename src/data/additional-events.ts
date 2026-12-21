@@ -11,6 +11,48 @@ type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' 
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
   {
+    id: 'shukhov-lab-x-2026',
+    date: '2026-12-18',
+    type: 'performance',
+    detailPage: true,
+    work: 'mindshow',
+    organizations: ['hse'],
+    participationRole: l('Авторы и исполнители', 'Artists and performers'),
+    title: l('Нейромандала: MindShow на SHUKHOV LAB X', 'Neuromandala: MindShow at SHUKHOV LAB X'),
+    summary: l(
+      'На десятилетии Шухов Лаб ODA.dream показали «Нейромандалу»: изображение менялось в реальном времени по сигналу ЭЭГ участника.',
+      'At Shukhov Lab’s tenth anniversary, ODA.dream presented Neuromandala, an image that changed in real time in response to a participant’s EEG signal.',
+    ),
+    place: l(
+      'Москва, Шухов Лаб НИУ ВШЭ, Мясницкая, 20',
+      'Moscow, Shukhov Lab, HSE University, 20 Myasnitskaya Street',
+    ),
+    role: l(
+      'Ольга и Далер Арабовы представили «Нейромандалу» в формате MindShow.',
+      'Olga and Daler Arabov presented Neuromandala in their MindShow format.',
+    ),
+    story: [
+      {
+        id: 'bring-your-own-beamer',
+        title: l('Изображение, на которое можно влиять', 'An Image You Can Influence'),
+        body: l(
+          'На Bring Your Own Beamer художники собирают выставку из собственных проекций. В работе ODA.dream изображение возникает во взаимодействии с участником: изменения в сигнале ЭЭГ меняют визуальную композицию. Это не попытка прочитать мысли, а возможность увидеть отклик на собственный сигнал и наблюдать, как меняется образ.',
+          'At Bring Your Own Beamer, artists create an exhibition from their own projections. In ODA.dream’s work, the image emerges through an encounter with the participant: changes in the EEG signal alter the visual composition. Rather than trying to read thoughts, the piece lets participants see a response to their own signal and watch the image change.',
+        ),
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://extra.hse.ru/announcements/1222770959.html',
+        title: l(
+          'Анонс SHUKHOV LAB X на сайте НИУ ВШЭ',
+          'HSE University’s SHUKHOV LAB X announcement (Russian)',
+        ),
+      },
+    ],
+    files: ['shukhov-lab-x-2026-editorial.md'],
+  },
+  {
     id: 'komarovo-2026',
     date: '2026-09-29',
     dateEnd: '2026-10-06',

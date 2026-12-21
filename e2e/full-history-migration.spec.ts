@@ -57,11 +57,12 @@ test('full chronology separates contributions, education, research and applicati
     await expect(page.locator('#case-tavrida-gastro-2025')).toContainText(
       lang === 'ru' ? 'Мозг и вкус' : 'Brain and Taste',
     );
-    await expect(page.locator('.case-row')).toHaveCount(51);
+    await expect(page.locator('.case-row')).toHaveCount(52);
     const order = await page
       .locator('#case-events [data-case-id]')
       .evaluateAll((rows) => rows.map((row) => row.getAttribute('data-case-id')));
     for (const [newer, older] of [
+      ['shukhov-lab-x-2026', 'psycoach-expo-2026'],
       ['psycoach-expo-2026', 'neurotheatre-2026'],
       ['neurotheatre-2026', 'isadora-2026'],
       ['isadora-2026', 'zaryadye-truth-2026'],
