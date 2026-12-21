@@ -60,6 +60,19 @@ export const archiveSourceLinks: OwnedSourceLink[] = [
   },
   {
     ownerKind: 'work',
+    ownerId: 'neurobattle',
+    link: {
+      id: 'nrbt-neuro-sync-origins',
+      title: {
+        ru: 'Neuro Sync: архив проекта Future Foundation',
+        en: 'Neuro Sync: Future Foundation project archive',
+      },
+      href: 'https://livegathering.org/neuro_sync',
+      kind: 'article',
+    },
+  },
+  {
+    ownerKind: 'work',
     ownerId: 'mindshow',
     link: {
       id: 'mdsh-demo-v5',

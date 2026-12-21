@@ -747,8 +747,8 @@ const records: Record[] = [
     height: 1920,
     representation: 'photograph',
     caption: {
-      ru: 'Мама и малыш · подвеска на листьях',
-      en: 'Mom and Baby · pendant on leaves',
+      ru: 'Мама и малыш · кулон в сборе',
+      en: 'Mom and Baby · pendant with both pieces joined',
     },
     archiveSource: {
       path: '/images/content/materia/mom-baby/photo-on-leaves.webp',
@@ -763,8 +763,8 @@ const records: Record[] = [
     height: 1920,
     representation: 'photograph',
     caption: {
-      ru: 'Мама и малыш · две части подвески',
-      en: 'Mom and Baby · two pendant components',
+      ru: 'Мама и малыш · части кулона по отдельности',
+      en: 'Mom and Baby · pendant with the two pieces separated',
     },
     archiveSource: {
       path: '/images/content/materia/mom-baby/photo-parts-two-pendants.webp',

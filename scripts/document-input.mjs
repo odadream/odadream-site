@@ -50,10 +50,9 @@ export function cvInput(source, document) {
       const row = source.cases.find((item) => item.id === id);
       if (!row) throw Error(`CV requires case ${id}`);
       return Object.fromEntries(
-        ['id', 'slug', 'title', 'date', 'datePrecision', 'place', 'role', 'detailPage'].map((key) => [
-          key,
-          row[key],
-        ]),
+        ['id', 'slug', 'title', 'date', 'dateEnd', 'datePrecision', 'place', 'role', 'detailPage'].map(
+          (key) => [key, row[key]],
+        ),
       );
     }),
   };

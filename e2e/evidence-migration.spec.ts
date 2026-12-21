@@ -18,7 +18,15 @@ test('case narratives and source claims use event roles and readable provenance 
       await expect(page.locator('#case-evidence')).not.toContainText('src/content/');
     }
     await page.goto(`/${lang}/cases/`);
-    await expect(page.locator('main .case-row')).toHaveCount(49);
+    await expect(page.locator('main .case-row')).toHaveCount(51);
+    await expect(page.locator('#case-komarovo-2026 h3 a')).toHaveAttribute(
+      'href',
+      `/${lang}/cases/komarovo-2026/`,
+    );
+    await expect(page.locator('#case-neurotheatre-2026 h3 a')).toHaveAttribute(
+      'href',
+      `/${lang}/cases/neurotheatre-2026/`,
+    );
     await expect(page.locator('#case-portal-2025 .case-row__metadata')).toContainText('2025');
     await expect(page.locator('#case-portal-2025 .case-row__metadata')).not.toContainText('01-01');
     await expect(page.locator('#case-wildmint-2025 h3 a')).toHaveAttribute(
@@ -39,5 +47,17 @@ test('case narratives and source claims use event roles and readable provenance 
     await expect(page.locator('#recognition-portal-2030-2025')).toContainText(
       lang === 'ru' ? 'Первое место' : 'First prize',
     );
+  }
+});
+
+test('Komarovo describes a residency and a later theatre concept in both languages', async ({ page }) => {
+  for (const lang of ['ru', 'en']) {
+    await page.goto(`/${lang}/cases/komarovo-2026/`);
+    const main = page.locator('main');
+    await expect(main).toContainText(lang === 'ru' ? 'Ольга Арабова' : 'Olga Arabova');
+    await expect(main.locator('#case-story')).toContainText(
+      lang === 'ru' ? '«Вишнёвый кейс»' : 'The Cherry Case',
+    );
+    await expect(main.locator('a[href="https://leader-id.ru/events/611928"]')).toBeVisible();
   }
 });

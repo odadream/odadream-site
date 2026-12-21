@@ -11,8 +11,171 @@ type Definition = Pick<CaseEvent, 'id' | 'title' | 'summary' | 'date' | 'place' 
   Partial<CaseEvent> & { files: string[] };
 const definitions: Definition[] = [
   {
+    id: 'komarovo-2026',
+    date: '2026-09-29',
+    dateEnd: '2026-10-06',
+    dateMeaning: 'event-window',
+    type: 'laboratory',
+    participationRole: l('Участница резиденции', 'Residency participant'),
+    detailPage: true,
+    featuredOnHome: false,
+    title: l('Комарово: на каком языке говорить о театре', 'Komarovo: Finding a Language for Theatre'),
+    summary: l(
+      'Ольга Арабова об очном этапе резиденции «Театр. Искусство. Наука» и о том, как разговоры в Комарово привели к замыслу спектакля об экономике театра.',
+      'Olga Arabova reflects on the on-site stage of Theatre. Art. Science. and how conversations in Komarovo led to an idea for a performance about the economics of theatre.',
+    ),
+    place: l('Комарово, Санкт-Петербург', 'Komarovo, Saint Petersburg'),
+    role: l(
+      'Ольга Арабова представляла ODA.dream на очном этапе резиденции.',
+      'Olga Arabova represented ODA.dream at the on-site residency.',
+    ),
+    story: [
+      {
+        id: 'finding-a-common-language',
+        title: l('Переводить с русского на русский', 'Finding a Common Language'),
+        body: l(
+          'Ольга приехала в Комарово с вопросами: где начинается театр и что делает искусство научным? Те же вопросы возникали в разговорах экспертов. Когда художник и учёный говорят каждый на языке своей дисциплины, за знакомыми словами могут стоять разные способы видеть и проверять происходящее. Ольга называет это «переводить с русского на русский»: не просто объяснять термины, а учиться слышать, как думает другой человек. Эти разговоры помогли ей по-новому увидеть театральную работу дуэта.',
+          'Olga went to Komarovo with two questions: where does theatre begin, and what makes art scientific? The same questions kept coming up among the experts. When artists and scientists speak from their own disciplines, familiar words can conceal very different ways of seeing and testing what is happening. For Olga, finding a common language meant more than explaining terms: it meant learning to hear how someone else thinks. Those conversations gave her a new perspective on the duo’s theatre work.',
+        ),
+      },
+      {
+        id: 'theatre-and-its-economy',
+        title: l('Что позволяет театру оставаться свободным?', 'What Keeps Theatre Free?'),
+        body: l(
+          'С каким зрителем театр хочет говорить? Может ли он позволить себе не подстраиваться под спрос? И в какой момент забота о доходах начинает определять, что вообще можно поставить? Ольга привезла эти вопросы из Комарово. После её возвращения они с Далером начали развивать замысел спектакля о финансовой устойчивости театра. Его рабочее название: «Вишнёвый кейс».',
+          'Who does a theatre want to speak to? Can it afford not to follow demand? And when does the need to earn money start deciding what can be staged at all? Olga brought these questions back from Komarovo. After her return, she and Daler began developing a performance concept about the financial sustainability of theatre, provisionally titled The Cherry Case.',
+        ),
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://leader-id.ru/events/611928',
+        title: l('Программа резиденции на Leader-ID', 'Residency programme on Leader-ID (Russian)'),
+      },
+    ],
+    files: ['komarovo-editorial-2026-12-20.md'],
+  },
+  {
+    id: 'neurotheatre-2026',
+    date: '2026-11-16',
+    dateEnd: '2026-11-25',
+    dateMeaning: 'event-window',
+    type: 'laboratory',
+    participationRole: l('Участник резиденции', 'Residency participant'),
+    detailPage: true,
+    featuredOnHome: false,
+    title: {
+      ru: 'Нейротеатр: что нельзя повторить',
+      en: 'Neurotheatre: What Cannot Be Repeated',
+    },
+    summary: {
+      ru: 'Далер Арабов об очном этапе резиденции «Нейротеатр: репетиция будущего» и о том, что меняется, когда ЭЭГ становится частью спектакля.',
+      en: 'Daler Arabov reflects on the on-site stage of Neurotheatre: Rehearsal of the Future and what changes when EEG becomes part of a performance.',
+    },
+    place: {
+      ru: 'Москва · Новое Пространство Театра Наций',
+      en: 'Moscow · Theatre of Nations’ New Space',
+    },
+    role: {
+      ru: 'Далер Арабов (ODA.dream) — участник очной резиденции.',
+      en: 'Daler Arabov (ODA.dream) took part in the on-site residency.',
+    },
+    story: [
+      {
+        id: 'what-we-brought',
+        title: {
+          ru: 'С чем мы пришли',
+          en: 'What we brought to the residency',
+        },
+        body: {
+          ru: 'На резиденцию «Нейротеатр: репетиция будущего» мы пришли с вопросом: что режиссёр или драматург сможет сделать с данными мозга, чего не смог бы без них? Мы показали «Нейромандалу», которая превращает параметры ЭЭГ в изображение, и гиперсканирование — одновременную запись ЭЭГ у нескольких участников. В «Проекте Шрёдингер» мы уже пробовали включать такие сигналы в сценическое действие. На резиденции нас интересовало, что изменится, если соединить эту практику с ИИ.\n\nДалер присоединился к двум командам: одна разрабатывала квест в реальном пространстве, другая исследовала роль ИИ как актёра. Отдельно мы представили «Нейропоэзию» — эксперимент, в котором речь и ЭЭГ участника становятся материалом для генеративного изображения.',
+          en: 'We came to Neurotheatre: Rehearsal of the Future with a question: what can directors and playwrights do with brain activity that they could not do otherwise? We introduced Neuromandala, which turns features of EEG recordings into images, and hyperscanning, the simultaneous recording of EEG from several participants. In Project Schrödinger, we had already brought those signals into the action on stage. At the residency, we wanted to see what would change if we combined that practice with AI.\n\nDaler joined two teams. One was developing a quest in a physical space; the other explored AI as a performer. We also presented Neuropoetry, an experiment that uses a participant’s speech and EEG as material for generative imagery.',
+        },
+        links: [
+          {
+            id: 'neurotheatre-method',
+            title: {
+              ru: 'Метод Нейромандалы',
+              en: 'Neuromandala method',
+            },
+            href: 'https://odadream.art/ru/technology/',
+            kind: 'article',
+          },
+          {
+            id: 'neurotheatre-schrodinger',
+            title: {
+              ru: 'Кейс «Проект Шрёдингер»',
+              en: 'Project Schrödinger case',
+            },
+            href: 'https://odadream.art/ru/cases/tsiolkovsky-laboratory-2025/',
+            kind: 'article',
+          },
+        ],
+      },
+      {
+        id: 'what-we-learned',
+        title: {
+          ru: 'Что мы поняли',
+          en: 'What we learned',
+        },
+        body: {
+          ru: 'Когда данные мозга становятся частью сценического действия, в спектакле появляется то, что нельзя заранее отрепетировать. Состояние человека меняется от показа к показу. Даже если сценарий остаётся прежним, действие может сложиться иначе.\n\nЭто ставит вопрос и о форме, и об экономике постановки: что должно повторяться, чтобы спектакль можно было играть серией, а где стоит оставить место непредвиденному?',
+          en: 'When brain activity becomes part of the action, something enters the performance that cannot be rehearsed in advance. A person’s state changes from one performance to the next. The script can stay the same and the action can still unfold differently.\n\nFor us, that raises a question about both form and production economics: what needs to remain repeatable for a show to run, and where should we leave room for the unexpected?',
+        },
+      },
+      {
+        id: 'what-to-test-next',
+        title: {
+          ru: 'Что хотим проверить дальше',
+          en: 'What we want to test next',
+        },
+        body: {
+          ru: 'Наша гипотеза: пластический танец может легче принять такую неопределённость, потому что в нём уже есть место импровизации. В «Интерференции реальностей» с Инновационным театром балета мы уже пробовали создавать спектакль вместе со зрителями. Дальше интересно сравнить этот опыт с театром импровизации и форум-театром, где зрители могут вмешиваться в сцену и пробовать другие варианты её развития. До этих форм мы пока не дошли.',
+          en: 'We suspect that movement-based theatre may have more room for this uncertainty because improvisation is already part of its practice. In Interference of Realities, our collaboration with the Innovation Ballet Theatre, we tried building a performance together with the audience. We would like to compare that experience with improv and Forum Theatre, where audience members can enter a scene and try different ways of changing its course. We have yet to work in those formats.',
+        },
+        links: [
+          {
+            id: 'neurotheatre-interference',
+            title: {
+              ru: 'Интерференция реальностей',
+              en: 'Interference of Realities',
+            },
+            href: 'https://odadream.art/ru/works/interference-of-realities/',
+            kind: 'article',
+          },
+        ],
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://www.neuraltheatre.com/',
+        title: {
+          ru: 'Официальная программа «Нейротеатра»',
+          en: 'Neurotheatre: official programme (Russian)',
+        },
+      },
+      {
+        href: 'https://icc40.ru/collectives/innovatsionnyy-teatr-baleta',
+        title: {
+          ru: 'Инновационный театр балета · ИКЦ Калуги',
+          en: 'Innovation Ballet Theatre · Kaluga Innovation Cultural Centre (Russian)',
+        },
+      },
+      {
+        href: 'https://www.theatredelopprime.com/en/le-th%C3%A9%C3%A2tre-forum',
+        title: {
+          ru: 'Форум-театр Аугусто Боаля (на английском)',
+          en: 'Augusto Boal’s Forum Theatre',
+        },
+      },
+    ],
+    files: ['neurotheatre-editorial-2026-12-10.md'],
+  },
+  {
     id: 'zaryadye-truth-2026',
-    date: '2026',
+    date: '2026-10-23',
+    dateEnd: '2026-12-13',
+    dateMeaning: 'event-window',
     detailPage: true,
     work: 'neuromandala',
     title: l('Нейромандала. Внутренняя честность · «Правда»', 'Neuromandala: Inner Honesty · Truth'),
@@ -52,6 +215,14 @@ const definitions: Definition[] = [
       },
     ],
     eventLinks: [
+      {
+        href: 'https://t.me/zaryadye_official/15930',
+        title: l('Открытие выставки в Зарядье', 'Exhibition opening at Zaryadye'),
+      },
+      {
+        href: 'https://artuzel.com/content/sobytiya-oktyabrya-v-moskve-i-sankt-peterburge-2',
+        title: l('Даты выставки', 'Exhibition dates'),
+      },
       {
         href: 'https://msk.kassir.ru/vystavki/vyistavka-traditsionnyie-tsennosti-pravda',
         title: l('Афиша выставки', 'Exhibition listing'),
@@ -354,7 +525,8 @@ const definitions: Definition[] = [
   },
   {
     id: 'national-business-awards-2025',
-    date: '2025',
+    date: '2025-10-24',
+    dateMeaning: 'event-window',
     title: {
       ru: 'Технологии и инновации · Национальная бизнес-премия',
       en: 'Technology and Innovation · National Business Awards',
@@ -370,6 +542,12 @@ const definitions: Definition[] = [
     },
     files: ['OwnerRecognition/ODA - 2025 ТПП.pdf'],
     detailPage: true,
+    eventLinks: [
+      {
+        href: 'https://tpp-creative.ru/meropriyatiya/mezhdunarodnyj-mezhotraslevoj-sammit-russian-digital-creative-2025-tehnologii.-tvorchestvo.-rossiya.html',
+        title: l('Программа саммита и церемонии', 'Summit and ceremony programme'),
+      },
+    ],
   },
   {
     id: 'oktava-2021',
@@ -720,7 +898,9 @@ const definitions: Definition[] = [
   {
     id: 'kod-provincii-2024',
     legacyId: 'event-kod-provincii',
-    date: '2024',
+    date: '2024-06-07',
+    dateEnd: '2024-06-09',
+    dateMeaning: 'event-window',
     work: 'theatre-my-name',
     relatedWorks: ['neurosync'],
     relatedProgrammes: ['feedback-empathy-brain', 'dance-feedback'],
@@ -737,6 +917,18 @@ const definitions: Definition[] = [
       'Лекция и два перформанса. Организаторы — Ксения Голыжбина и Елена Панасенко.',
       'A lecture and two performances. Ksenia Golyzhibina and Elena Panasenko organised the conference.',
     ),
+    contextParagraphs: [
+      l(
+        'Конференция «КОД: провинции. Цифровые и медиатехнологии в современной хореографии» прошла 7–9 июня 2024 года в ИКЦ Калуги. В сборнике конференции опубликована статья Далера Арабова «Концептуальная модель мультисенсорного театра-лаборатории» (с. 14–24). В ней он предлагает использовать биосигналы исполнителей и зрителей как материал для сценического действия.',
+        'The CODE: Province conference on digital and media technologies in contemporary choreography took place at Kaluga’s Innovation Cultural Centre on 7–9 June 2024. The proceedings include Daler Arabov’s article “Multisensory Theater-Laboratory Conceptual Model” (pp. 14–24). It proposes using performers’ and spectators’ biosignals as material for stage action.',
+      ),
+    ],
+    eventLinks: [
+      {
+        href: 'https://icc40.ru/storage/upload/Documents/27/files/provintsii-sbornik-statey2024.pdf#page=15',
+        title: l('Статья в сборнике ИКЦ, с. 14–24', 'Article in the ICC proceedings, pp. 14–24'),
+      },
+    ],
     files: ['event-kod-provincii.md', 'event-tsiolkovsky.md'],
     sourceRefs: [
       sourceSnapshots['event-kod-provincii.md'],
@@ -841,7 +1033,8 @@ const definitions: Definition[] = [
   {
     id: 'bashkiria-2025',
     legacyId: 'event-pleinair-bashkiria-2025',
-    date: '2025',
+    date: '2025-09',
+    dateMeaning: 'event-window',
     work: 'neuromandala',
     title: l('Цифровой пленэр · Шульган-Таш', 'Digital plein-air · Shulgan-Tash'),
     summary: l(
@@ -855,6 +1048,16 @@ const definitions: Definition[] = [
     ),
     files: ['event-pleinair-bashkiria-2025.md', 'proof-let-bashkiria.md', 'proof-press-tskhr-bashkiria.md'],
     limitations: [],
+    eventLinks: [
+      {
+        href: 'https://digitalpleinair.ru/test2',
+        title: l('Архив авторов пленэра', 'Plein-air organisers’ archive'),
+      },
+      {
+        href: 'https://www.bashinform.ru/news/culture/2025-09-15/shulgan-tash-ob-edinil-tsifrovyh-hudozhnikov-v-bashkirii-4388187',
+        title: l('Открытие первого пленэра', 'Opening of the first plein-air'),
+      },
+    ],
   },
   {
     id: 'metro-2024',
@@ -974,6 +1177,25 @@ const definitions: Definition[] = [
       { name: l('Ольга Арабова', 'Olga Arabov'), role: l('Автор и ведущая', 'Author and facilitator') },
       { name: l('Далер Арабов', 'Daler Arabov'), role: l('Автор и ведущий', 'Author and facilitator') },
     ],
+    story: [
+      {
+        id: 'gastrophysics',
+        title: l(
+          'Зачем говорить о восприятии в школе поваров',
+          'Why talk about perception at a culinary school?',
+        ),
+        body: l(
+          '«Гастро.Юг» собрала поваров, кондитеров и специалистов пищевой отрасли. На занятиях по гастрофизике участники экспериментировали со вкусом и текстурой. Лекция и мастер-классы ODA.dream предложили другой ракурс: внимание было не только на блюде, но и на том, как человек его воспринимает.',
+          'Gastro.Yug brought together chefs, pastry chefs and food-industry specialists. Its gastrophysics sessions explored taste and texture. The ODA.dream lecture and workshops approached the subject from another angle: the focus was not just on the dish, but on how people experienced it.',
+        ),
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://tavrida.art/races/letshkolakurchatova/artshkolagastroyug',
+        title: l('Программа и эксперты арт-школы «Гастро.Юг»', 'Gastro.Yug art school programme and experts'),
+      },
+    ],
     media: ['archive-talk-workshop-lectures-tavrida'],
     files: ['Obsidian_Tavrida_Gastro_2025.md'],
     source: 'Obsidian_Tavrida_Gastro_2025.md; owner confirmation 2026-10-13',
@@ -982,7 +1204,8 @@ const definitions: Definition[] = [
     id: 'tpp-2025',
     featuredOnHome: true,
     legacyId: 'event-tpp-mindshow-2025',
-    date: '2025',
+    date: '2025-10-24',
+    dateMeaning: 'event-window',
     work: 'mindshow',
     participationStatus: 'held',
     title: l('MindShow · Russian Digital Creative', 'MindShow · Russian Digital Creative'),
@@ -998,6 +1221,12 @@ const definitions: Definition[] = [
     organizations: ['cci'],
     media: ['event-tpp-mindshow'],
     files: ['event-tpp-mindshow-2025.md'],
+    eventLinks: [
+      {
+        href: 'https://tpp-creative.ru/meropriyatiya/mezhdunarodnyj-mezhotraslevoj-sammit-russian-digital-creative-2025-tehnologii.-tvorchestvo.-rossiya.html',
+        title: l('Программа саммита ТПП РФ', 'Chamber of Commerce summit programme'),
+      },
+    ],
   },
   {
     id: 'techweek-2024',
@@ -1046,9 +1275,8 @@ const definitions: Definition[] = [
   {
     id: 'unique-russia-2026',
     legacyId: 'unique-russia',
-    date: '2026-01-23',
-    dateEnd: '2026-02-08',
-    dateMeaning: 'event-window',
+    date: '2026-01-30',
+    dateMeaning: 'participation',
     method: 'neuromandala',
     type: 'discussion',
     title: l('Уникальная Россия · дискуссия о цифровом искусстве', 'Unique Russia · digital art discussion'),
@@ -1064,9 +1292,15 @@ const definitions: Definition[] = [
     files: ['unique-russia.md', 'Golem_Event_Unique_Russia_2026.md'],
     limitations: [
       l(
-        'Указан период выставки-форума: 23 января — 8 февраля 2026 года.',
-        'The dates cover the exhibition-forum: 23 January–8 February 2026.',
+        'Дискуссия прошла 30 января. Выставка-форум работала с 23 января по 8 февраля 2026 года.',
+        'The panel took place on 30 January. The exhibition-forum ran from 23 January to 8 February 2026.',
       ),
+    ],
+    eventLinks: [
+      {
+        href: 'https://xn--80aawchhkektmap5kybf.xn--p1acf/Programma/',
+        title: l('Программа выставки-форума', 'Exhibition-forum programme'),
+      },
     ],
   },
   {

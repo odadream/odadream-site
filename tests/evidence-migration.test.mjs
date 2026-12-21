@@ -18,11 +18,17 @@ const empty = {
 
 test('all events have pages while the original bounded contexts retain honest date precision', () => {
   assert.ok(data.cases.every((row) => row.detailPage));
-  const baseline = data.cases.filter((row) => ['portal-2025', 'wildmint-2025', 'cipr-2026'].includes(row.id));
-  assert.equal(baseline.length, 3);
-  for (const row of baseline) {
-    assert.equal(row.datePrecision, 'year');
-    assert.match(row.date, /^\d{4}$/);
+  for (const [id, start, end, status] of [
+    ['portal-2025', '2025-09-05', '2025-09-14', 'held'],
+    ['wildmint-2025', '2025-06-13', '2025-06-15', 'held'],
+    ['cipr-2026', '2026-05-22', undefined, 'invited'],
+  ]) {
+    const row = data.cases.find((entry) => entry.id === id);
+    assert.equal(row.dateMeaning, 'event-window');
+    assert.equal(row.datePrecision, 'day');
+    assert.equal(row.date, start);
+    assert.equal(row.dateEnd, end);
+    assert.equal(row.participationStatus, status);
     assert.equal(row.featuredOnHome, false);
   }
   const dano = data.cases.find((row) => row.id === 'dano-2025');
