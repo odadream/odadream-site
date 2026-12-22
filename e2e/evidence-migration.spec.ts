@@ -18,7 +18,7 @@ test('case narratives and source claims use event roles and readable provenance 
       await expect(page.locator('#case-evidence')).not.toContainText('src/content/');
     }
     await page.goto(`/${lang}/cases/`);
-    await expect(page.locator('main .case-row')).toHaveCount(51);
+    await expect(page.locator('main .case-row')).toHaveCount(52);
     await expect(page.locator('#case-komarovo-2026 h3 a')).toHaveAttribute(
       'href',
       `/${lang}/cases/komarovo-2026/`,
