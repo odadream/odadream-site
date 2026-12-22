@@ -194,6 +194,29 @@ export const workDetails: Record<string, WorkDetail> = {
         'В версиях с текстовыми и визуальными ИИ-слоями участник описывает увиденные образы. Его слова и параметрический видеоряд становятся материалом для последовательности сцен и аудиовизуальной сборки. Результаты нескольких участников могут показываться вместе. Состав этих слоёв зависит от версии; выдача и хранение личного цифрового результата согласуются для конкретного показа.',
         'In versions with text and visual AI layers, participants describe the images they perceive. Their words and the parametric video become material for a sequence of scenes and an audiovisual composition. Several participants’ results may be shown together. These layers depend on the version; delivery and storage of a personal digital result are agreed for each presentation.',
       ),
+      {
+        ...section(
+          'two-presentations-2026',
+          'Два показа, два способа взаимодействия',
+          'Two presentations, two modes of interaction',
+          '20 ноября 2026 года на PSYCOACH EXPO добровольцы из зала становились участниками сценического перформанса: их ЭЭГ изменяла визуальную и звуковую композицию. 18 декабря на SHUKHOV LAB X мы показали «Нейропоэзию» — версию MindShow, в которой участник выбирает тему, а ритмы мозга и звуковая среда влияют на генерацию изображения. Эти показы развивают один художественный метод в разных пространствах: от сцены с аудиторией до выставки с проекциями.',
+          'At PSYCOACH EXPO on 20 November 2026, audience volunteers became participants in a stage performance: their EEG shaped the visual and sonic composition. At SHUKHOV LAB X on 18 December, we presented Neuropoetry, a version of MindShow in which participants choose a theme while brain rhythms and ambient sound influence image generation. Both presentations develop the same artistic method in different environments, from a stage with an audience to an exhibition with projections.',
+        ),
+        links: [
+          {
+            id: 'mindshow-psycoach-case',
+            title: { ru: 'Показ на PSYCOACH EXPO', en: 'Presentation at PSYCOACH EXPO' },
+            href: 'https://odadream.art/ru/cases/psycoach-expo-2026/',
+            kind: 'article',
+          },
+          {
+            id: 'mindshow-byob-case',
+            title: { ru: '«Нейропоэзия» на SHUKHOV LAB X', en: 'Neuropoetry at SHUKHOV LAB X' },
+            href: 'https://odadream.art/ru/cases/shukhov-lab-x-2026/',
+            kind: 'article',
+          },
+        ],
+      },
     ],
     credits: [
       studio(
@@ -203,7 +226,11 @@ export const workDetails: Record<string, WorkDetail> = {
     ],
     reviewNotes: [],
     relatedWorks: [],
-    sourceRefs: refs('mindshow.md'),
+    sourceRefs: refs(
+      'mindshow.md',
+      'event-psycoach-expo-2026.md',
+      'shukhov-lab-x-2026-author-notes-2026-12-22.md',
+    ),
   },
   neurobattle: {
     story: [

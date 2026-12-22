@@ -43,6 +43,8 @@ const definitions: Definition[] = [
       'shukhov-lab-x-2026-photo-061',
       'shukhov-lab-x-2026-photo-071',
       'shukhov-lab-x-2026-photo-077',
+      'shukhov-lab-x-2026-photo-kalashnikova',
+      'shukhov-lab-x-2026-video-komarova',
       'shukhov-lab-x-2026-eeg-panel',
       'shukhov-lab-x-2026-visual-preview',
       'shukhov-lab-x-2026-spatial-scan',
@@ -59,6 +61,18 @@ const definitions: Definition[] = [
       'shukhov-lab-x-2026-photo-061',
       'shukhov-lab-x-2026-photo-071',
       'shukhov-lab-x-2026-photo-077',
+      'shukhov-lab-x-2026-photo-kalashnikova',
+      'shukhov-lab-x-2026-video-komarova',
+    ],
+    workSelections: [
+      {
+        workId: 'mindshow',
+        media: [
+          'shukhov-lab-x-2026-photo-027',
+          'shukhov-lab-x-2026-photo-053',
+          'shukhov-lab-x-2026-video-komarova',
+        ],
+      },
     ],
     storyMedia: [
       'shukhov-lab-x-2026-eeg-panel',
@@ -71,8 +85,8 @@ const definitions: Definition[] = [
         hideHeading: true,
         title: l('Автор фотографий', 'Photography credit'),
         body: l(
-          'Фотографии выставки: Даниил Сергеев (EXTRA.HSE).',
-          'Exhibition photography: Daniil Sergeev (EXTRA.HSE).',
+          'Фотографии выставки: Даниил Сергеев (EXTRA.HSE), Екатерина Калашникова. Видео: Марина Комарова.',
+          'Exhibition photography: Daniil Sergeev (EXTRA.HSE), Ekaterina Kalashnikova. Video: Marina Komarova.',
         ),
         links: [
           {
@@ -153,6 +167,17 @@ const definitions: Definition[] = [
       },
     ],
     eventLinks: [
+      {
+        href: 'https://t.me/extrahse/5395',
+        title: l('Фотоотчёт «Экстра.ВШЭ» (21 декабря)', 'EXTRA.HSE photo report (21 December, Russian)'),
+      },
+      {
+        href: 'https://t.me/gorodhse/2350',
+        title: l(
+          'Анонс ФГРР НИУ ВШЭ (28 ноября)',
+          'HSE Faculty of Urban and Regional Development announcement (28 November, Russian)',
+        ),
+      },
       {
         href: 'https://extra.hse.ru/announcements/1222770959.html',
         title: l(
@@ -478,6 +503,16 @@ const definitions: Definition[] = [
       {
         href: 'https://fokus-vnimaniya.com/v-moskve-proshla-vystavka-psihologii-i-kouchinga-psycoach-expo/',
         title: l('Репортаж журнала «Фокус внимания»', 'Coverage by Fokus Vnimaniya'),
+      },
+    ],
+    workSelections: [
+      {
+        workId: 'mindshow',
+        media: [
+          'psycoach-expo-2026-selected-f7a139350bacbb07403a73b83cedf043',
+          'psycoach-expo-2026-selected-c9a79b1423617fe26389e7d5618b48b9',
+          'psycoach-expo-2026-selected-eaa523d771fd10d631c9673899762415',
+        ],
       },
     ],
     coverMedia: psycoachMediaId(psycoachGallery.cover),
@@ -1630,6 +1665,42 @@ const psycoachMedia: Media[] = psycoachGallery.records.map(
 );
 
 export const eventMedia: Media[] = [
+  {
+    id: 'shukhov-lab-x-2026-photo-kalashnikova',
+    kind: 'image',
+    representation: 'photograph',
+    src: '/images/events/shukhov-lab-x-2026/photo-kalashnikova.webp',
+    width: 2000,
+    height: 1126,
+    alt: l(
+      'Проекции «Нейропоэзии» и зрители в освещённом красным пространстве Шухов Лаб',
+      'Neuropoetry projections and visitors in the red-lit Shukhov Lab space',
+    ),
+    caption: l('Пространство показа и две проекции', 'Presentation space and two projections'),
+    credit: l('Екатерина Калашникова', 'Ekaterina Kalashnikova'),
+    rights: 'cleared',
+    originalAccess: 'internal',
+    source:
+      'shukhov-lab-x-2026-author-notes-2026-12-22.md; original photo_2026-12-19_09-44-10.jpg; SHA-256 a7548092026cd573dee9dbfb93f9e660b983709b609295289756fd899ed2741c',
+  },
+  {
+    id: 'shukhov-lab-x-2026-video-komarova',
+    kind: 'video',
+    src: '/videos/events/shukhov-lab-x-2026/video-komarova.mp4',
+    poster: '/images/events/shukhov-lab-x-2026/video-komarova.webp',
+    width: 540,
+    height: 960,
+    alt: l(
+      'Видео с выставки: изображение «Нейропоэзии» меняется на стенах лаборатории',
+      'Exhibition video: Neuropoetry imagery changes across the laboratory walls',
+    ),
+    caption: l('Фрагмент показа «Нейропоэзии»', 'Neuropoetry presentation excerpt'),
+    credit: l('Марина Комарова', 'Marina Komarova'),
+    rights: 'cleared',
+    originalAccess: 'internal',
+    source:
+      'shukhov-lab-x-2026-author-notes-2026-12-22.md; original video_2026-12-22_20-54-12.mp4; SHA-256 376516047b5dc96612b22843be0b1edec81170cb9808936ccb0775f3dc6f0232',
+  },
   {
     id: 'shukhov-lab-x-2026-photo-001',
     kind: 'image',

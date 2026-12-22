@@ -27,7 +27,7 @@
     },
     "shukhov-lab-x-2026-author-notes-2026-12-22.md": {
       "file": "shukhov-lab-x-2026-author-notes-2026-12-22.md",
-      "sha256": "50686dd3f0d1f5ce9510b6a8bf329855dddc34031148b2f9a605cb9c515430fd",
+      "sha256": "973aba417a5c771778dc44ab1b8b71006d0e5c79e114dca786ad7e3dd147ae00",
       "snapshot": "2026-12-22"
     }
   },
@@ -113,7 +113,7 @@
       }
     },
     "shukhov-lab-x-2026-author-notes-2026-12-22.md": {
-      "sha256": "50686dd3f0d1f5ce9510b6a8bf329855dddc34031148b2f9a605cb9c515430fd",
+      "sha256": "973aba417a5c771778dc44ab1b8b71006d0e5c79e114dca786ad7e3dd147ae00",
       "snapshot": "2026-12-22",
       "kind": "external-editorial",
       "sourcePath": "src/content/shukhov-lab-x-2026-author-notes-2026-12-22.md",
@@ -121,10 +121,13 @@
       "sourceFile": "shukhov-lab-x-2026-author-notes-2026-12-22.md",
       "v2Migration": {
         "asOf": "2026-12-22",
-        "targets": ["CaseEvent:shukhov-lab-x-2026"],
-        "sourceSha256": "50686dd3f0d1f5ce9510b6a8bf329855dddc34031148b2f9a605cb9c515430fd",
+        "targets": [
+          "CaseEvent:shukhov-lab-x-2026",
+          "Work:mindshow"
+        ],
+        "sourceSha256": "973aba417a5c771778dc44ab1b8b71006d0e5c79e114dca786ad7e3dd147ae00",
         "state": "selected-content-migrated",
-        "scope": "Public editorial facts and three author-provided screenshots and 11 selected event photographs."
+        "scope": "Public editorial facts and three screenshots, 12 event photographs, one video, and public post-event coverage."
       }
     }
   }

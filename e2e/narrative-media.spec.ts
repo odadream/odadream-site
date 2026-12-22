@@ -137,9 +137,13 @@ test('SHUKHOV LAB X has a bilingual process story, selected photographs and thre
     await expect(page.locator('h1')).toContainText(title);
     await expect(page.locator('#case-story-behind-the-scenes h3')).toHaveText(heading);
     await expect(page.locator('#case-story-participant-reflection')).toBeVisible();
-    await expect(page.locator('#case-gallery .media-figure')).toHaveCount(10);
+    await expect(page.locator('#case-gallery .media-figure')).toHaveCount(12);
     await expect(page.locator('.work-main > [data-media-id="shukhov-lab-x-2026-photo-001"]')).toHaveCount(1);
     await expect(page.locator('#case-story-photo-credit a[href="https://t.me/yes_sergeev"]')).toBeVisible();
+    await expect(page.locator('a[href="https://t.me/extrahse/5395"]').first()).toBeVisible();
+    await expect(
+      page.locator('#case-gallery [data-media-id="shukhov-lab-x-2026-video-komarova"]'),
+    ).toHaveCount(1);
     await expect(page.locator('#case-gallery [data-media-id="shukhov-lab-x-2026-photo-001"]')).toHaveCount(0);
     const gallery = page.locator('#case-story-gallery');
     await expect(gallery.locator('.media-figure')).toHaveCount(3);
@@ -158,6 +162,8 @@ test('SHUKHOV LAB X has a bilingual process story, selected photographs and thre
     await page.keyboard.press('Escape');
     await page.goto(`/${lang}/works/mindshow/`);
     await expect(page.locator('[data-case-id="shukhov-lab-x-2026"]')).toHaveCount(1);
-    await expect(page.locator('[data-media-id^="shukhov-lab-x-2026-"]')).toHaveCount(0);
+    await expect(page.locator('[data-media-id^="shukhov-lab-x-2026-"]')).toHaveCount(3);
+    await expect(page.locator('[data-media-id^="psycoach-expo-2026-"]')).toHaveCount(3);
+    await expect(page.locator('[data-media-id="shukhov-lab-x-2026-video-komarova"]')).toHaveCount(1);
   }
 });

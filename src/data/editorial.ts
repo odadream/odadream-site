@@ -79,7 +79,7 @@ export interface CooperationPage {
 export const sourceSnapshots: Record<string, SourceReference> = {
   'shukhov-lab-x-2026-author-notes-2026-12-22.md': {
     file: 'shukhov-lab-x-2026-author-notes-2026-12-22.md',
-    sha256: '50686dd3f0d1f5ce9510b6a8bf329855dddc34031148b2f9a605cb9c515430fd',
+    sha256: '973aba417a5c771778dc44ab1b8b71006d0e5c79e114dca786ad7e3dd147ae00',
     snapshot: '2026-12-22',
   },
   'shukhov-lab-x-2026-editorial.md': {
