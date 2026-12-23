@@ -1016,6 +1016,13 @@ const timeline = selectHomepageEvents(cases);
 {page.kind === 'programme' &&
   (() => {
     const programme = programmes.find((item) => item.slug === page.slug);
+    const programmeEvents = cases.filter((item) => programme?.cases.includes(item.id));
+    const programmeHistory = programmeEvents
+      .filter((item) => item.participationStatus === 'held')
+      .sort((a, b) => b.date.localeCompare(a.date));
+    const programmeContexts = programmeEvents
+      .filter((item) => item.participationStatus !== 'held')
+      .sort((a, b) => b.date.localeCompare(a.date));
     return (
       programme && (
         <>
@@ -1120,18 +1127,25 @@ const timeline = selectHomepageEvents(cases);
             {programme.reviewNotes.map((note) => (
               <ReadingNote>{note[lang]}</ReadingNote>
             ))}
-            {programme.cases.length > 0 && (
-              <div
-                class="link-row spaced-actions"
-                role="group"
-                aria-label={ru ? 'Событийный контекст программы' : 'Programme event context'}
-              >
-                {programme.cases.map((id) => (
-                  <CalloutLink href={caseUrl(lang, id)}>
-                    {cases.find((item) => item.id === id)?.title[lang]}
-                  </CalloutLink>
-                ))}
-              </div>
+            {programmeHistory.length > 0 && (
+              <>
+                <h3>{ru ? 'История выступлений и показов' : 'Presentation history'}</h3>
+                <Chronology>
+                  {programmeHistory.map((item) => (
+                    <CaseRow item={item} lang={lang} presentation="overview" />
+                  ))}
+                </Chronology>
+              </>
+            )}
+            {programmeContexts.length > 0 && (
+              <>
+                <h3>{ru ? 'Другие контексты программы' : 'Other programme contexts'}</h3>
+                <Chronology>
+                  {programmeContexts.map((item) => (
+                    <CaseRow item={item} lang={lang} />
+                  ))}
+                </Chronology>
+              </>
             )}
             <CalloutLink href={`/${lang}/cooperation/#for-education`}>
               {ru ? 'Обсудить программу' : 'Discuss the programme'}
@@ -1537,7 +1551,7 @@ const timeline = selectHomepageEvents(cases);
           )}
           <div class="link-row">
             {recognitions
-              .filter((row) => row.event === oneCase.id)
+              .filter((row) => row.event === oneCase.id || row.relatedEvents?.includes(oneCase.id))
               .filter((row) => !oneCase.storyMedia?.some((id) => mediaById(id)?.src === row.previewSrc))
               .map((row) => (
                 <CalloutLink href={`/${lang}/recognition/#recognition-${row.id}`}>

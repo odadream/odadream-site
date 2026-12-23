@@ -231,6 +231,8 @@ export interface Recognition extends RecognitionDetail {
   year: number;
   featuredOnHome?: boolean;
   event?: string;
+  /** Other documented contributions to the same recognition context; not separate credits. */
+  relatedEvents?: string[];
   source: string;
   documentSource: string;
   previewSrc?: string;

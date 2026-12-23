@@ -560,11 +560,15 @@ export const programmeEnrichments: Record<string, Partial<Programme>> = {
   },
   'feedback-empathy-brain': {
     authorIds: ['olga', 'daler'],
-    outcome: l(
-      'Язык для обсуждения сонастройки, слушания и различия между ощущением связи и наблюдаемым сигналом.',
-      'A vocabulary for discussing attunement, listening and the distinction between a felt connection and an observed signal.',
+    participation: l(
+      'Лекция с примерами из художественной практики ODA.dream. По согласованию возможна живая демонстрация индивидуальной и коллективной обратной связи с последующим обсуждением наблюдений.',
+      'A lecture with examples from ODA.dream’s artistic practice. By arrangement, a live demonstration of individual and collective biofeedback can be followed by a discussion of observations.',
     ),
-    sourceRefs: refs('Education_Source_48282e445db2.md'),
+    outcome: l(
+      'Понимание принципов БОС и того, как общая художественная среда может поддерживать взаимное внимание и эмпатию. Различение личного переживания, измеренного сигнала и его интерпретации.',
+      'An understanding of biofeedback and how a shared artistic environment may support mutual attention and empathy. Distinguishing personal experience, measured signals and their interpretation.',
+    ),
+    sourceRefs: refs('Education_Source_48282e445db2.md', 'technoempathy-editorial-2026-12-23.md'),
   },
   gong: {
     outcome: l(

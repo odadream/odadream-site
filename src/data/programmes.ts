@@ -295,29 +295,29 @@ const definitions = [
     slug: 'empathy-protocol',
     programmeType: 'lecture',
     title: {
-      ru: 'Протокол эмпатии',
-      en: 'Empathy Protocol',
+      ru: 'Техноэмпатия',
+      en: 'Technoempathy',
     },
     summary: {
-      ru: 'Лекция-дискуссия о внимании, слушании и взаимодействии людей в диалоге.',
-      en: 'A lecture-discussion on attention, listening and human interaction in dialogue.',
+      ru: 'Научно-популярная лекция о биологической обратной связи и о том, как технологии могут помогать людям лучше чувствовать и понимать друг друга.',
+      en: 'A popular science lecture on biofeedback and how technology might help people better sense and understand one another.',
     },
     story: {
-      ru: 'Программа предлагает язык для обсуждения наблюдаемых и частично измеримых аспектов межличностного взаимодействия. Разбираются возможности и ограничения парных сигналов, качество коммуникации и фасилитационные техники. Она может входить в культурную или командную программу; физиологические сигналы не трактуются как прямое измерение эмпатии.',
-      en: 'The programme offers a language for discussing observable and partly measurable aspects of interpersonal interaction. It considers the possibilities and limits of paired signals, communication quality and facilitation techniques. It can be part of a cultural or team programme; physiological signals are not treated as a direct measure of empathy.',
+      ru: 'Что меняется в отношениях между людьми, когда часть их физиологических процессов становится видимой? Биологическая обратная связь (БОС) возвращает человеку информацию о его собственном теле: например, электрическую активность мозга (ЭЭГ) можно преобразовать в изменяющийся образ или звук. В коллективной БОС несколько участников одновременно наблюдают отклики друг друга и соотносят их со своими ощущениями, вниманием и поведением. На примерах «Нейромандалы», «Нейросинхронизации» и спектакля «Интерференция реальностей» мы обсуждаем, как художественная среда может вызывать сопереживание, усиливать взаимное внимание и создавать условия для эмпатии. Общий образ помогает сопоставлять наблюдения, замечать различия и искать общий язык. При этом физиологические сигналы не измеряют эмпатию напрямую и не раскрывают содержание мыслей.',
+      en: 'What changes between people when some of their physiological processes become visible? Biofeedback returns information about the body to the person: for example, electrical brain activity (EEG) can be transformed into changing images or sounds. In collective biofeedback, several participants observe one another’s responses in real time and relate them to their own sensations, attention and behaviour. Drawing on Neuromandala, Neurosynchronization and the performance Interference of Realities, we discuss how an artistic environment might evoke empathic responses, strengthen mutual attention and create conditions for empathy. Shared imagery helps people compare observations, notice differences and find a common language. Physiological signals do not directly measure empathy or reveal the content of thoughts.',
     },
     topics: [
       {
-        ru: 'Возможности и ограничения парных сигналов',
-        en: 'Possibilities and limits of paired signals',
+        ru: 'Биологическая обратная связь: от измерения сигнала к художественному образу',
+        en: 'Biofeedback: from measured signals to artistic imagery',
       },
       {
-        ru: 'Слушание и совместное внимание',
-        en: 'Listening and shared attention',
+        ru: 'Коллективная биологическая обратная связь: наблюдение, сонастройка и совместное внимание',
+        en: 'Collective biofeedback: observation, attunement and shared attention',
       },
       {
-        ru: 'Фасилитация и обсуждение коммуникации',
-        en: 'Facilitation and communication discussion',
+        ru: 'Техноэмпатия: условия для сопереживания, примеры и границы интерпретации',
+        en: 'Technoempathy: conditions for empathy, examples and limits of interpretation',
       },
     ],
     audience: {
@@ -343,9 +343,9 @@ const definitions = [
         state: 'per-brief',
       },
     ],
-    media: [],
+    media: ['event-bauman-lecture'],
     cases: [],
-    works: [],
+    works: ['neuromandala', 'neurosync', 'interference'],
     source: 'src/content/feedback-empathy-brain.md; hub-education.md',
     publication: 'published',
   },

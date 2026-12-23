@@ -77,6 +77,11 @@ export interface CooperationPage {
 
 // Exact bytes of dated V1 and owner-provided editorial snapshots, not current availability claims.
 export const sourceSnapshots: Record<string, SourceReference> = {
+  'technoempathy-editorial-2026-12-23.md': {
+    file: 'technoempathy-editorial-2026-12-23.md',
+    sha256: '527cca229d2b9efe0c85b79c36f4f1a5f262ed06f66b438c8b5b773063f84fc4',
+    snapshot: '2026-12-23',
+  },
   'shukhov-lab-x-2026-author-notes-2026-12-22.md': {
     file: 'shukhov-lab-x-2026-author-notes-2026-12-22.md',
     sha256: '973aba417a5c771778dc44ab1b8b71006d0e5c79e114dca786ad7e3dd147ae00',

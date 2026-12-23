@@ -690,6 +690,7 @@ export const recognitionGroups: Record<string, { memberIds: string[] } & Partial
   'moscow2030-letter-2025': {
     memberIds: ['moscow2030-daler-letter-2025'],
     event: 'portal-2025',
+    relatedEvents: ['bauman-2025'],
     contextPath: 'cases/portal-2025/',
     recipient: { ru: 'Далер и Ольга Арабовы · ODA.dream', en: 'Daler and Olga Arabov · ODA.dream' },
     claim: {

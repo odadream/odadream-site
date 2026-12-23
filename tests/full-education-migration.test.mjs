@@ -63,3 +63,29 @@ test('named author links respect publication and educational event dates follow 
     source.programmes.find((row) => row.id === 'beautiful-brain').cases.includes('ashram-lecture-2025'),
   );
 });
+
+test('Technoempathy retains its canonical slug, archive photograph, author sources and examples', () => {
+  const data = createPublicationScope(source, publicationPlan);
+  const programme = data.programmes.find((row) => row.id === 'feedback-empathy-brain');
+  assert.equal(programme.slug, 'empathy-protocol');
+  assert.deepEqual(programme.title, { ru: 'Техноэмпатия', en: 'Technoempathy' });
+  assert.ok(programme.media.includes('event-bauman-lecture'));
+  assert.equal(data.media.find((row) => row.id === 'event-bauman-lecture').rights, 'cleared');
+  for (const id of ['neuromandala', 'neurosync', 'interference']) assert.ok(programme.works.includes(id));
+  assert.ok(programme.cases.includes('kod-provincii-2024'));
+  assert.ok(programme.cases.includes('bauman-2025'));
+  const lecture = data.cases.find((row) => row.id === 'bauman-2025');
+  assert.equal(lecture.participationStatus, 'held');
+  assert.equal(lecture.datePrecision, 'year');
+  assert.ok(lecture.relatedProgrammes.includes(programme.id));
+  const recognition = data.recognitions.find((row) => row.id === 'moscow2030-letter-2025');
+  assert.equal(recognition.event, 'portal-2025');
+  assert.ok(recognition.relatedEvents.includes(lecture.id));
+  assert.equal(recognition.documents.length, 2);
+  assert.equal(data.recognitions.filter((row) => row.id === recognition.id).length, 1);
+  assert.ok(
+    source.programmes
+      .find((row) => row.id === programme.id)
+      .sourceRefs.some((row) => row.file === 'technoempathy-editorial-2026-12-23.md'),
+  );
+});
