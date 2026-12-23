@@ -228,8 +228,8 @@ export const eventContexts: Record<string, EventContext> = {
   'bauman-2025': event(
     'bauman-2025',
     'lecture',
-    'Лекционная программа «Москва 2030»',
-    'Moscow 2030 lecture programme',
+    '«Облачные города» · Москва 2030',
+    'Cloud Cities · Moscow 2030',
     moscow,
     l('МГТУ им. Баумана', 'Bauman MSTU'),
   ),

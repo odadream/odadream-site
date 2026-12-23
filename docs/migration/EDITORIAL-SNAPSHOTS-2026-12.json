@@ -29,6 +29,11 @@
       "file": "shukhov-lab-x-2026-author-notes-2026-12-22.md",
       "sha256": "973aba417a5c771778dc44ab1b8b71006d0e5c79e114dca786ad7e3dd147ae00",
       "snapshot": "2026-12-22"
+    },
+    "technoempathy-editorial-2026-12-23.md": {
+      "file": "technoempathy-editorial-2026-12-23.md",
+      "sha256": "527cca229d2b9efe0c85b79c36f4f1a5f262ed06f66b438c8b5b773063f84fc4",
+      "snapshot": "2026-12-23"
     }
   },
   "externalSourceSnapshots": {
@@ -121,13 +126,29 @@
       "sourceFile": "shukhov-lab-x-2026-author-notes-2026-12-22.md",
       "v2Migration": {
         "asOf": "2026-12-22",
-        "targets": [
-          "CaseEvent:shukhov-lab-x-2026",
-          "Work:mindshow"
-        ],
+        "targets": ["CaseEvent:shukhov-lab-x-2026", "Work:mindshow"],
         "sourceSha256": "973aba417a5c771778dc44ab1b8b71006d0e5c79e114dca786ad7e3dd147ae00",
         "state": "selected-content-migrated",
         "scope": "Public editorial facts and three screenshots, 12 event photographs, one video, and public post-event coverage."
+      }
+    },
+    "technoempathy-editorial-2026-12-23.md": {
+      "sha256": "527cca229d2b9efe0c85b79c36f4f1a5f262ed06f66b438c8b5b773063f84fc4",
+      "snapshot": "2026-12-23",
+      "kind": "external-editorial",
+      "sourcePath": "src/content/technoempathy-editorial-2026-12-23.md",
+      "scope": "Author-confirmed lecture and Moscow 2030 presentation, archival illustration and festival-wide letters.",
+      "sourceFile": "technoempathy-editorial-2026-12-23.md",
+      "v2Migration": {
+        "asOf": "2026-12-23",
+        "targets": [
+          "Programme:feedback-empathy-brain",
+          "CaseEvent:bauman-2025",
+          "Recognition:moscow2030-letter-2025"
+        ],
+        "sourceSha256": "527cca229d2b9efe0c85b79c36f4f1a5f262ed06f66b438c8b5b773063f84fc4",
+        "state": "selected-content-migrated",
+        "scope": "Public editorial facts only; existing rights-cleared photo reused."
       }
     }
   }

@@ -316,6 +316,11 @@ for (const series of data.eventSeries) {
 for (const item of data.recognitions) {
   if (item.event && !caseIds.has(item.event))
     errors.push(`recognition ${item.id}: unknown event ${item.event}`);
+  if (
+    (item.relatedEvents ?? []).some((id) => !caseIds.has(id) || id === item.event) ||
+    new Set(item.relatedEvents ?? []).size !== (item.relatedEvents ?? []).length
+  )
+    errors.push(`recognition ${item.id}: invalid related event`);
   for (const id of item.relatedWorks)
     if (!workIds.has(id)) errors.push(`recognition ${item.id}: missing work ${id}`);
   if (!item.claim || !item.recipient) errors.push(`recognition ${item.id}: attribution missing`);

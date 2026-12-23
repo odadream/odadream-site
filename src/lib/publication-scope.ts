@@ -179,6 +179,7 @@ export function createPublicationScope(source: CatalogueSource, plan: Publicatio
     .map((row) => ({
       ...row,
       relatedWorks: row.relatedWorks.filter((id) => workIds.has(id)),
+      relatedEvents: (row.relatedEvents ?? []).filter((id) => cases.some((item) => item.id === id)),
       contextPath:
         preview ||
         (row.contextPath?.startsWith('studio/')
@@ -589,6 +590,7 @@ export function createPublicationScope(source: CatalogueSource, plan: Publicatio
             'documentState',
             'relatedWorks',
             'event',
+            'relatedEvents',
             'contextPath',
           ]),
           documentSource:

@@ -9,7 +9,7 @@ const reviews = JSON.parse(
 
 export async function verifyEventReviews({ id, htmlByPath } = {}) {
   const { catalogue, publicHeroVisuals } = await loadSiteModule('src/data/catalogue.ts');
-  const { caseUrl, pages, workUrl } = await loadSiteModule('src/lib/routes.ts');
+  const { caseUrl, pages, workUrl, programmeUrl } = await loadSiteModule('src/lib/routes.ts');
   const { selectHomepageEvents } = await loadSiteModule('src/lib/site-stats.ts');
   const homepage = selectHomepageEvents(catalogue.cases);
   const entries = id ? [[id, reviews[id]]] : Object.entries(reviews);
@@ -24,6 +24,11 @@ export async function verifyEventReviews({ id, htmlByPath } = {}) {
     require(review.notes?.trim() && typeof review.homepage === 'boolean', 'record editorial decisions');
     const actualWorks = new Set([event.work, ...(event.relatedWorks ?? [])].filter(Boolean));
     const reviewedWorks = Object.keys(review.works);
+    const linkedProgrammes = new Set([event.programme, ...(event.relatedProgrammes ?? [])].filter(Boolean));
+    for (const id of linkedProgrammes)
+      require(catalogue.programmes
+        .find((item) => item.id === id)
+        ?.cases.includes(eventId), `missing reverse programme history on ${id}`);
     require(actualWorks.size === reviewedWorks.length &&
       reviewedWorks.every((workId) =>
         actualWorks.has(workId),
@@ -60,6 +65,15 @@ export async function verifyEventReviews({ id, htmlByPath } = {}) {
       const eventMarker = `data-case-id="${eventId}"`;
       require(htmlByPath.has(path), `missing ${path} in the build`);
       require(htmlByPath.get(`/${lang}/cases/`)?.includes(eventMarker), `missing in ${lang} event registry`);
+      for (const id of linkedProgrammes) {
+        const programmePath = programmeUrl(lang, id);
+        require(htmlByPath
+          .get(programmePath)
+          ?.includes(eventMarker), `missing ${lang} programme context on ${id}`);
+        require(htmlByPath
+          .get(path)
+          ?.includes(`href="${programmePath}"`), `missing ${lang} event link to programme ${id}`);
+      }
       const home = htmlByPath.get(`/${lang}/`);
       require(home?.includes(eventMarker) === review.homepage, `unexpected ${lang} homepage chronology`);
       for (const mediaId of review.heroVideos)

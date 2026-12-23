@@ -918,19 +918,70 @@ const definitions: Definition[] = [
     id: 'bauman-2025',
     date: '2025',
     method: 'neuromandala',
-    participationStatus: 'invited',
+    relatedProgrammes: ['feedback-empathy-brain'],
+    participationStatus: 'held',
     type: 'lecture',
-    title: l('Лекция о брейнхакинге · МГТУ им. Баумана', 'Brain-hacking lecture · Bauman MSTU'),
+    title: l('Техноэмпатия · Москва 2030', 'Technoempathy · Moscow 2030'),
     summary: l(
-      'Архивное приглашение к лекции в контексте «Москва 2030».',
-      'An archival lecture invitation in the Moscow 2030 context.',
+      'Научно-популярная лекция Ольги и Далера Арабовых о биологической обратной связи и эмпатии на площадке форума «Территория будущего. Москва 2030» в МГТУ имени Н. Э. Баумана.',
+      'Olga and Daler Arabov presented a popular science lecture on biofeedback and empathy at Bauman Moscow State Technical University during the Territory of the Future: Moscow 2030 forum.',
     ),
-    place: l('Москва · МГТУ им. Баумана', 'Moscow · Bauman MSTU'),
-    role: l('Приглашение к лекции о брейнхакинге.', 'An invitation to give a lecture on brain hacking.'),
+    place: l(
+      'Москва · МГТУ имени Н. Э. Баумана, новый кампус «Облачные города»',
+      'Moscow · Bauman MSTU, Cloud Cities campus',
+    ),
+    role: l(
+      'Авторы и ведущие лекции, демонстрация Нейромандалы.',
+      'Lecture authors and presenters, with a Neuromandala demonstration.',
+    ),
     organizations: ['bauman', 'moscow2030'],
+    participants: [
+      { name: l('Ольга Арабова', 'Olga Arabov'), role: l('Автор и ведущая', 'Author and presenter') },
+      { name: l('Далер Арабов', 'Daler Arabov'), role: l('Автор и ведущий', 'Author and presenter') },
+    ],
+    coverMedia: 'event-bauman-lecture',
     media: ['event-bauman-lecture'],
-    files: ['event-bauman-moscow2030-2025.md'],
-    limitations: [],
+    story: [
+      {
+        id: 'technoempathy-lecture',
+        title: l('Человек, среда, человек', 'Person, environment, person'),
+        body: l(
+          'В рамках форума «Москва 2030» мы рассказали о биологической и коллективной биологической обратной связи. Демонстрация Нейромандалы сделала измеряемый сигнал ЭЭГ видимым в художественном образе: это повод обсуждать, как технологии могут поддерживать взаимное внимание и сопереживание. Ольга и Далер провели лекцию в новом кампусе МГТУ имени Баумана, на площадке «Облачные города».',
+          'At the Moscow 2030 forum we discussed individual and collective biofeedback. A Neuromandala demonstration translated measured EEG signals into artistic imagery, opening a discussion of how technology can support mutual attention and empathy. Olga and Daler presented the lecture at the Cloud Cities venue on the new Bauman MSTU campus.',
+        ),
+      },
+      {
+        id: 'forum-context',
+        title: l('Форум «Территория будущего. Москва 2030»', 'Territory of the Future: Moscow 2030'),
+        body: l(
+          'Форум проходил с 1 августа по 14 сентября 2025 года. Новый кампус МГТУ был одной из его флагманских площадок; там проходили лекции, дискуссии и технологические показы. Дирекция форума вручила отдельные благодарственные письма обоим авторам за вклад в проведение форума в целом.',
+          'The forum ran from 1 August to 14 September 2025. The new Bauman MSTU campus was one of its flagship venues for lectures, discussions and technology presentations. The forum directorate issued separate acknowledgement letters to both artists for their contribution to the forum as a whole.',
+        ),
+      },
+    ],
+    eventLinks: [
+      {
+        href: 'https://mf.bmstu.ru/sveden/files/eid/Otchet_o_rezulytatax_samoobsledovaniya_MGTU_im._N.E._Baumana_za_2025_g.pdf#page=99',
+        title: l(
+          'МГТУ имени Баумана: отчёт за 2025 год, площадка «Облачные города»',
+          'Bauman MSTU: 2025 report, Cloud Cities venue',
+        ),
+      },
+      {
+        href: 'https://www.m24.ru/news/15082025/822246',
+        title: l(
+          'Москва 24: открытие площадки «Облачные города» (15 августа 2025)',
+          'Moscow 24: opening of the Cloud Cities venue (15 August 2025)',
+        ),
+      },
+    ],
+    limitations: [
+      l(
+        'Точный день выступления не установлен; внешние источники подтверждают программу и площадку форума, а проведение лекции подтверждают авторы и архивный кадр.',
+        'The exact lecture date is not established; external sources confirm the forum programme and venue, while the artists and an archive photograph confirm the lecture.',
+      ),
+    ],
+    files: ['event-bauman-moscow2030-2025.md', 'technoempathy-editorial-2026-12-23.md'],
   },
   {
     id: 'byob-2019',
